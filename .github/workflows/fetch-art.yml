@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install pillow
       - run: python3 art-fetch/fetch.py
-        timeout-minutes: 50
+        timeout-minutes: 55
       - if: always()
         run: |
           git config user.name "github-actions"

@@ -5,7 +5,7 @@ from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 D = pathlib.Path(__file__).parent
 UA = "BonebedTriviaBot/1.0 (non-commercial educational quiz; github.com/SStyr/bonebed-trivia)"
-BUDGET = 45 * 60
+BUDGET = 50 * 60
 t0 = time.time()
 out = D / "images"; out.mkdir(exist_ok=True)
 ok = fail = 0
