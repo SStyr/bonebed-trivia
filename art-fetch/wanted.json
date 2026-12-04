@@ -1,998 +1,1496 @@
 [
 {
 "file": "Herrerasaurus_NT_small.jpg",
-"out": "a52ca3ac9e.jpg"
-},
-{
-"file": "Herrerasaurus_DB.jpg",
-"out": "e28ad7738b.jpg"
-},
-{
-"file": "Herrerasaurus_reconstruction_(flipped).jpg",
-"out": "c3c422d2b6.jpg"
-},
-{
-"file": "Herrerasaurus_reconstruction.jpg",
-"out": "2ec340c09e.jpg"
-},
-{
-"file": "Herrerasaurus_BW_flipped.jpg",
-"out": "f7047ebc09.jpg"
+"out": "a52ca3ac9e.jpg",
+"creature": "Herrerasaurus",
+"rank": 0
 },
 {
 "file": "Eoraptor_NT_small.jpg",
-"out": "499399a394.jpg"
-},
-{
-"file": "Eoraptor_lunensis_recon.jpg",
-"out": "aed9864802.jpg"
-},
-{
-"file": "Eoraptor_resto._01.png",
-"out": "4d9db84216.jpg"
-},
-{
-"file": "Eoraptor_0573.JPG",
-"out": "8b99e5a5c7.jpg"
-},
-{
-"file": "Eoraptor_lunensis_real.jpg",
-"out": "aa2aa9e5ba.jpg"
+"out": "499399a394.jpg",
+"creature": "Eoraptor",
+"rank": 0
 },
 {
 "file": "Reconstruction_of_Coelophysis,_from_US_government_pamphlet_\"The_Dinosaur_Quarry\",_1958.jpg",
-"out": "60bf02b998.jpg"
-},
-{
-"file": "Coelophysis_bauri_illustration.jpg",
-"out": "8cd7d22a6d.jpg"
-},
-{
-"file": "Coelophysis_bauriNV.jpg",
-"out": "9e21a5780f.jpg"
-},
-{
-"file": "Coelophysis_Jeff_Martz_(flipped).jpg",
-"out": "d8fc734e0c.jpg"
-},
-{
-"file": "Coelophysis_Jeff_Martz.jpg",
-"out": "2a3e1df1ea.jpg"
+"out": "60bf02b998.jpg",
+"creature": "Coelophysis",
+"rank": 0
 },
 {
 "file": "Trossingen_formation_NT.jpg",
-"out": "3cf2358961.jpg"
-},
-{
-"file": "Life_restoration_of_Plateosaurus_trossingensis.jpg",
-"out": "d973b9ed49.jpg"
-},
-{
-"file": "Plateosaurus_reconstruction,_from_Abel,_O._(1919)._Die_St\u00e4mme_der_Wirbeltiere.jpg",
-"out": "91f1a4fd7c.jpg"
-},
-{
-"file": "Plateosaurus_reconstruction,_from_Osborn,_H._F._(1917)._The_origin_and_evolution_of_life,_on_the_theory_of_action,_reaction_and_interaction_of_energy.jpg",
-"out": "1ea7c9f9ee.jpg"
-},
-{
-"file": "1837_-_Plateosaurus.png",
-"out": "3d5d512840.jpg"
+"out": "3cf2358961.jpg",
+"creature": "Plateosaurus",
+"rank": 0
 },
 {
 "file": "Dilophosaurus_NT.jpg",
-"out": "691966f378.jpg"
-},
-{
-"file": "Dilophosaurus_reconstruccion.png",
-"out": "fb98c1a1b5.jpg"
-},
-{
-"file": "Life_reconstruction_of_Dilophosaurus_wetherilli.png",
-"out": "351fac939c.jpg"
-},
-{
-"file": "Dilophosaurus_039AD.JPG",
-"out": "914fd04ee9.jpg"
-},
-{
-"file": "Dilophosaurus_2020.jpg",
-"out": "a4d19f6751.jpg"
+"out": "691966f378.jpg",
+"creature": "Dilophosaurus",
+"rank": 0
 },
 {
 "file": "CryolophosaurusDB.jpg",
-"out": "557ab14dc5.jpg"
-},
-{
-"file": "Cryolophosaurus_ellioti_2022_Reconstruction.png",
-"out": "cadf6b4a00.jpg"
-},
-{
-"file": "Cryolophosaurus_reconstruction_(flipped).jpg",
-"out": "bf27925e5c.jpg"
-},
-{
-"file": "Cryolophosaurus_reconstruction.jpg",
-"out": "9833a5154a.jpg"
-},
-{
-"file": "Cryolophosaurus_restoration.jpg",
-"out": "0b459deb3b.jpg"
+"out": "557ab14dc5.jpg",
+"creature": "Cryolophosaurus",
+"rank": 0
 },
 {
 "file": "Megalosaurus_bucklundii_restoration.jpg",
-"out": "c194ee63a6.jpg"
-},
-{
-"file": "1824_-_Megalosaurus.png",
-"out": "a85638fbec.jpg"
-},
-{
-"file": "Megalo_and_Cetio.jpg",
-"out": "ecabded29c.jpg"
-},
-{
-"file": "Megalosaurus_0289.JPG",
-"out": "9ec72750cf.jpg"
-},
-{
-"file": "Megalosaurus_and_tritylont_watercolour.jpg",
-"out": "fbbbeb49f2.jpg"
+"out": "c194ee63a6.jpg",
+"creature": "Megalosaurus",
+"rank": 0
 },
 {
 "file": "Allosaurus_Jaws_Steveoc86.jpg",
-"out": "fe82a3063a.jpg"
-},
-{
-"file": "Saurophaganax_NT.jpg",
-"out": "b61f044f91.jpg"
-},
-{
-"file": "Allosaurus_Juvenile_Reconstruction.jpg",
-"out": "6b63cfbedf.jpg"
-},
-{
-"file": "Allosaurus_Life_Reconstruction.jpg",
-"out": "333419291e.jpg"
-},
-{
-"file": "Allosaurus_Life_Restoration.jpg",
-"out": "6488e96289.jpg"
+"out": "fe82a3063a.jpg",
+"creature": "Allosaurus",
+"rank": 0
 },
 {
 "file": "Stegosaurus_armatus_by_durbed.jpg",
-"out": "68eaf11bdd.jpg"
-},
-{
-"file": "Stegosaurus_stenops_sophie_wiki_martyniuk_flipped.png",
-"out": "731a40b1ae.jpg"
-},
-{
-"file": "Stegosaurus_stenops_sophie_wiki_martyniuk.png",
-"out": "fbaee449da.jpg"
-},
-{
-"file": "Stegosaurus_stenops_Life_Reconstruction_(flipped).png",
-"out": "5fd6761e78.jpg"
-},
-{
-"file": "Stegosaurus_stenops_Life_Reconstruction.png",
-"out": "d811c68544.jpg"
+"out": "68eaf11bdd.jpg",
+"creature": "Stegosaurus",
+"rank": 0
 },
 {
 "file": "Brachiosaurus_NT_new.jpg",
-"out": "cf00cd5145.jpg"
-},
-{
-"file": "Brachiosaurus_DB_flipped.jpg",
-"out": "cb2c17867d.jpg"
-},
-{
-"file": "Brachiosaurus_DB.jpg",
-"out": "d91f70a1fb.jpg"
-},
-{
-"file": "202009_Brachiosaurus_altithorax.png",
-"out": "0776fa9ca5.jpg"
-},
-{
-"file": "Brachiosaurus_aliment\u00e1ndose_del_follage.jpg",
-"out": "cf0d11afed.jpg"
+"out": "cf00cd5145.jpg",
+"creature": "Brachiosaurus",
+"rank": 0
 },
 {
 "file": "DiplodocusDB.jpg",
-"out": "87ea8c6886.jpg"
-},
-{
-"file": "Possible_Diplodocus_Cervical_Neck_Reconstruction.jpg",
-"out": "f6398fc4e6.jpg"
-},
-{
-"file": "SeismosaurusDB.jpg",
-"out": "44d730a292.jpg"
-},
-{
-"file": "202005_Diplodocus_carnegii.png",
-"out": "7ae3b970c0.jpg"
-},
-{
-"file": "Diplodocidae.jpg",
-"out": "4977786c7e.jpg"
+"out": "87ea8c6886.jpg",
+"creature": "Diplodocus",
+"rank": 0
 },
 {
 "file": "Apatosaurus_louisae_by_durbed_flipped.jpg",
-"out": "c7deaadcfb.jpg"
-},
-{
-"file": "Apatosaurus_louisae_by_durbed.jpg",
-"out": "4414fe6e0a.jpg"
-},
-{
-"file": "Apatosaurus_reconstruction,_from_US_government_pamphlet_\"The_Dinosaur_Quarry\",_1958.jpg",
-"out": "42c7c9d4e3.jpg"
-},
-{
-"file": "Reconstrucion_de_Apatosaurus.jpg",
-"out": "64faaad910.jpg"
-},
-{
-"file": "Apatosaurus_louisae.png",
-"out": "dd21da15eb.jpg"
+"out": "c7deaadcfb.jpg",
+"creature": "Apatosaurus",
+"rank": 0
 },
 {
 "file": "Ceratosaurus_NT.jpg",
-"out": "f1c5948e15.jpg"
-},
-{
-"file": "Ceratosaurus_life_restoration.jpg",
-"out": "cb031840f7.jpg"
-},
-{
-"file": "Life_reconstruction_of_Ceratosaurus_nasicornis.png",
-"out": "7da53a92cc.jpg"
-},
-{
-"file": "Cerato._nasicornis_PUT_500.JPG",
-"out": "c096928ea5.jpg"
-},
-{
-"file": "Cerato2.JPG",
-"out": "5e787ec61e.jpg"
+"out": "f1c5948e15.jpg",
+"creature": "Ceratosaurus",
+"rank": 0
 },
 {
 "file": "Archaeopteryx_in_the_night_NT.jpg",
-"out": "c15518d23e.jpg"
-},
-{
-"file": "Archaeopteryx_NT.jpg",
-"out": "f976f3f569.jpg"
-},
-{
-"file": "Archaeopteryx2_NT.jpg",
-"out": "d72a8d1aa1.jpg"
-},
-{
-"file": "Archaeopteryx_lithographica_by_durbed.jpg",
-"out": "33ee9fa301.jpg"
-},
-{
-"file": "Archaeopteryx_Thermopolis_specimen_life_reconstruction.jpg",
-"out": "1d5fc9113e.jpg"
+"out": "c15518d23e.jpg",
+"creature": "Archaeopteryx",
+"rank": 0
 },
 {
 "file": "Compsognathus_digital_clay_reconstruction.png",
-"out": "5e91eca8bc.jpg"
-},
-{
-"file": "Compsognathus_reconstruction,_from_Abel,_O._(1912)._Grundz\u00fcge_der_Palaeobiologie_der_Wirbeltiere.jpg",
-"out": "d0b052f43a.jpg"
-},
-{
-"file": "Compsognathus_restoration_(1868).jpg",
-"out": "c8e7b320e8.jpg"
-},
-{
-"file": "Archaeopteryx,_Compsognathus_and_Rhamphorhynchus_by_Knight.jpg",
-"out": "f1b9ed272e.jpg"
-},
-{
-"file": "Compsognathus_95898.jpg",
-"out": "8dfff7fbf4.jpg"
+"out": "5e91eca8bc.jpg",
+"creature": "Compsognathus",
+"rank": 0
 },
 {
 "file": "Mamench_DB.jpg",
-"out": "74f57731a8.jpg"
-},
-{
-"file": "Mamenchisaurus_youngi_steveoc_86.jpg",
-"out": "35b386cd4c.jpg"
-},
-{
-"file": "Mamenchisaurus_and_Chialingosaurus.jpg",
-"out": "d24fe91d8a.jpg"
-},
-{
-"file": "Mamenchisaurus_sanjiangensis.png",
-"out": "cdeb16f6d4.jpg"
-},
-{
-"file": "Mamenchisaurus_TD.png",
-"out": "d36d8fa620.jpg"
+"out": "74f57731a8.jpg",
+"creature": "Mamenchisaurus",
+"rank": 0
 },
 {
 "file": "Kentrosaurus_NT_transparent.png",
-"out": "21e097e460.jpg"
-},
-{
-"file": "Kentrosaurus_NT.jpg",
-"out": "4d8db7a58b.jpg"
-},
-{
-"file": "Kentrosaurus_digital_clay_reconstruction.png",
-"out": "a480549205.jpg"
-},
-{
-"file": "Kentrosaurus_005.JPG",
-"out": "175f536063.jpg"
-},
-{
-"file": "Kentrosaurus_02.JPG",
-"out": "1339d81ccd.jpg"
+"out": "21e097e460.jpg",
+"creature": "Kentrosaurus",
+"rank": 0
 },
 {
 "file": "Iguanodon_new_NT_transparent.png",
-"out": "0d7c4ab3cb.jpg"
-},
-{
-"file": "Iguanodon_new_NT.jpg",
-"out": "80d39e6cf5.jpg"
-},
-{
-"file": "Iguanodon_NT.jpg",
-"out": "2b5456804e.jpg"
-},
-{
-"file": "\"Paulodon\"_(Iguanodon)_galvensis.png",
-"out": "1b8e260022.jpg"
-},
-{
-"file": "1825_-_Iguanodon.png",
-"out": "8bcae589e7.jpg"
+"out": "0d7c4ab3cb.jpg",
+"creature": "Iguanodon",
+"rank": 0
 },
 {
 "file": "Baryonyx_by_durbed.jpg",
-"out": "09b6f31782.jpg"
-},
-{
-"file": "Baryonyx_life_restoration.jpg",
-"out": "62244b4042.jpg"
-},
-{
-"file": "Baryonyx_walkeri_restoration.jpg",
-"out": "923a1bedd6.jpg"
-},
-{
-"file": "Life_reconstruction_of_Baryonyx_walkeri.png",
-"out": "68f720046f.jpg"
-},
-{
-"file": "+Baryonyx_sonolento.png",
-"out": "e19ebd4d64.jpg"
+"out": "09b6f31782.jpg",
+"creature": "Baryonyx",
+"rank": 0
 },
 {
 "file": "Deinonychus_NT.jpg",
-"out": "c94fc50b9c.jpg"
-},
-{
-"file": "Deinonychus_by_Durbed.png",
-"out": "b1df3ed9f4.jpg"
-},
-{
-"file": "Deinonychus_Steveoc.jpg",
-"out": "ed761764eb.jpg"
-},
-{
-"file": "Deinonychus_Restoration.png",
-"out": "1e516c27fc.jpg"
-},
-{
-"file": "202005_Deinonychus_antirrhopus.png",
-"out": "e1347ba05c.jpg"
+"out": "c94fc50b9c.jpg",
+"creature": "Deinonychus",
+"rank": 0
 },
 {
 "file": "Microraptor_by_durbed.jpg",
-"out": "44e09d3eea.jpg"
-},
-{
-"file": "Microraptor_mmartyniuk_true_colors.png",
-"out": "b9eb619b11.jpg"
-},
-{
-"file": "Microraptor_mmartyniuk.png",
-"out": "3d7f452e7b.jpg"
-},
-{
-"file": "Microraptor_hind_limb_feathering_reconstruction.png",
-"out": "b57572ffa7.jpg"
-},
-{
-"file": "Microraptor_recon.jpg",
-"out": "d92fff7c53.jpg"
+"out": "44e09d3eea.jpg",
+"creature": "Microraptor",
+"rank": 0
 },
 {
 "file": "Muttaburrasaurus_NT_transparent.png",
-"out": "6a5d3a55de.jpg"
-},
-{
-"file": "Muttaburrasaurus_NT.jpg",
-"out": "a69a860135.jpg"
-},
-{
-"file": "Muttaburrasaurus_Ghedo.jpg",
-"out": "f80eb8ad5d.jpg"
-},
-{
-"file": "Muttaburrasaurus_langdoni.png",
-"out": "5cd1af9782.jpg"
-},
-{
-"file": "Muttaburrasaurus_TD.png",
-"out": "f3acb3aab5.jpg"
+"out": "6a5d3a55de.jpg",
+"creature": "Muttaburrasaurus",
+"rank": 0
 },
 {
 "file": "Tyrannosaurus_rex_Reconstruction_by_Nobu_Tamura.jpg",
-"out": "d22d125aff.jpg"
-},
-{
-"file": "Tyrannosaurus2_NT.jpg",
-"out": "904611a868.jpg"
-},
-{
-"file": "Tyrannosaurus_2016_LMR.png",
-"out": "14361684c7.jpg"
-},
-{
-"file": "Tyrannosaurus_by_Mark_P._Witton.png",
-"out": "a65ccdf48c.jpg"
-},
-{
-"file": "Tyrannosaurus_rex_by_durbed.jpg",
-"out": "f1252604e0.jpg"
+"out": "d22d125aff.jpg",
+"creature": "Tyrannosaurus",
+"rank": 0
 },
 {
 "file": "Triceratops_liveDB.jpg",
-"out": "4ed2e8c126.jpg"
-},
-{
-"file": "Juvenile_reconstruction_of_Triceratops.png",
-"out": "6541718052.jpg"
-},
-{
-"file": "Trice_wiki.jpg",
-"out": "180643f4ea.jpg"
-},
-{
-"file": "Triceratops_&_Torosaurus.jpg",
-"out": "8eb838a3d8.jpg"
-},
-{
-"file": "Triceratops_and_Leptoceratops.jpg",
-"out": "692f6d5296.jpg"
+"out": "4ed2e8c126.jpg",
+"creature": "Triceratops",
+"rank": 0
 },
 {
 "file": "Ankylosaurus_magniventris_reconstruction_nomargin.png",
-"out": "2fe6337b5d.jpg"
-},
-{
-"file": "Ankylosaurus_magniventris_reconstruction.png",
-"out": "367583730e.jpg"
-},
-{
-"file": "Mirrored_Ankylosaurus_magniventris_reconstruction.png",
-"out": "00e174cb4e.jpg"
-},
-{
-"file": "Ankylosaurus_2026.jpg",
-"out": "a4b0a998fc.jpg"
-},
-{
-"file": "Ankylosaurus_73906.JPG",
-"out": "20703affce.jpg"
+"out": "2fe6337b5d.jpg",
+"creature": "Ankylosaurus",
+"rank": 0
 },
 {
 "file": "Parasaurolophuspic_steveoc.jpg",
-"out": "04ea0eee5f.jpg"
-},
-{
-"file": "Parasaurolophuspic_steveoc.png",
-"out": "8ee6411d24.jpg"
-},
-{
-"file": "Life_reconstruction_of_Parasaurolophus_walkeri.png",
-"out": "f46c959c0d.jpg"
-},
-{
-"file": "GorgosaurusDB.jpg",
-"out": "2a5810cde1.jpg"
-},
-{
-"file": "Parasaurolophini.jpg",
-"out": "14a2628914.jpg"
+"out": "04ea0eee5f.jpg",
+"creature": "Parasaurolophus",
+"rank": 0
 },
 {
 "file": "Edmontosaurus_pounding_Albertosaurus_by_durbed.jpg",
-"out": "1b5191ac81.jpg"
-},
-{
-"file": "Edmontosaurus_reconstruction.jpg",
-"out": "1a56e4a8d1.jpg"
-},
-{
-"file": "Edmontosaurus_sp._reconstruction_(flipped).png",
-"out": "63e566236b.jpg"
-},
-{
-"file": "Edmontosaurus_sp._reconstruction.PNG",
-"out": "fcd51168b4.jpg"
-},
-{
-"file": "Life_reconstruction_of_Edmontosaurus_regalis.png",
-"out": "4968a85a3b.jpg"
+"out": "1b5191ac81.jpg",
+"creature": "Edmontosaurus",
+"rank": 0
 },
 {
 "file": "Rubeosaurus_NT_transparent.png",
-"out": "ffd72f8579.jpg"
-},
-{
-"file": "Rubeosaurus_NT.jpg",
-"out": "66b2eb133e.jpg"
-},
-{
-"file": "Styracosaurus_01_(update).png",
-"out": "7fad415349.jpg"
-},
-{
-"file": "Styracosaurus_albertensis.png",
-"out": "704259e349.jpg"
-},
-{
-"file": "Styracosaurus_BW_transparent.png",
-"out": "736ac6c5ed.jpg"
+"out": "ffd72f8579.jpg",
+"creature": "Styracosaurus",
+"rank": 0
 },
 {
 "file": "Pachycephalosaurus_Reconstruction_transparent.png",
-"out": "e4062c0584.jpg"
-},
-{
-"file": "Pachycephalosaurus_Reconstruction.jpg",
-"out": "bc118f3e71.jpg"
-},
-{
-"file": "202004_Pachycephalosaurus_wyomingensis.png",
-"out": "ede9db5496.jpg"
-},
-{
-"file": "Dakotaraptor,_Edmontosaurus,_Pachycephalosaurus_and_Tyrannosaurus.jpg",
-"out": "41efe87a33.jpg"
-},
-{
-"file": "Hell_Creek_pachycephalosaurs.jpg",
-"out": "8ba931b13d.jpg"
+"out": "e4062c0584.jpg",
+"creature": "Pachycephalosaurus",
+"rank": 0
 },
 {
 "file": "Einiosaurus_and_Maiasaura.jpg",
-"out": "e9dd540a7f.jpg"
-},
-{
-"file": "Maiasaura_BW.jpg",
-"out": "8137f4986f.jpg"
-},
-{
-"file": "Maiasaura_peeblesorum.png",
-"out": "0f8da0a8fc.jpg"
-},
-{
-"file": "Maiasaura_TD.png",
-"out": "c9c7fef94e.jpg"
+"out": "e9dd540a7f.jpg",
+"creature": "Maiasaura",
+"rank": 0
 },
 {
 "file": "The_christmas_velociraptor_by_durbed.jpg",
-"out": "13f6dda2c0.jpg"
-},
-{
-"file": "Velociraptor_restraining_an_oviraptorosaur_by_durbed.jpg",
-"out": "bd8a1ed6f6.jpg"
-},
-{
-"file": "Velociraptor_recon.png",
-"out": "e4798ef018.jpg"
-},
-{
-"file": "Velociraptor_Restoration.png",
-"out": "552ebadde4.jpg"
-},
-{
-"file": "Fred_Wierum_Velociraptor.png",
-"out": "eea2ffaadb.jpg"
+"out": "13f6dda2c0.jpg",
+"creature": "Velociraptor",
+"rank": 0
 },
 {
 "file": "Protoceratops_andrewsi_Restoration.png",
-"out": "842db42766.jpg"
-},
-{
-"file": "Protoceratops_hellenikorhinus_Restoration.png",
-"out": "ac227e0caa.jpg"
-},
-{
-"file": "Protoceratops_reconstruction.png",
-"out": "aec808c719.jpg"
-},
-{
-"file": "Nesting_Protoceratops.jpg",
-"out": "49b03e9e5e.jpg"
-},
-{
-"file": "Protoceratops_693.JPG",
-"out": "8440aae5c1.jpg"
+"out": "842db42766.jpg",
+"creature": "Protoceratops",
+"rank": 0
 },
 {
 "file": "Yulong_NT.jpg",
-"out": "65f7aeed57.jpg"
-},
-{
-"file": "Oviraptor_Restoration.png",
-"out": "f344d7175f.jpg"
-},
-{
-"file": "Zamyn_Khond_oviraptorid_Restoration.png",
-"out": "dff6179448.jpg"
-},
-{
-"file": "Oviraptor_(2).jpg",
-"out": "2d1fe70c9b.jpg"
-},
-{
-"file": "Oviraptor_digital1.jpg",
-"out": "247de33de7.jpg"
+"out": "65f7aeed57.jpg",
+"creature": "Oviraptor",
+"rank": 0
 },
 {
 "file": "Gallimimus_Steveoc86_(flipped).jpg",
-"out": "7e9f3b1471.jpg"
-},
-{
-"file": "Gallimimus_Steveoc86_(mirrored).jpg",
-"out": "b3596ced8d.jpg"
-},
-{
-"file": "Gallimimus_Steveoc86.jpg",
-"out": "13531c3ab3.jpg"
-},
-{
-"file": "Gallimimus_Restoration.png",
-"out": "e5d0260269.jpg"
-},
-{
-"file": "Gallimimus.jpg",
-"out": "1dfc62f869.jpg"
+"out": "7e9f3b1471.jpg",
+"creature": "Gallimimus",
+"rank": 0
 },
 {
 "file": "Therizinosaurus_NT.jpg",
-"out": "accd283652.jpg"
-},
-{
-"file": "Therizinosaurus_cheloniformis_restoration.jpg",
-"out": "b8d8760710.jpg"
-},
-{
-"file": "Therizinosaurus_life_restoration.jpg",
-"out": "9e0130e8b2.jpg"
-},
-{
-"file": "Therizinosaurus_Restoration.png",
-"out": "9c7b374033.jpg"
-},
-{
-"file": "Therizinosaurus_6_by_johnson_mortimer-da8hjx0.jpg",
-"out": "31bb038818.jpg"
+"out": "accd283652.jpg",
+"creature": "Therizinosaurus",
+"rank": 0
 },
 {
 "file": "Spinosaurus_durbed.jpg",
-"out": "71ae2c0eef.jpg"
-},
-{
-"file": "Life_reconstruction_of_Spinosaurus_aegyptiacus.png",
-"out": "9b16859d5d.jpg"
-},
-{
-"file": "Spinosauridae_family_genus_live_restoration.jpg",
-"out": "b90cd87364.jpg"
-},
-{
-"file": "Spinosaurus_2020_reconstruction.jpg",
-"out": "7020e5a5ff.jpg"
-},
-{
-"file": "Spinosaurus_aegyptiacus_life_reconstruction.png",
-"out": "e4b57f7a94.jpg"
+"out": "71ae2c0eef.jpg",
+"creature": "Spinosaurus",
+"rank": 0
 },
 {
 "file": "Giganotos_Db.jpg",
-"out": "8a17288e09.jpg"
-},
-{
-"file": "Giganotosaurus_carolinii_by_durbed.jpg",
-"out": "7415e291de.jpg"
-},
-{
-"file": "Andesaurus_Giganotosaurus.jpg",
-"out": "be12a01bc9.jpg"
-},
-{
-"file": "Giganotosaurus_BW.jpg",
-"out": "8b424b4efc.jpg"
-},
-{
-"file": "Giganotosaurus_carolinii_colored_pencil_drawing.jpg",
-"out": "3d5f2137e1.jpg"
+"out": "8a17288e09.jpg",
+"creature": "Giganotosaurus",
+"rank": 0
 },
 {
 "file": "Carnotaurus_Reconstruction_(2022).png",
-"out": "8162dd3fae.jpg"
-},
-{
-"file": "Carnotaurus_sastrei_life_reconstruction.png",
-"out": "5889203ec5.jpg"
-},
-{
-"file": "Carnotaurus_sastrei_Reconstruction.jpg",
-"out": "10dd28ad27.jpg"
-},
-{
-"file": "Carnotaurus_0695.jpg",
-"out": "8c3be07e9c.jpg"
-},
-{
-"file": "Carnotaurus_2017.png",
-"out": "8aef72e6db.jpg"
+"out": "8162dd3fae.jpg",
+"creature": "Carnotaurus",
+"rank": 0
 },
 {
 "file": "Argentinosaurus_digital_clay_reconstruction.png",
-"out": "fb2633e07c.jpg"
-},
-{
-"file": "Argentinosaurus_BW_(flipped).jpg",
-"out": "a69b6c6098.jpg"
-},
-{
-"file": "Argentinosaurus_BW.jpg",
-"out": "e1bed711ea.jpg"
-},
-{
-"file": "Argentinosaurus_TD.png",
-"out": "db46638b19.jpg"
-},
-{
-"file": "Argentinosaurus-at-WIS.jpg",
-"out": "513f256494.jpg"
+"out": "fb2633e07c.jpg",
+"creature": "Argentinosaurus",
+"rank": 0
 },
 {
 "file": "Majungasaurus_DB.jpg",
-"out": "51cefdf324.jpg"
-},
-{
-"file": "Majungasaurus_90EJV.JPG",
-"out": "5fb5a22238.jpg"
-},
-{
-"file": "Majungasaurus_BW_(flipped).jpg",
-"out": "e4979f50a9.jpg"
-},
-{
-"file": "Majungasaurus_BW.jpg",
-"out": "6bc28bda24.jpg"
-},
-{
-"file": "Majungasaurus_SW.png",
-"out": "cc04d52888.jpg"
+"out": "51cefdf324.jpg",
+"creature": "Majungasaurus",
+"rank": 0
 },
 {
 "file": "Dimorphodon2DB.jpg",
-"out": "36ba60a187.jpg"
-},
-{
-"file": "Dimorphodon,_Pterodactylus,_Rhamphorhynchus-_Hutchinson_1983,_Plate_XII,_\"GROUP_OF_SMALL_FLYING_DRAGONS,_OR_PTERODACTYLS.\"_01.png",
-"out": "26670587f7.jpg"
-},
-{
-"file": "Dimorphodon.png",
-"out": "41caa9e5b3.jpg"
-},
-{
-"file": "Dimorphodon2DB_white_background.jpg",
-"out": "2675092737.jpg"
-},
-{
-"file": "Dorygnathus_banthensis_&_Dimorphodon_macronyx.jpg",
-"out": "e15b3b46aa.jpg"
+"out": "36ba60a187.jpg",
+"creature": "Dimorphodon",
+"rank": 0
 },
 {
 "file": "Pterodactylus_BMMS7_life.png",
-"out": "a0920d9574.jpg"
-},
-{
-"file": "Hermann_pterodactylus_restoration1.png",
-"out": "f366372a11.jpg"
-},
-{
-"file": "Hermann_pterodactylus_restoration2.jpg",
-"out": "bd0e7fc7bf.jpg"
-},
-{
-"file": "Pterodactyl_reconstruction_Newman_1843.jpg",
-"out": "5a501d56fa.jpg"
-},
-{
-"file": "Pterodactylus_reconstruction,_from_Abel,_O._(1919)._Die_St\u00e4mme_der_Wirbeltiere.jpg",
-"out": "2a5d3d40f7.jpg"
+"out": "a0920d9574.jpg",
+"creature": "Pterodactylus",
+"rank": 0
 },
 {
 "file": "Pteranodon_NT.jpg",
-"out": "21f5214714.jpg"
-},
-{
-"file": "Pteranodon_longiceps_mmartyniuk_wiki.png",
-"out": "1f98dc4b08.jpg"
-},
-{
-"file": "PSM_V60_D324_Restoration_of_pteranodon.png",
-"out": "c283ddfa7b.jpg"
-},
-{
-"file": "Pteranodon_pair,_from_Osborn,_H._F._(1917)._The_origin_and_evolution_of_life,_on_the_theory_of_action,_reaction_and_interaction_of_energy.jpg",
-"out": "23c7a9e986.jpg"
-},
-{
-"file": "Pteranodontians_and_mosasaur.jpg",
-"out": "8439df1d4b.jpg"
+"out": "21f5214714.jpg",
+"creature": "Pteranodon",
+"rank": 0
 },
 {
 "file": "Life_restoration_of_a_group_of_giant_azhdarchids,_Quetzalcoatlus_northropi,_foraging_on_a_Cretaceous_fern_prairie.png",
-"out": "6bcc402b3e.jpg"
-},
-{
-"file": "Quetzalcoatlus_northropi_skeletal_reconstruction.jpg",
-"out": "8d1f3ef039.jpg"
-},
-{
-"file": "Quetzaloatlus_lawsoni_skeletal_reconstruction.jpg",
-"out": "721ebc81c1.jpg"
-},
-{
-"file": "Quetzalcoatlus_by_johnson_mortimer-d9n2b06.jpg",
-"out": "7a9a9e424d.jpg"
-},
-{
-"file": "Quetzalcoatlus_by_johnson_mortimer-d9n2bd2.jpg",
-"out": "0441a216d1.jpg"
+"out": "6bcc402b3e.jpg",
+"creature": "Quetzalcoatlus",
+"rank": 0
 },
 {
 "file": "Ichthyosaurus_anningae_trio_NT_small.jpg",
-"out": "16124a1415.jpg"
-},
-{
-"file": "CharmouthMudstone_NT.jpg",
-"out": "21b6a9e8e8.jpg"
-},
-{
-"file": "Ichthyosaurus_communis_juvenile_Skeletal_Reconstruction.png",
-"out": "c6f1f04cb9.jpg"
-},
-{
-"file": "Ichthyosaur_and_Plesiosaur.jpg",
-"out": "c3dc79e253.jpg"
-},
-{
-"file": "Ichthyosaurus_BW.jpg",
-"out": "3fde5fa3b9.jpg"
+"out": "16124a1415.jpg",
+"creature": "Ichthyosaurus",
+"rank": 0
 },
 {
 "file": "Plesiosaurus_3DB.jpg",
-"out": "305eabae4c.jpg"
-},
-{
-"file": "Plesiosaurus_dolich1DB.jpg",
-"out": "65162c8819.jpg"
-},
-{
-"file": "CharmouthMudstone_NT.jpg",
-"out": "21b6a9e8e8.jpg"
-},
-{
-"file": "PSM_V53_D230_Plesiosaur_restored_by_s_w_williston.jpg",
-"out": "c932346f71.jpg"
-},
-{
-"file": "202006_Plesiosaurus_dolichodeirus.png",
-"out": "ee7cc0dd39.jpg"
+"out": "305eabae4c.jpg",
+"creature": "Plesiosaurus",
+"rank": 0
 },
 {
 "file": "Liopleurodon_ferox_Tubingen_2.JPG",
-"out": "5cc78a0351.jpg"
-},
-{
-"file": "Ejemplares_de_un_Liopleurodon_ferox,_un_Carcharocles_megalodon_y_un_Livyatan_melvillei_de_abajo_hacia_arriba_respectivamente.jpg",
-"out": "8999215524.jpg"
-},
-{
-"file": "Liopleurodon_after_Tarlo.jpg",
-"out": "e229a4b56e.jpg"
-},
-{
-"file": "Liopleurodon_attacking_Hybodont_sharks.png",
-"out": "b45fbe5fcc.jpg"
-},
-{
-"file": "Liopleurodon_by_Cody_Lake.png",
-"out": "ee65f0739a.jpg"
+"out": "5cc78a0351.jpg",
+"creature": "Liopleurodon",
+"rank": 0
 },
 {
 "file": "Elasmosaurus_NT_cropped.jpg",
-"out": "459cdff92f.jpg"
-},
-{
-"file": "Elasmosaurus_NT.jpg",
-"out": "129f2019ca.jpg"
-},
-{
-"file": "Elasmosaurus_trio_hunting_Hesperornis,_from_Osborn,_H._F._(1917)._The_origin_and_evolution_of_life,_on_the_theory_of_action,_reaction_and_interaction_of_energy.jpg",
-"out": "2d0d3ddf3a.jpg"
-},
-{
-"file": "Elasmosaurus_platyurus_(transparent).png",
-"out": "7044400925.jpg"
-},
-{
-"file": "Elasmosaurus_platyurus_paleobiology.jpg",
-"out": "8721e6b464.jpg"
+"out": "459cdff92f.jpg",
+"creature": "Elasmosaurus",
+"rank": 0
 },
 {
 "file": "Mosasaurus_missouriensis_NT.png",
-"out": "fea899db9d.jpg"
-},
-{
-"file": "Mosasaurus_beaugei1DB.jpg",
-"out": "14034138e5.jpg"
-},
-{
-"file": "Mosasaurus_hoffmanni_life.jpg",
-"out": "d01f481326.jpg"
-},
-{
-"file": "Mosasaurus_21copy.jpg",
-"out": "030096252b.jpg"
-},
-{
-"file": "Mosasaurus_BW.jpg",
-"out": "6238266890.jpg"
+"out": "fea899db9d.jpg",
+"creature": "Mosasaurus",
+"rank": 0
 },
 {
 "file": "Deinosuchus_hatcheri.png",
-"out": "b1a8396293.jpg"
+"out": "b1a8396293.jpg",
+"creature": "Deinosuchus",
+"rank": 0
+},
+{
+"file": "Herrerasaurus_DB.jpg",
+"out": "e28ad7738b.jpg",
+"creature": "Herrerasaurus",
+"rank": 1
+},
+{
+"file": "Eoraptor_lunensis_recon.jpg",
+"out": "aed9864802.jpg",
+"creature": "Eoraptor",
+"rank": 1
+},
+{
+"file": "Coelophysis_bauri_illustration.jpg",
+"out": "8cd7d22a6d.jpg",
+"creature": "Coelophysis",
+"rank": 1
+},
+{
+"file": "Life_restoration_of_Plateosaurus_trossingensis.jpg",
+"out": "d973b9ed49.jpg",
+"creature": "Plateosaurus",
+"rank": 1
+},
+{
+"file": "Dilophosaurus_reconstruccion.png",
+"out": "fb98c1a1b5.jpg",
+"creature": "Dilophosaurus",
+"rank": 1
+},
+{
+"file": "Cryolophosaurus_ellioti_2022_Reconstruction.png",
+"out": "cadf6b4a00.jpg",
+"creature": "Cryolophosaurus",
+"rank": 1
+},
+{
+"file": "1824_-_Megalosaurus.png",
+"out": "a85638fbec.jpg",
+"creature": "Megalosaurus",
+"rank": 1
+},
+{
+"file": "Saurophaganax_NT.jpg",
+"out": "b61f044f91.jpg",
+"creature": "Allosaurus",
+"rank": 1
+},
+{
+"file": "Stegosaurus_stenops_sophie_wiki_martyniuk_flipped.png",
+"out": "731a40b1ae.jpg",
+"creature": "Stegosaurus",
+"rank": 1
+},
+{
+"file": "Brachiosaurus_DB_flipped.jpg",
+"out": "cb2c17867d.jpg",
+"creature": "Brachiosaurus",
+"rank": 1
+},
+{
+"file": "Possible_Diplodocus_Cervical_Neck_Reconstruction.jpg",
+"out": "f6398fc4e6.jpg",
+"creature": "Diplodocus",
+"rank": 1
+},
+{
+"file": "Apatosaurus_louisae_by_durbed.jpg",
+"out": "4414fe6e0a.jpg",
+"creature": "Apatosaurus",
+"rank": 1
+},
+{
+"file": "Ceratosaurus_life_restoration.jpg",
+"out": "cb031840f7.jpg",
+"creature": "Ceratosaurus",
+"rank": 1
+},
+{
+"file": "Archaeopteryx_NT.jpg",
+"out": "f976f3f569.jpg",
+"creature": "Archaeopteryx",
+"rank": 1
+},
+{
+"file": "Compsognathus_reconstruction,_from_Abel,_O._(1912)._Grundz\u00fcge_der_Palaeobiologie_der_Wirbeltiere.jpg",
+"out": "d0b052f43a.jpg",
+"creature": "Compsognathus",
+"rank": 1
+},
+{
+"file": "Mamenchisaurus_youngi_steveoc_86.jpg",
+"out": "35b386cd4c.jpg",
+"creature": "Mamenchisaurus",
+"rank": 1
+},
+{
+"file": "Kentrosaurus_NT.jpg",
+"out": "4d8db7a58b.jpg",
+"creature": "Kentrosaurus",
+"rank": 1
+},
+{
+"file": "Iguanodon_new_NT.jpg",
+"out": "80d39e6cf5.jpg",
+"creature": "Iguanodon",
+"rank": 1
+},
+{
+"file": "Baryonyx_life_restoration.jpg",
+"out": "62244b4042.jpg",
+"creature": "Baryonyx",
+"rank": 1
+},
+{
+"file": "Deinonychus_by_Durbed.png",
+"out": "b1df3ed9f4.jpg",
+"creature": "Deinonychus",
+"rank": 1
+},
+{
+"file": "Microraptor_mmartyniuk_true_colors.png",
+"out": "b9eb619b11.jpg",
+"creature": "Microraptor",
+"rank": 1
+},
+{
+"file": "Muttaburrasaurus_NT.jpg",
+"out": "a69a860135.jpg",
+"creature": "Muttaburrasaurus",
+"rank": 1
+},
+{
+"file": "Tyrannosaurus2_NT.jpg",
+"out": "904611a868.jpg",
+"creature": "Tyrannosaurus",
+"rank": 1
+},
+{
+"file": "Juvenile_reconstruction_of_Triceratops.png",
+"out": "6541718052.jpg",
+"creature": "Triceratops",
+"rank": 1
+},
+{
+"file": "Ankylosaurus_magniventris_reconstruction.png",
+"out": "367583730e.jpg",
+"creature": "Ankylosaurus",
+"rank": 1
+},
+{
+"file": "Parasaurolophuspic_steveoc.png",
+"out": "8ee6411d24.jpg",
+"creature": "Parasaurolophus",
+"rank": 1
+},
+{
+"file": "Edmontosaurus_reconstruction.jpg",
+"out": "1a56e4a8d1.jpg",
+"creature": "Edmontosaurus",
+"rank": 1
+},
+{
+"file": "Rubeosaurus_NT.jpg",
+"out": "66b2eb133e.jpg",
+"creature": "Styracosaurus",
+"rank": 1
+},
+{
+"file": "Pachycephalosaurus_Reconstruction.jpg",
+"out": "bc118f3e71.jpg",
+"creature": "Pachycephalosaurus",
+"rank": 1
+},
+{
+"file": "Maiasaura_BW.jpg",
+"out": "8137f4986f.jpg",
+"creature": "Maiasaura",
+"rank": 1
+},
+{
+"file": "Velociraptor_restraining_an_oviraptorosaur_by_durbed.jpg",
+"out": "bd8a1ed6f6.jpg",
+"creature": "Velociraptor",
+"rank": 1
+},
+{
+"file": "Protoceratops_hellenikorhinus_Restoration.png",
+"out": "ac227e0caa.jpg",
+"creature": "Protoceratops",
+"rank": 1
+},
+{
+"file": "Oviraptor_Restoration.png",
+"out": "f344d7175f.jpg",
+"creature": "Oviraptor",
+"rank": 1
+},
+{
+"file": "Gallimimus_Steveoc86_(mirrored).jpg",
+"out": "b3596ced8d.jpg",
+"creature": "Gallimimus",
+"rank": 1
+},
+{
+"file": "Therizinosaurus_cheloniformis_restoration.jpg",
+"out": "b8d8760710.jpg",
+"creature": "Therizinosaurus",
+"rank": 1
+},
+{
+"file": "Life_reconstruction_of_Spinosaurus_aegyptiacus.png",
+"out": "9b16859d5d.jpg",
+"creature": "Spinosaurus",
+"rank": 1
+},
+{
+"file": "Giganotosaurus_carolinii_by_durbed.jpg",
+"out": "7415e291de.jpg",
+"creature": "Giganotosaurus",
+"rank": 1
+},
+{
+"file": "Carnotaurus_sastrei_life_reconstruction.png",
+"out": "5889203ec5.jpg",
+"creature": "Carnotaurus",
+"rank": 1
+},
+{
+"file": "Argentinosaurus_BW_(flipped).jpg",
+"out": "a69b6c6098.jpg",
+"creature": "Argentinosaurus",
+"rank": 1
+},
+{
+"file": "Majungasaurus_90EJV.JPG",
+"out": "5fb5a22238.jpg",
+"creature": "Majungasaurus",
+"rank": 1
+},
+{
+"file": "Dimorphodon,_Pterodactylus,_Rhamphorhynchus-_Hutchinson_1983,_Plate_XII,_\"GROUP_OF_SMALL_FLYING_DRAGONS,_OR_PTERODACTYLS.\"_01.png",
+"out": "26670587f7.jpg",
+"creature": "Dimorphodon",
+"rank": 1
+},
+{
+"file": "Hermann_pterodactylus_restoration1.png",
+"out": "f366372a11.jpg",
+"creature": "Pterodactylus",
+"rank": 1
+},
+{
+"file": "Pteranodon_longiceps_mmartyniuk_wiki.png",
+"out": "1f98dc4b08.jpg",
+"creature": "Pteranodon",
+"rank": 1
+},
+{
+"file": "Quetzalcoatlus_northropi_skeletal_reconstruction.jpg",
+"out": "8d1f3ef039.jpg",
+"creature": "Quetzalcoatlus",
+"rank": 1
+},
+{
+"file": "CharmouthMudstone_NT.jpg",
+"out": "21b6a9e8e8.jpg",
+"creature": "Ichthyosaurus",
+"rank": 1
+},
+{
+"file": "Plesiosaurus_dolich1DB.jpg",
+"out": "65162c8819.jpg",
+"creature": "Plesiosaurus",
+"rank": 1
+},
+{
+"file": "Ejemplares_de_un_Liopleurodon_ferox,_un_Carcharocles_megalodon_y_un_Livyatan_melvillei_de_abajo_hacia_arriba_respectivamente.jpg",
+"out": "8999215524.jpg",
+"creature": "Liopleurodon",
+"rank": 1
+},
+{
+"file": "Elasmosaurus_NT.jpg",
+"out": "129f2019ca.jpg",
+"creature": "Elasmosaurus",
+"rank": 1
+},
+{
+"file": "Mosasaurus_beaugei1DB.jpg",
+"out": "14034138e5.jpg",
+"creature": "Mosasaurus",
+"rank": 1
 },
 {
 "file": "32._Deinosuchus.jpg",
-"out": "760e84df8b.jpg"
+"out": "760e84df8b.jpg",
+"creature": "Deinosuchus",
+"rank": 1
+},
+{
+"file": "Herrerasaurus_reconstruction_(flipped).jpg",
+"out": "c3c422d2b6.jpg",
+"creature": "Herrerasaurus",
+"rank": 2
+},
+{
+"file": "Eoraptor_resto._01.png",
+"out": "4d9db84216.jpg",
+"creature": "Eoraptor",
+"rank": 2
+},
+{
+"file": "Coelophysis_bauriNV.jpg",
+"out": "9e21a5780f.jpg",
+"creature": "Coelophysis",
+"rank": 2
+},
+{
+"file": "Plateosaurus_reconstruction,_from_Abel,_O._(1919)._Die_St\u00e4mme_der_Wirbeltiere.jpg",
+"out": "91f1a4fd7c.jpg",
+"creature": "Plateosaurus",
+"rank": 2
+},
+{
+"file": "Life_reconstruction_of_Dilophosaurus_wetherilli.png",
+"out": "351fac939c.jpg",
+"creature": "Dilophosaurus",
+"rank": 2
+},
+{
+"file": "Cryolophosaurus_reconstruction_(flipped).jpg",
+"out": "bf27925e5c.jpg",
+"creature": "Cryolophosaurus",
+"rank": 2
+},
+{
+"file": "Megalo_and_Cetio.jpg",
+"out": "ecabded29c.jpg",
+"creature": "Megalosaurus",
+"rank": 2
+},
+{
+"file": "Allosaurus_Juvenile_Reconstruction.jpg",
+"out": "6b63cfbedf.jpg",
+"creature": "Allosaurus",
+"rank": 2
+},
+{
+"file": "Stegosaurus_stenops_sophie_wiki_martyniuk.png",
+"out": "fbaee449da.jpg",
+"creature": "Stegosaurus",
+"rank": 2
+},
+{
+"file": "Brachiosaurus_DB.jpg",
+"out": "d91f70a1fb.jpg",
+"creature": "Brachiosaurus",
+"rank": 2
+},
+{
+"file": "SeismosaurusDB.jpg",
+"out": "44d730a292.jpg",
+"creature": "Diplodocus",
+"rank": 2
+},
+{
+"file": "Apatosaurus_reconstruction,_from_US_government_pamphlet_\"The_Dinosaur_Quarry\",_1958.jpg",
+"out": "42c7c9d4e3.jpg",
+"creature": "Apatosaurus",
+"rank": 2
+},
+{
+"file": "Life_reconstruction_of_Ceratosaurus_nasicornis.png",
+"out": "7da53a92cc.jpg",
+"creature": "Ceratosaurus",
+"rank": 2
+},
+{
+"file": "Archaeopteryx2_NT.jpg",
+"out": "d72a8d1aa1.jpg",
+"creature": "Archaeopteryx",
+"rank": 2
+},
+{
+"file": "Compsognathus_restoration_(1868).jpg",
+"out": "c8e7b320e8.jpg",
+"creature": "Compsognathus",
+"rank": 2
+},
+{
+"file": "Mamenchisaurus_and_Chialingosaurus.jpg",
+"out": "d24fe91d8a.jpg",
+"creature": "Mamenchisaurus",
+"rank": 2
+},
+{
+"file": "Kentrosaurus_digital_clay_reconstruction.png",
+"out": "a480549205.jpg",
+"creature": "Kentrosaurus",
+"rank": 2
+},
+{
+"file": "Iguanodon_NT.jpg",
+"out": "2b5456804e.jpg",
+"creature": "Iguanodon",
+"rank": 2
+},
+{
+"file": "Baryonyx_walkeri_restoration.jpg",
+"out": "923a1bedd6.jpg",
+"creature": "Baryonyx",
+"rank": 2
+},
+{
+"file": "Deinonychus_Steveoc.jpg",
+"out": "ed761764eb.jpg",
+"creature": "Deinonychus",
+"rank": 2
+},
+{
+"file": "Microraptor_mmartyniuk.png",
+"out": "3d7f452e7b.jpg",
+"creature": "Microraptor",
+"rank": 2
+},
+{
+"file": "Muttaburrasaurus_Ghedo.jpg",
+"out": "f80eb8ad5d.jpg",
+"creature": "Muttaburrasaurus",
+"rank": 2
+},
+{
+"file": "Tyrannosaurus_2016_LMR.png",
+"out": "14361684c7.jpg",
+"creature": "Tyrannosaurus",
+"rank": 2
+},
+{
+"file": "Trice_wiki.jpg",
+"out": "180643f4ea.jpg",
+"creature": "Triceratops",
+"rank": 2
+},
+{
+"file": "Mirrored_Ankylosaurus_magniventris_reconstruction.png",
+"out": "00e174cb4e.jpg",
+"creature": "Ankylosaurus",
+"rank": 2
+},
+{
+"file": "Life_reconstruction_of_Parasaurolophus_walkeri.png",
+"out": "f46c959c0d.jpg",
+"creature": "Parasaurolophus",
+"rank": 2
+},
+{
+"file": "Edmontosaurus_sp._reconstruction_(flipped).png",
+"out": "63e566236b.jpg",
+"creature": "Edmontosaurus",
+"rank": 2
+},
+{
+"file": "Styracosaurus_01_(update).png",
+"out": "7fad415349.jpg",
+"creature": "Styracosaurus",
+"rank": 2
+},
+{
+"file": "202004_Pachycephalosaurus_wyomingensis.png",
+"out": "ede9db5496.jpg",
+"creature": "Pachycephalosaurus",
+"rank": 2
+},
+{
+"file": "Maiasaura_peeblesorum.png",
+"out": "0f8da0a8fc.jpg",
+"creature": "Maiasaura",
+"rank": 2
+},
+{
+"file": "Velociraptor_recon.png",
+"out": "e4798ef018.jpg",
+"creature": "Velociraptor",
+"rank": 2
+},
+{
+"file": "Protoceratops_reconstruction.png",
+"out": "aec808c719.jpg",
+"creature": "Protoceratops",
+"rank": 2
+},
+{
+"file": "Zamyn_Khond_oviraptorid_Restoration.png",
+"out": "dff6179448.jpg",
+"creature": "Oviraptor",
+"rank": 2
+},
+{
+"file": "Gallimimus_Steveoc86.jpg",
+"out": "13531c3ab3.jpg",
+"creature": "Gallimimus",
+"rank": 2
+},
+{
+"file": "Therizinosaurus_life_restoration.jpg",
+"out": "9e0130e8b2.jpg",
+"creature": "Therizinosaurus",
+"rank": 2
+},
+{
+"file": "Spinosauridae_family_genus_live_restoration.jpg",
+"out": "b90cd87364.jpg",
+"creature": "Spinosaurus",
+"rank": 2
+},
+{
+"file": "Andesaurus_Giganotosaurus.jpg",
+"out": "be12a01bc9.jpg",
+"creature": "Giganotosaurus",
+"rank": 2
+},
+{
+"file": "Carnotaurus_sastrei_Reconstruction.jpg",
+"out": "10dd28ad27.jpg",
+"creature": "Carnotaurus",
+"rank": 2
+},
+{
+"file": "Argentinosaurus_BW.jpg",
+"out": "e1bed711ea.jpg",
+"creature": "Argentinosaurus",
+"rank": 2
+},
+{
+"file": "Majungasaurus_BW_(flipped).jpg",
+"out": "e4979f50a9.jpg",
+"creature": "Majungasaurus",
+"rank": 2
+},
+{
+"file": "Dimorphodon.png",
+"out": "41caa9e5b3.jpg",
+"creature": "Dimorphodon",
+"rank": 2
+},
+{
+"file": "Hermann_pterodactylus_restoration2.jpg",
+"out": "bd0e7fc7bf.jpg",
+"creature": "Pterodactylus",
+"rank": 2
+},
+{
+"file": "PSM_V60_D324_Restoration_of_pteranodon.png",
+"out": "c283ddfa7b.jpg",
+"creature": "Pteranodon",
+"rank": 2
+},
+{
+"file": "Quetzaloatlus_lawsoni_skeletal_reconstruction.jpg",
+"out": "721ebc81c1.jpg",
+"creature": "Quetzalcoatlus",
+"rank": 2
+},
+{
+"file": "Ichthyosaurus_communis_juvenile_Skeletal_Reconstruction.png",
+"out": "c6f1f04cb9.jpg",
+"creature": "Ichthyosaurus",
+"rank": 2
+},
+{
+"file": "CharmouthMudstone_NT.jpg",
+"out": "21b6a9e8e8.jpg",
+"creature": "Plesiosaurus",
+"rank": 2
+},
+{
+"file": "Liopleurodon_after_Tarlo.jpg",
+"out": "e229a4b56e.jpg",
+"creature": "Liopleurodon",
+"rank": 2
+},
+{
+"file": "Elasmosaurus_trio_hunting_Hesperornis,_from_Osborn,_H._F._(1917)._The_origin_and_evolution_of_life,_on_the_theory_of_action,_reaction_and_interaction_of_energy.jpg",
+"out": "2d0d3ddf3a.jpg",
+"creature": "Elasmosaurus",
+"rank": 2
+},
+{
+"file": "Mosasaurus_hoffmanni_life.jpg",
+"out": "d01f481326.jpg",
+"creature": "Mosasaurus",
+"rank": 2
 },
 {
 "file": "Deinosuchus_hatcheri.JPG",
-"out": "6951f09d1c.jpg"
+"out": "6951f09d1c.jpg",
+"creature": "Deinosuchus",
+"rank": 2
+},
+{
+"file": "Herrerasaurus_reconstruction.jpg",
+"out": "2ec340c09e.jpg",
+"creature": "Herrerasaurus",
+"rank": 3
+},
+{
+"file": "Eoraptor_0573.JPG",
+"out": "8b99e5a5c7.jpg",
+"creature": "Eoraptor",
+"rank": 3
+},
+{
+"file": "Coelophysis_Jeff_Martz_(flipped).jpg",
+"out": "d8fc734e0c.jpg",
+"creature": "Coelophysis",
+"rank": 3
+},
+{
+"file": "Plateosaurus_reconstruction,_from_Osborn,_H._F._(1917)._The_origin_and_evolution_of_life,_on_the_theory_of_action,_reaction_and_interaction_of_energy.jpg",
+"out": "1ea7c9f9ee.jpg",
+"creature": "Plateosaurus",
+"rank": 3
+},
+{
+"file": "Dilophosaurus_039AD.JPG",
+"out": "914fd04ee9.jpg",
+"creature": "Dilophosaurus",
+"rank": 3
+},
+{
+"file": "Cryolophosaurus_reconstruction.jpg",
+"out": "9833a5154a.jpg",
+"creature": "Cryolophosaurus",
+"rank": 3
+},
+{
+"file": "Megalosaurus_0289.JPG",
+"out": "9ec72750cf.jpg",
+"creature": "Megalosaurus",
+"rank": 3
+},
+{
+"file": "Allosaurus_Life_Reconstruction.jpg",
+"out": "333419291e.jpg",
+"creature": "Allosaurus",
+"rank": 3
+},
+{
+"file": "Stegosaurus_stenops_Life_Reconstruction_(flipped).png",
+"out": "5fd6761e78.jpg",
+"creature": "Stegosaurus",
+"rank": 3
+},
+{
+"file": "202009_Brachiosaurus_altithorax.png",
+"out": "0776fa9ca5.jpg",
+"creature": "Brachiosaurus",
+"rank": 3
+},
+{
+"file": "202005_Diplodocus_carnegii.png",
+"out": "7ae3b970c0.jpg",
+"creature": "Diplodocus",
+"rank": 3
+},
+{
+"file": "Reconstrucion_de_Apatosaurus.jpg",
+"out": "64faaad910.jpg",
+"creature": "Apatosaurus",
+"rank": 3
+},
+{
+"file": "Cerato._nasicornis_PUT_500.JPG",
+"out": "c096928ea5.jpg",
+"creature": "Ceratosaurus",
+"rank": 3
+},
+{
+"file": "Archaeopteryx_lithographica_by_durbed.jpg",
+"out": "33ee9fa301.jpg",
+"creature": "Archaeopteryx",
+"rank": 3
+},
+{
+"file": "Archaeopteryx,_Compsognathus_and_Rhamphorhynchus_by_Knight.jpg",
+"out": "f1b9ed272e.jpg",
+"creature": "Compsognathus",
+"rank": 3
+},
+{
+"file": "Mamenchisaurus_sanjiangensis.png",
+"out": "cdeb16f6d4.jpg",
+"creature": "Mamenchisaurus",
+"rank": 3
+},
+{
+"file": "Kentrosaurus_005.JPG",
+"out": "175f536063.jpg",
+"creature": "Kentrosaurus",
+"rank": 3
+},
+{
+"file": "\"Paulodon\"_(Iguanodon)_galvensis.png",
+"out": "1b8e260022.jpg",
+"creature": "Iguanodon",
+"rank": 3
+},
+{
+"file": "Life_reconstruction_of_Baryonyx_walkeri.png",
+"out": "68f720046f.jpg",
+"creature": "Baryonyx",
+"rank": 3
+},
+{
+"file": "Deinonychus_Restoration.png",
+"out": "1e516c27fc.jpg",
+"creature": "Deinonychus",
+"rank": 3
+},
+{
+"file": "Microraptor_hind_limb_feathering_reconstruction.png",
+"out": "b57572ffa7.jpg",
+"creature": "Microraptor",
+"rank": 3
+},
+{
+"file": "Muttaburrasaurus_langdoni.png",
+"out": "5cd1af9782.jpg",
+"creature": "Muttaburrasaurus",
+"rank": 3
+},
+{
+"file": "Tyrannosaurus_by_Mark_P._Witton.png",
+"out": "a65ccdf48c.jpg",
+"creature": "Tyrannosaurus",
+"rank": 3
+},
+{
+"file": "Triceratops_&_Torosaurus.jpg",
+"out": "8eb838a3d8.jpg",
+"creature": "Triceratops",
+"rank": 3
+},
+{
+"file": "Ankylosaurus_2026.jpg",
+"out": "a4b0a998fc.jpg",
+"creature": "Ankylosaurus",
+"rank": 3
+},
+{
+"file": "GorgosaurusDB.jpg",
+"out": "2a5810cde1.jpg",
+"creature": "Parasaurolophus",
+"rank": 3
+},
+{
+"file": "Edmontosaurus_sp._reconstruction.PNG",
+"out": "fcd51168b4.jpg",
+"creature": "Edmontosaurus",
+"rank": 3
+},
+{
+"file": "Styracosaurus_albertensis.png",
+"out": "704259e349.jpg",
+"creature": "Styracosaurus",
+"rank": 3
+},
+{
+"file": "Dakotaraptor,_Edmontosaurus,_Pachycephalosaurus_and_Tyrannosaurus.jpg",
+"out": "41efe87a33.jpg",
+"creature": "Pachycephalosaurus",
+"rank": 3
+},
+{
+"file": "Maiasaura_TD.png",
+"out": "c9c7fef94e.jpg",
+"creature": "Maiasaura",
+"rank": 3
+},
+{
+"file": "Velociraptor_Restoration.png",
+"out": "552ebadde4.jpg",
+"creature": "Velociraptor",
+"rank": 3
+},
+{
+"file": "Nesting_Protoceratops.jpg",
+"out": "49b03e9e5e.jpg",
+"creature": "Protoceratops",
+"rank": 3
+},
+{
+"file": "Oviraptor_(2).jpg",
+"out": "2d1fe70c9b.jpg",
+"creature": "Oviraptor",
+"rank": 3
+},
+{
+"file": "Gallimimus_Restoration.png",
+"out": "e5d0260269.jpg",
+"creature": "Gallimimus",
+"rank": 3
+},
+{
+"file": "Therizinosaurus_Restoration.png",
+"out": "9c7b374033.jpg",
+"creature": "Therizinosaurus",
+"rank": 3
+},
+{
+"file": "Spinosaurus_2020_reconstruction.jpg",
+"out": "7020e5a5ff.jpg",
+"creature": "Spinosaurus",
+"rank": 3
+},
+{
+"file": "Giganotosaurus_BW.jpg",
+"out": "8b424b4efc.jpg",
+"creature": "Giganotosaurus",
+"rank": 3
+},
+{
+"file": "Carnotaurus_0695.jpg",
+"out": "8c3be07e9c.jpg",
+"creature": "Carnotaurus",
+"rank": 3
+},
+{
+"file": "Argentinosaurus_TD.png",
+"out": "db46638b19.jpg",
+"creature": "Argentinosaurus",
+"rank": 3
+},
+{
+"file": "Majungasaurus_BW.jpg",
+"out": "6bc28bda24.jpg",
+"creature": "Majungasaurus",
+"rank": 3
+},
+{
+"file": "Dimorphodon2DB_white_background.jpg",
+"out": "2675092737.jpg",
+"creature": "Dimorphodon",
+"rank": 3
+},
+{
+"file": "Pterodactyl_reconstruction_Newman_1843.jpg",
+"out": "5a501d56fa.jpg",
+"creature": "Pterodactylus",
+"rank": 3
+},
+{
+"file": "Pteranodon_pair,_from_Osborn,_H._F._(1917)._The_origin_and_evolution_of_life,_on_the_theory_of_action,_reaction_and_interaction_of_energy.jpg",
+"out": "23c7a9e986.jpg",
+"creature": "Pteranodon",
+"rank": 3
+},
+{
+"file": "Quetzalcoatlus_by_johnson_mortimer-d9n2b06.jpg",
+"out": "7a9a9e424d.jpg",
+"creature": "Quetzalcoatlus",
+"rank": 3
+},
+{
+"file": "Ichthyosaur_and_Plesiosaur.jpg",
+"out": "c3dc79e253.jpg",
+"creature": "Ichthyosaurus",
+"rank": 3
+},
+{
+"file": "PSM_V53_D230_Plesiosaur_restored_by_s_w_williston.jpg",
+"out": "c932346f71.jpg",
+"creature": "Plesiosaurus",
+"rank": 3
+},
+{
+"file": "Liopleurodon_attacking_Hybodont_sharks.png",
+"out": "b45fbe5fcc.jpg",
+"creature": "Liopleurodon",
+"rank": 3
+},
+{
+"file": "Elasmosaurus_platyurus_(transparent).png",
+"out": "7044400925.jpg",
+"creature": "Elasmosaurus",
+"rank": 3
+},
+{
+"file": "Mosasaurus_21copy.jpg",
+"out": "030096252b.jpg",
+"creature": "Mosasaurus",
+"rank": 3
 },
 {
 "file": "Deinosuchus_illustration_Andrey_Atuchin.jpg",
-"out": "d0079ebe80.jpg"
+"out": "d0079ebe80.jpg",
+"creature": "Deinosuchus",
+"rank": 3
+},
+{
+"file": "Herrerasaurus_BW_flipped.jpg",
+"out": "f7047ebc09.jpg",
+"creature": "Herrerasaurus",
+"rank": 4
+},
+{
+"file": "Eoraptor_lunensis_real.jpg",
+"out": "aa2aa9e5ba.jpg",
+"creature": "Eoraptor",
+"rank": 4
+},
+{
+"file": "Coelophysis_Jeff_Martz.jpg",
+"out": "2a3e1df1ea.jpg",
+"creature": "Coelophysis",
+"rank": 4
+},
+{
+"file": "1837_-_Plateosaurus.png",
+"out": "3d5d512840.jpg",
+"creature": "Plateosaurus",
+"rank": 4
+},
+{
+"file": "Dilophosaurus_2020.jpg",
+"out": "a4d19f6751.jpg",
+"creature": "Dilophosaurus",
+"rank": 4
+},
+{
+"file": "Cryolophosaurus_restoration.jpg",
+"out": "0b459deb3b.jpg",
+"creature": "Cryolophosaurus",
+"rank": 4
+},
+{
+"file": "Megalosaurus_and_tritylont_watercolour.jpg",
+"out": "fbbbeb49f2.jpg",
+"creature": "Megalosaurus",
+"rank": 4
+},
+{
+"file": "Allosaurus_Life_Restoration.jpg",
+"out": "6488e96289.jpg",
+"creature": "Allosaurus",
+"rank": 4
+},
+{
+"file": "Stegosaurus_stenops_Life_Reconstruction.png",
+"out": "d811c68544.jpg",
+"creature": "Stegosaurus",
+"rank": 4
+},
+{
+"file": "Brachiosaurus_aliment\u00e1ndose_del_follage.jpg",
+"out": "cf0d11afed.jpg",
+"creature": "Brachiosaurus",
+"rank": 4
+},
+{
+"file": "Diplodocidae.jpg",
+"out": "4977786c7e.jpg",
+"creature": "Diplodocus",
+"rank": 4
+},
+{
+"file": "Apatosaurus_louisae.png",
+"out": "dd21da15eb.jpg",
+"creature": "Apatosaurus",
+"rank": 4
+},
+{
+"file": "Cerato2.JPG",
+"out": "5e787ec61e.jpg",
+"creature": "Ceratosaurus",
+"rank": 4
+},
+{
+"file": "Archaeopteryx_Thermopolis_specimen_life_reconstruction.jpg",
+"out": "1d5fc9113e.jpg",
+"creature": "Archaeopteryx",
+"rank": 4
+},
+{
+"file": "Compsognathus_95898.jpg",
+"out": "8dfff7fbf4.jpg",
+"creature": "Compsognathus",
+"rank": 4
+},
+{
+"file": "Mamenchisaurus_TD.png",
+"out": "d36d8fa620.jpg",
+"creature": "Mamenchisaurus",
+"rank": 4
+},
+{
+"file": "Kentrosaurus_02.JPG",
+"out": "1339d81ccd.jpg",
+"creature": "Kentrosaurus",
+"rank": 4
+},
+{
+"file": "1825_-_Iguanodon.png",
+"out": "8bcae589e7.jpg",
+"creature": "Iguanodon",
+"rank": 4
+},
+{
+"file": "+Baryonyx_sonolento.png",
+"out": "e19ebd4d64.jpg",
+"creature": "Baryonyx",
+"rank": 4
+},
+{
+"file": "202005_Deinonychus_antirrhopus.png",
+"out": "e1347ba05c.jpg",
+"creature": "Deinonychus",
+"rank": 4
+},
+{
+"file": "Microraptor_recon.jpg",
+"out": "d92fff7c53.jpg",
+"creature": "Microraptor",
+"rank": 4
+},
+{
+"file": "Muttaburrasaurus_TD.png",
+"out": "f3acb3aab5.jpg",
+"creature": "Muttaburrasaurus",
+"rank": 4
+},
+{
+"file": "Tyrannosaurus_rex_by_durbed.jpg",
+"out": "f1252604e0.jpg",
+"creature": "Tyrannosaurus",
+"rank": 4
+},
+{
+"file": "Triceratops_and_Leptoceratops.jpg",
+"out": "692f6d5296.jpg",
+"creature": "Triceratops",
+"rank": 4
+},
+{
+"file": "Ankylosaurus_73906.JPG",
+"out": "20703affce.jpg",
+"creature": "Ankylosaurus",
+"rank": 4
+},
+{
+"file": "Parasaurolophini.jpg",
+"out": "14a2628914.jpg",
+"creature": "Parasaurolophus",
+"rank": 4
+},
+{
+"file": "Life_reconstruction_of_Edmontosaurus_regalis.png",
+"out": "4968a85a3b.jpg",
+"creature": "Edmontosaurus",
+"rank": 4
+},
+{
+"file": "Styracosaurus_BW_transparent.png",
+"out": "736ac6c5ed.jpg",
+"creature": "Styracosaurus",
+"rank": 4
+},
+{
+"file": "Hell_Creek_pachycephalosaurs.jpg",
+"out": "8ba931b13d.jpg",
+"creature": "Pachycephalosaurus",
+"rank": 4
+},
+{
+"file": "Fred_Wierum_Velociraptor.png",
+"out": "eea2ffaadb.jpg",
+"creature": "Velociraptor",
+"rank": 4
+},
+{
+"file": "Protoceratops_693.JPG",
+"out": "8440aae5c1.jpg",
+"creature": "Protoceratops",
+"rank": 4
+},
+{
+"file": "Oviraptor_digital1.jpg",
+"out": "247de33de7.jpg",
+"creature": "Oviraptor",
+"rank": 4
+},
+{
+"file": "Gallimimus.jpg",
+"out": "1dfc62f869.jpg",
+"creature": "Gallimimus",
+"rank": 4
+},
+{
+"file": "Therizinosaurus_6_by_johnson_mortimer-da8hjx0.jpg",
+"out": "31bb038818.jpg",
+"creature": "Therizinosaurus",
+"rank": 4
+},
+{
+"file": "Spinosaurus_aegyptiacus_life_reconstruction.png",
+"out": "e4b57f7a94.jpg",
+"creature": "Spinosaurus",
+"rank": 4
+},
+{
+"file": "Giganotosaurus_carolinii_colored_pencil_drawing.jpg",
+"out": "3d5f2137e1.jpg",
+"creature": "Giganotosaurus",
+"rank": 4
+},
+{
+"file": "Carnotaurus_2017.png",
+"out": "8aef72e6db.jpg",
+"creature": "Carnotaurus",
+"rank": 4
+},
+{
+"file": "Argentinosaurus-at-WIS.jpg",
+"out": "513f256494.jpg",
+"creature": "Argentinosaurus",
+"rank": 4
+},
+{
+"file": "Majungasaurus_SW.png",
+"out": "cc04d52888.jpg",
+"creature": "Majungasaurus",
+"rank": 4
+},
+{
+"file": "Dorygnathus_banthensis_&_Dimorphodon_macronyx.jpg",
+"out": "e15b3b46aa.jpg",
+"creature": "Dimorphodon",
+"rank": 4
+},
+{
+"file": "Pterodactylus_reconstruction,_from_Abel,_O._(1919)._Die_St\u00e4mme_der_Wirbeltiere.jpg",
+"out": "2a5d3d40f7.jpg",
+"creature": "Pterodactylus",
+"rank": 4
+},
+{
+"file": "Pteranodontians_and_mosasaur.jpg",
+"out": "8439df1d4b.jpg",
+"creature": "Pteranodon",
+"rank": 4
+},
+{
+"file": "Quetzalcoatlus_by_johnson_mortimer-d9n2bd2.jpg",
+"out": "0441a216d1.jpg",
+"creature": "Quetzalcoatlus",
+"rank": 4
+},
+{
+"file": "Ichthyosaurus_BW.jpg",
+"out": "3fde5fa3b9.jpg",
+"creature": "Ichthyosaurus",
+"rank": 4
+},
+{
+"file": "202006_Plesiosaurus_dolichodeirus.png",
+"out": "ee7cc0dd39.jpg",
+"creature": "Plesiosaurus",
+"rank": 4
+},
+{
+"file": "Liopleurodon_by_Cody_Lake.png",
+"out": "ee65f0739a.jpg",
+"creature": "Liopleurodon",
+"rank": 4
+},
+{
+"file": "Elasmosaurus_platyurus_paleobiology.jpg",
+"out": "8721e6b464.jpg",
+"creature": "Elasmosaurus",
+"rank": 4
+},
+{
+"file": "Mosasaurus_BW.jpg",
+"out": "6238266890.jpg",
+"creature": "Mosasaurus",
+"rank": 4
 },
 {
 "file": "Deinosuchus_riograndensis.png",
-"out": "e615acde28.jpg"
+"out": "e615acde28.jpg",
+"creature": "Deinosuchus",
+"rank": 4
 }
 ]
