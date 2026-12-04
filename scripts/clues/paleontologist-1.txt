@@ -1,0 +1,363 @@
+# Paleontologist clues (part 1): for keen dinosaur fans, not professionals.
+# Who named it and when, where it was found, some scientific terms, but no specimen numbers.
+# Same format as novice.txt.
+
+## Dilophosaurus
+Samuel Welles first described it in 1954 as a new species of Megalosaurus.
+Welles only realized its crests were a separate feature after finding a third skeleton in 1964.
+It got its own genus name in 1970.
+Its fossils come from the Kayenta Formation of northern Arizona.
+Its species name, wetherilli, honors John Wetherill, a Navajo Nation trader and explorer.
+Its upper jaw had a notch between the premaxilla and maxilla, once thought to make its bite weak.
+It was a large early theropod, about 7 meters (23 feet) long, from about 190 million years ago.
+It is the state dinosaur of Connecticut, chosen because of the Early Jurassic footprints found there.
+Its paired, thin crests on top of its skull were probably used for display.
+Its name comes from Greek words meaning "two", "crest" and "lizard".
+
+## Allosaurus
+Othniel Charles Marsh named it in 1877.
+Its type species is fragilis, meaning "fragile", because its back bones had light, hollow spaces.
+Its fossils are among the most common theropods in the Morrison Formation.
+A second species, europaeus, was named in 2006 from fossils found in Portugal.
+Studies of the Cleveland-Lloyd Quarry suggest the site may have trapped many animals, possibly in a drought.
+Its skull had lightweight bones and a joint that let its jaws gape very wide.
+It had paired lacrimal horns, short ridges in front of its eyes.
+It was a large theropod, about 8.5 meters (28 feet) long, and the top predator of its time.
+It is the state fossil of Utah and the best-known Jurassic theropod.
+Its name comes from Greek words meaning "different" and "lizard".
+
+## Diplodocus
+Othniel Charles Marsh named it in 1878.
+John Bell Hatcher named its species carnegii in 1901, after the man who paid for the dig.
+A giant species once called Seismosaurus is now thought to belong to it.
+The chevron bones under the middle of its tail had prongs pointing both forward and backward.
+Studies of its teeth show they were replaced every 35 days or so.
+Its fossils come from the Morrison Formation of the western United States.
+Its tail was made of about 80 caudal vertebrae, ending in a whiplash.
+A whole family of long, slim sauropods is named after it.
+Its most famous cast, nicknamed Dippy, has toured museums across Britain.
+Its name comes from Greek words meaning "double" and "beam".
+
+## Apatosaurus
+Othniel Charles Marsh named it in 1877, from fossils found in Colorado.
+Two years later Marsh named a very similar animal, which was later lumped with it.
+Elmer Riggs decided in 1903 that its famous later name was a junior synonym.
+A 2015 study by Tschopp, Mateus and Benson argued the two names deserved separate genera.
+Its neck vertebrae were extremely wide and heavy compared with other diplodocids.
+The Carnegie Museum gave its skeleton the right head in 1979.
+It was a diplodocid sauropod from the Morrison Formation, weighing over 20 metric tons.
+Its best-known species is ajax.
+It was once commonly called by a name meaning "thunder lizard".
+Its name comes from Greek words meaning "deceptive" and "lizard".
+
+## Archaeopteryx
+Hermann von Meyer named it in 1861.
+Its first skeleton was bought by the Natural History Museum in London for £700.
+Richard Owen and Thomas Henry Huxley disagreed about what its skeleton meant for evolution.
+A specimen found in 1874 near Eichstätt has a complete skull and is kept in Berlin.
+Its species name, lithographica, refers to the limestone used for printing that it was found in.
+It had a fused wishbone, or furcula, like modern birds.
+Its feathers were asymmetrical, like those of birds that fly today.
+It lived about 150 million years ago, in the Late Jurassic of Bavaria.
+It is the classic transitional fossil between dinosaurs and birds.
+Its name comes from Greek words meaning "ancient" and "wing".
+
+## Iguanodon
+Louis Dollo studied the Bernissart skeletons and showed it had a thumb spike, not a nose horn.
+Gideon Mantell named it in 1825.
+Mantell's wife, Mary Ann, may have found its first teeth, but the story is debated.
+Its type species was changed in 2000 to bernissartensis, named after the Belgian mine.
+The Bernissart skeletons can still be seen at the Royal Belgian Institute of Natural Sciences in Brussels.
+Its hands had a spike, three middle fingers for walking and a flexible fifth finger for grasping.
+It was a large ornithopod from the Early Cretaceous of Europe.
+It was among the first dinosaurs shown as life-size models, at Crystal Palace in the 1850s.
+It was the second dinosaur ever named.
+Its name comes from the iguana and the Greek word for "tooth".
+
+## Ankylosaurus
+Barnum Brown named it in 1908.
+Its species name, magniventris, means "great belly".
+Its fossils come from the Hell Creek, Lance and Scollard formations of North America.
+Its skull was wider than it was long.
+Its nasal passages looped inside its skull, which may have helped it smell or control its temperature.
+Its tail club was made of large bony plates, called osteoderms, fused to the end of its tail.
+Its back was covered with osteoderms set into the skin.
+It was the largest of the club-tailed armored dinosaurs, from the very end of the Cretaceous.
+A whole family, the ankylosaurids, is named after it.
+Its name comes from Greek words meaning "fused" or "stiff" and "lizard".
+
+## Parasaurolophus
+William Parks named it in 1922.
+Its type species, walkeri, is from the Dinosaur Park Formation of Alberta.
+Two more species, tubicen and cyrtocristatus, are known from New Mexico.
+The species cyrtocristatus had a shorter, more curved crest than the others.
+Its crest was made mostly of the premaxilla and nasal bones, with looping internal tubes.
+It was a lambeosaurine hadrosaur, related to Corythosaurus and Lambeosaurus.
+Computer models suggest its crest made low sounds, like a wind instrument.
+It was a hadrosaur about 9.5 meters (31 feet) long from Late Cretaceous North America.
+It had a long, backward-curving tubular crest.
+Its name comes from Greek words meaning "near", "crested" and "lizard".
+
+## Pachycephalosaurus
+Barnum Brown and Erich Schlaikjer named it in 1943.
+Its species name, wyomingensis, refers to the state where its first fossil was found.
+Its fossils come from the Hell Creek and Lance formations.
+Jack Horner and Mark Goodwin suggested in 2009 that Dracorex and Stygimoloch were its younger growth stages.
+Its skull dome was ringed by bony knobs, with spikes on its snout.
+Its dome could be about 25 centimeters (10 inches) thick.
+It was the largest dome-headed dinosaur, about 4.5 meters (15 feet) long.
+It lived at the very end of the Cretaceous in North America.
+A whole family of dome-headed dinosaurs, the pachycephalosaurids, is named after it.
+Its name comes from Greek words meaning "thick", "head" and "lizard".
+
+## Spinosaurus
+Ernst Stromer named it in 1915, from fossils found in Egypt's Bahariya Formation.
+Its type species, aegyptiacus, is named after Egypt.
+The fossils Stromer described were destroyed in a bombing raid on Munich in 1944.
+Later fossils come from the Kem Kem beds of Morocco.
+Nizar Ibrahim's team described its paddle-like tail in 2020.
+Its bones were dense, which some scientists think shows it hunted in water.
+A family of theropods with long, crocodile-like snouts and cone-shaped teeth is named after it.
+It may have been the longest theropod, perhaps 14 meters (46 feet) long.
+It had a large sail on its back, made of very long neural spines.
+Its name comes from Greek words meaning "spine" and "lizard".
+
+## Giganotosaurus
+Rodolfo Coria and Leonardo Salgado named it in 1995.
+Its species name, carolinii, honors Rubén Carolini, the amateur who found it.
+Its fossils come from the Candeleros Formation of Patagonia.
+It was a carcharodontosaurid, related to Carcharodontosaurus and Mapusaurus.
+Its teeth were thin and blade-like, suited to slicing flesh.
+It lived about 98 million years ago, in the early Late Cretaceous.
+It was one of the largest theropods, about 12 to 13 meters (40 to 43 feet) long.
+It is the largest theropod known from South America.
+It was a giant meat-eater from Argentina that rivalled Tyrannosaurus in size.
+Its name comes from Greek words meaning "giant", "southern" and "lizard".
+
+## Pteranodon
+Othniel Charles Marsh named it in 1876.
+Its fossils come from the Niobrara Formation of Kansas.
+Its best-known species is longiceps, meaning "long head".
+Because most of its fossils come from sea deposits, it probably flew far out over the Western Interior Seaway.
+Its crests differed so much in size that males and females can be told apart.
+It was a pterodactyloid pterosaur with no teeth.
+Its wingspan was over 6 meters (20 feet) in big males.
+It was a flying reptile from Late Cretaceous North America with a long backward crest.
+It is often wrongly called a pterodactyl.
+Its name comes from Greek words meaning "wing" and "toothless".
+
+## Plesiosaurus
+William Conybeare and Henry De la Beche named it in 1821.
+Its species name, dolichodeirus, means "long-necked".
+Its first complete skeleton was found by Mary Anning in 1823.
+Conybeare presented that skeleton to the Geological Society of London in 1824.
+Georges Cuvier at first thought the skeleton might be a fake.
+It had about 40 neck vertebrae and a small head.
+It lived in the Early Jurassic seas of England.
+A whole group of four-flippered marine reptiles is named after it.
+It was about 3.5 meters (11 feet) long.
+Its name comes from Greek words meaning "near to" and "lizard".
+
+## Mosasaurus
+William Conybeare named it in 1822.
+Its type species, hoffmannii, honors Johann Leonard Hoffmann, an army doctor who collected fossils at Maastricht.
+Georges Cuvier was among the first to argue that it was a giant extinct lizard.
+Its fossils come from chalk deposits near Maastricht, in the Netherlands.
+It had extra teeth on its pterygoid bones, in the roof of its mouth.
+A family of giant sea lizards, related to monitor lizards and snakes, is named after it.
+It was up to about 17 meters (56 feet) long.
+It was a giant marine lizard from the Late Cretaceous.
+In Jurassic World, one leaps out of a lagoon to eat a shark.
+Its name comes from the Meuse river and the Greek word for "lizard".
+
+## Coelophysis
+Edward Drinker Cope named it in 1889.
+Edwin Colbert led the 1947 dig at Ghost Ranch, New Mexico, where hundreds of skeletons were found.
+Its type species is bauri.
+It is one of the best-known early theropods, from about 210 million years ago.
+Claims that it ate its own young were disproven when the "babies" turned out to be crocodile relatives.
+Its bones were hollow, like a bird's.
+Its skull went into space on the Space Shuttle Endeavour in 1998.
+It is the state fossil of New Mexico.
+It was a slender, two-legged meat-eater from the Late Triassic.
+Its name comes from Greek words meaning "hollow" and "form".
+
+## Megalosaurus
+William Buckland named it in 1824.
+Its type species, bucklandii, honors Buckland.
+A bone Robert Plot described in 1676 is now thought to have been part of its thigh.
+That bone was later jokingly labelled "Scrotum humanum" because of its shape.
+Its fossils come from the Stonesfield Slate of Oxfordshire.
+For a long time, many unrelated meat-eaters were wrongly given its name.
+A family of large Middle Jurassic theropods is named after it.
+It was one of three animals Richard Owen used to define "Dinosauria" in 1842.
+It was the first non-bird dinosaur ever to be named.
+Its name comes from Greek words meaning "great" and "lizard".
+
+## Compsognathus
+Johann Andreas Wagner named it in 1859.
+Its species name is longipes, meaning "long foot".
+A second skeleton, found in France, is larger than the German one.
+Its fossils come from the Solnhofen limestone and from Canjuers in France.
+A lizard called Bavarisaurus was found in its stomach.
+A family of small theropods is named after it.
+For a long time it was the smallest dinosaur known, about 1 meter (3 feet) long.
+It lived in the Late Jurassic of Europe.
+It appears as the "compy" in the Jurassic Park movies.
+Its name comes from Greek words meaning "elegant" or "pretty" and "jaw".
+
+## Baryonyx
+Alan Charig and Angela Milner named it in 1986.
+Its species name, walkeri, honors William Walker, who found its claw.
+Its fossils come from the Weald Clay of Surrey.
+Its stomach area held scales of the fish Lepidotes and bones of a young Iguanodon.
+Its snout had a rosette-shaped tip, like a crocodile's.
+It was a spinosaurid, related to Spinosaurus and Suchomimus.
+It lived in England in the Early Cretaceous, about 125 million years ago.
+It had a large, hooked thumb claw about 30 centimeters (1 foot) long.
+It is the best-known meat-eating dinosaur found in England.
+Its name comes from Greek words meaning "heavy" and "claw".
+
+## Deinonychus
+John Ostrom named it in 1969.
+Its fossils come from the Cloverly Formation of Montana and Wyoming.
+Its species name, antirrhopus, means "counterbalancing", for its stiff tail.
+It helped start the Dinosaur Renaissance of the 1970s.
+Its remains are often found with Tenontosaurus.
+Fossils of its eggshell suggest it sat on its eggs like a bird.
+It was a dromaeosaurid about 3.4 meters (11 feet) long.
+Michael Crichton based the raptors of Jurassic Park on it.
+It had a large sickle-shaped claw on each foot.
+Its name comes from Greek words meaning "terrible" and "claw".
+
+## Edmontosaurus
+Lawrence Lambe named it in 1917.
+Its type species, regalis, is from the Horseshoe Canyon Formation of Alberta.
+Its other species, annectens, was once called Anatosaurus or Trachodon.
+A fossil described in 2013 preserved a fleshy, rooster-like comb.
+Several of its "mummies" preserve skin impressions.
+A healed bite on one of its tail bones shows a Tyrannosaurus attacked it and it survived.
+Its dental batteries held hundreds of teeth.
+It was a large hadrosaurid without a bony crest, up to about 12 meters (40 feet) long.
+It is one of the most common dinosaurs of the end of the Cretaceous.
+Its name comes from the city of Edmonton and the Greek word for "lizard".
+
+## Styracosaurus
+Lawrence Lambe named it in 1913.
+Its type species, albertensis, comes from the Dinosaur Park Formation of Alberta.
+It was a centrosaurine, related to Centrosaurus and Pachyrhinosaurus.
+Its parietal bone had four to six long spikes.
+It had a long nasal horn, up to about 60 centimeters (2 feet).
+It was about 5.5 meters (18 feet) long.
+It lived about 75 million years ago in Late Cretaceous Canada.
+Its frill was edged with long spikes and smaller hooks.
+It is the horned dinosaur famous for its spiky frill.
+Its name comes from Greek words meaning "spiked" and "lizard".
+
+## Protoceratops
+Walter Granger and William King Gregory named it in 1923.
+Its species name, andrewsi, honors Roy Chapman Andrews, who led the expeditions that found it.
+Its fossils come from the Djadokhta Formation, including the Flaming Cliffs.
+Adrienne Mayor suggested that its skulls inspired the legend of the griffin.
+Eggs once thought to be its own turned out to belong to Oviraptor.
+It was a small ceratopsian with a frill but no real horns.
+It was about 1.8 meters (6 feet) long.
+It is in the Fighting Dinosaurs fossil with a Velociraptor.
+It lived in the Gobi Desert in the Late Cretaceous.
+Its name comes from Greek words meaning "first", "horned" and "face".
+
+## Oviraptor
+Henry Fairfield Osborn named it in 1924.
+Its species name, philoceratops, means "fond of ceratopsians", because it was thought to eat their eggs.
+Its fossils come from the Djadokhta Formation of Mongolia.
+In the 1990s, an embryo inside a similar egg showed that the eggs belonged to its own kind.
+Its close relative Citipati is known from skeletons sitting on nests.
+A family of beaked, toothless theropods is named after it.
+It was about 1.6 to 2 meters (5 to 6.5 feet) long.
+It lived in the Late Cretaceous of Mongolia.
+It is famous for being wrongly named as an egg thief.
+Its name comes from Latin words meaning "egg" and "thief".
+
+## Gallimimus
+Halszka Osmólska, Ewa Roniewicz and Rinchen Barsbold named it in 1972.
+Its species name is bullatus.
+Its fossils come from the Nemegt Formation of Mongolia.
+A 2001 study suggested it may have used its beak to filter food from water.
+It was an ornithomimid, or "bird mimic" dinosaur.
+It was one of the largest ornithomimids, about 6 meters (20 feet) long.
+It could probably run very fast on its long legs.
+It lived in the Late Cretaceous of Mongolia.
+A herd of them stampedes in the first Jurassic Park movie.
+Its name comes from Latin words meaning "chicken" and "mimic".
+
+## Therizinosaurus
+Evgeny Maleev named it in 1954.
+Its species name, cheloniformis, means "turtle-shaped", because Maleev thought it was a turtle-like reptile.
+Its fossils come from the Nemegt Formation of Mongolia.
+For decades it was known only from its claws and a few other bones.
+Its relatives showed it belonged to a strange group of plant-eating theropods.
+Its claws could be about 50 centimeters (20 inches) long.
+It was about 9 to 10 meters (30 to 33 feet) long.
+A whole group of long-clawed, plant-eating theropods is named after it.
+It is the dinosaur with the giant scythe-like claws.
+Its name comes from Greek words meaning "scythe" and "lizard".
+
+## Carnotaurus
+José Bonaparte named it in 1985.
+Its species name, sastrei, honors Angel Sastre, the owner of the ranch where it was found.
+Its fossils come from the La Colonia Formation of Chubut, Argentina.
+It was an abelisaurid, part of a group of short-faced, small-armed theropods.
+Its skin impressions show rows of large, cone-shaped scales.
+Its arms were tiny, with a short forearm.
+It was about 8 meters (26 feet) long.
+It lived in Argentina in the Late Cretaceous.
+It had two thick horns above its eyes.
+Its name comes from Latin words meaning "meat" and "bull".
+
+## Argentinosaurus
+José Bonaparte and Rodolfo Coria named it in 1993.
+Its species name, huinculensis, refers to Plaza Huincul, the town near where it was found.
+Its fossils come from the Huincul Formation.
+It was found in 1987 by a rancher who thought its bone was petrified wood.
+It is known only from a few vertebrae, ribs and leg bones.
+It was a titanosaur sauropod.
+It may have weighed 70 metric tons or more.
+It may have been 30 to 35 meters (100 to 115 feet) long.
+It is often called the largest dinosaur ever found.
+Its name comes from the country where it was found and the Greek word for "lizard".
+
+## Quetzalcoatlus
+Douglas Lawson named it in 1975.
+Its species name, northropi, honors Jack Northrop, who designed tailless "flying wing" aircraft.
+Its fossils come from the Javelina Formation of Big Bend National Park, Texas.
+It was an azhdarchid, a group of pterosaurs with long, stiff necks.
+It probably hunted on the ground, like a giant stork.
+Its wingspan was about 10 to 11 meters (33 to 36 feet).
+It was as tall as a giraffe when standing.
+It was one of the biggest flying animals that ever lived.
+It lived in the Late Cretaceous of North America.
+Its name comes from Quetzalcoatl, the feathered serpent god of the Aztecs.
+
+## Ichthyosaurus
+Charles König named it in 1818.
+Its first fossils were found at Lyme Regis by Joseph and Mary Anning, around 1811 to 1812.
+Its type species is communis.
+Some of its fossils contain embryos, showing it gave birth to live young.
+It had large eyes protected by a ring of bones, the sclerotic ring.
+It was about 2 meters (6.5 feet) long.
+It lived in the Early Jurassic seas of England.
+It was a marine reptile shaped like a dolphin.
+A whole group of marine reptiles, the ichthyosaurs, is named after it.
+Its name comes from Greek words meaning "fish" and "lizard".
+
+## Liopleurodon
+Henri-Émile Sauvage named it in 1873, from teeth found in France.
+Its species name, ferox, means "fierce".
+Its fossils come from the Oxford Clay of England.
+It was a pliosaurid, a short-necked plesiosaur.
+Walking with Dinosaurs showed it as 25 meters (82 feet) long, much bigger than real.
+It was really about 6 to 7 meters (20 to 23 feet) long.
+It had a large skull with powerful jaws.
+It lived in the Middle Jurassic, about 160 million years ago.
+An internet cartoon calls it "magical".
+Its name comes from Greek words meaning "smooth", "side" and "tooth".

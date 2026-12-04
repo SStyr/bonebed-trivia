@@ -197,7 +197,7 @@ MORE_CLUES = {
             ("The famous mounted skeleton in Berlin's natural history museum once carried its name, but that animal is now called Giraffatitan.", W + "Giraffatitan"),
             ("Its first skeleton was found in 1900 near Grand Junction, Colorado.", W + "Brachiosaurus"),
             ("Unlike most long-necked dinosaurs, its front legs were longer than its back legs.", W + "Brachiosaurus"),
-            ("A whole family of long-necked dinosaurs, the brachiosaurids, is named after it.", W + "Brachiosauridae"),
+            ("A whole family of long-necked dinosaurs is named after it.", W + "Brachiosauridae"),
             ("Weight estimates for it range from about 28 to 58 metric tons.", W + "Brachiosaurus"),
             ("It could probably reach leaves about 9 meters (30 feet) above the ground.", W + "Brachiosaurus"),
             ("It was a giant sauropod that lived in North America about 154 million years ago.", W + "Brachiosaurus"),
@@ -208,7 +208,7 @@ MORE_CLUES = {
         "Pterodactylus": [
             ("When its first fossil was studied in 1784, a scientist thought it might be a sea animal.", W + "Pterodactylus"),
             ("Many of its fossils are of young animals, which were once thought to be separate species.", W + "Pterodactylus"),
-            ("A whole group of short-tailed pterosaurs, the pterodactyloids, is named after it.", W + "Pterodactyloidea"),
+            ("A whole group of short-tailed pterosaurs is named after it.", W + "Pterodactyloidea"),
             ("It was the first flying reptile ever to be named, in 1809.", W + "Pterodactylus"),
             ("Its fossils come from Solnhofen, Germany, the same limestone where Archaeopteryx was found.", W + "Pterodactylus"),
             ("It had a long neck and a narrow skull with many small teeth.", W + "Pterodactylus"),
@@ -271,7 +271,7 @@ MORE_CLUES = {
             ("Elmer Riggs of the Field Museum named it in 1903.", W + "Brachiosaurus"),
             ("For decades, the famous mounted skeleton in Berlin's natural history museum carried its name, but that animal is now called Giraffatitan.", W + "Giraffatitan"),
             ("Its upper arm bone was about as long as its thigh bone, unusual for a sauropod.", W + "Brachiosaurus"),
-            ("A whole family of sauropods, the brachiosaurids, is named after it.", W + "Brachiosauridae"),
+            ("A whole family of sauropods is named after it.", W + "Brachiosauridae"),
             ("Its first skeleton was found in the Morrison Formation of western Colorado.", W + "Brachiosaurus"),
             ("Weight estimates for it range from about 28 to 58 metric tons.", W + "Brachiosaurus"),
             ("It was a sauropod from North America that lived about 154 million years ago.", W + "Brachiosaurus"),
@@ -283,7 +283,7 @@ MORE_CLUES = {
             ("Cosimo Alessandro Collini described its first fossil in 1784.", W + "Pterodactylus"),
             ("The French scientist Georges Cuvier was the first to recognize it as a flying reptile.", W + "Pterodactylus"),
             ("Many of its fossils are of young animals, which were once thought to be separate species.", W + "Pterodactylus"),
-            ("A whole group of short-tailed pterosaurs, the pterodactyloids, is named after it.", W + "Pterodactyloidea"),
+            ("A whole group of short-tailed pterosaurs is named after it.", W + "Pterodactyloidea"),
             ("It probably hunted fish and other small animals along the shores of shallow lagoons.", W + "Pterodactylus"),
             ("Its fossils come from the Solnhofen limestone of Bavaria, Germany, about 150 million years old.", W + "Pterodactylus"),
             ("It had a long neck and a long, narrow skull with many small teeth.", W + "Pterodactylus"),
@@ -306,21 +306,67 @@ def creature_rows():
     return rows
 
 
+CLUE_FILES = [
+    ("Novice", "novice.txt"),
+    ("Apprentice", "apprentice.txt"),
+    ("Paleontologist", "paleontologist-1.txt"),
+    ("Paleontologist", "paleontologist-2.txt"),
+]
+
+
+def read_clue_file(path):
+    """Reads a clue file: "## Creature" headings, each followed by 10 clue lines.
+    A line may end with " @ Page_name" to give a different Wikipedia source page."""
+    out, name = {}, None
+    for line in path.read_text().splitlines():
+        line = line.strip()
+        if not line or (line.startswith("#") and not line.startswith("## ")):
+            continue
+        if line.startswith("## "):
+            name = line[3:].strip()
+            out[name] = []
+            continue
+        text, _, page = line.partition(" @ ")
+        out[name].append((text.strip(), W + (page.strip() or name)))
+    return out
+
+
+def all_clues():
+    """{level: {creature: [(text, source), ...]}}: the six samples first, then the clue files."""
+    by_level = {"Novice": dict(CLUES), **{lvl: dict(c) for lvl, c in MORE_CLUES.items()}}
+    folder = pathlib.Path(__file__).resolve().parent / "clues"
+    for level, filename in CLUE_FILES:
+        for name, clues in read_clue_file(folder / filename).items():
+            assert name not in by_level[level], ("duplicate", level, name)
+            by_level[level][name] = clues
+    return by_level
+
+
 def clue_rows():
     rows = []
-    by_level = {"Novice": CLUES, **MORE_CLUES}
-    for level, creatures in by_level.items():
+    for level, creatures in all_clues().items():
         for name, clues in creatures.items():
-            assert len(clues) == 10, (level, name)
+            assert len(clues) == 10, (level, name, len(clues))
             for i, (text, src) in enumerate(clues, 1):
                 rows.append([name, level, i, text, src, "No"])
     return rows
+
+
+def check_coverage():
+    """Every creature has clues for its lowest level and every level above it, and no others."""
+    order = ["Novice", "Apprentice", "Paleontologist"]
+    have = all_clues()
+    for name, *_rest, lowest in CREATURES:
+        for level in order:
+            needed = order.index(level) >= order.index(lowest)
+            assert (name in have[level]) == needed, (name, level, "needed" if needed else "not needed")
 
 
 if __name__ == "__main__":
     import sys
     root = pathlib.Path(__file__).resolve().parent.parent
     assert len(CREATURES) == 50
+    check_coverage()
     content = {
         "creatures": [dict(zip(CREATURE_HEADERS, r)) for r in creature_rows()],
         "clues": [dict(zip(CLUE_HEADERS, r)) for r in clue_rows()],

@@ -1,0 +1,170 @@
+# Paleontologist clues (part 2): creatures that only appear at the Paleontologist level.
+# Same format as novice.txt.
+
+## Herrerasaurus
+Osvaldo Reig named it in 1963.
+Its first fossils were found by a local goat herder in San Juan province, Argentina.
+Its species name, ischigualastensis, refers to the Ischigualasto Formation in Argentina.
+Paul Sereno's team found its first complete skull in 1988.
+Its lower jaw had a flexible joint that may have helped it grip struggling prey.
+It lived about 231 million years ago, in the Late Triassic.
+It was one of the largest of the very first dinosaurs, up to about 6 meters (20 feet) long.
+It shared the Valley of the Moon in Argentina with Eoraptor.
+It is one of the earliest known dinosaurs, a meat-eater from Argentina.
+Its name honors Victorino Herrera, the goat herder who found it.
+
+## Eoraptor
+Paul Sereno and colleagues named it in 1993.
+Its fossils were found in 1991 by Ricardo Martínez, a student working with Sereno.
+Its species name, lunensis, refers to the Valley of the Moon in Argentina.
+Its fossils come from the Ischigualasto Formation, about 231 million years old.
+It had leaf-shaped back teeth and curved front teeth, so it may have eaten both plants and animals.
+It was first thought to be an early theropod, but some later studies put it near the long-necked dinosaurs.
+It was small, only about 1 meter (3 feet) long.
+It had five fingers on each hand, though two were very small.
+It is one of the oldest and most primitive dinosaurs known.
+Its name means "dawn plunderer".
+
+## Plateosaurus
+Hermann von Meyer named it in 1837.
+Its fossils have been found at over 50 sites in Germany, Switzerland and France.
+Many skeletons were found at Trossingen in Germany, where the animals seem to have been trapped in mud.
+Its hands could not turn palm-down, so it walked on its back legs, not on all four.
+Its body size varied a lot between adults, from about 5 to 10 meters (16 to 33 feet) long.
+It was an early sauropodomorph, a relative of the later giant long-necked dinosaurs.
+It lived in Europe in the Late Triassic, about 214 to 204 million years ago.
+It is one of the best-known dinosaurs from the Triassic period.
+It is one of the most common dinosaur fossils in Europe.
+Its name means "broad lizard" or "flat lizard".
+
+## Cryolophosaurus
+William Hammer found it in 1990 on Mount Kirkpatrick.
+Hammer and William Hickerson named it in 1994.
+Its species name, ellioti, honors David Elliot, who found the fossil site.
+Its fossils come from the Hanson Formation, high in the Transantarctic Mountains.
+Its crest ran side to side across its head, not front to back like most crests.
+It was nicknamed "Elvisaurus" because its crest looked like Elvis Presley's quiff.
+It was a large theropod, about 6 to 7 meters (20 to 23 feet) long, from the Early Jurassic.
+It was the first meat-eating dinosaur named from Antarctica.
+It is the most famous dinosaur from Antarctica.
+Its name means "frozen crested lizard".
+
+## Ceratosaurus
+Othniel Charles Marsh named it in 1884.
+Its species name, nasicornis, means "nose horn".
+Its fossils come from the Morrison Formation and from Portugal.
+It had a row of small bony plates, called osteoderms, running down its back.
+Its deep tail may have helped it swim, so some think it hunted in water.
+It had four fingers on each hand, more than most later theropods.
+It had very long blade-like teeth in its upper jaw.
+It was about 6 meters (20 feet) long and lived alongside Allosaurus.
+It had a blade-like horn on its snout and small horns above its eyes.
+Its name means "horned lizard".
+
+## Mamenchisaurus
+Yang Zhongjian, also known as C. C. Young, named it in 1954.
+Its first fossils were found in 1952 on a highway construction site in Sichuan, China.
+Its type species, constructus, is named after that construction site.
+Its name comes from a ferry crossing, spelled the way Young pronounced it.
+Its neck had 19 vertebrae, more than most other sauropods.
+One species, sinocanadorum, may have had a neck about 15 meters (49 feet) long.
+It lived in China in the Late Jurassic.
+Its neck may have made up about half of its total length.
+It had one of the longest necks of any animal that ever lived.
+Its name means "Mamenxi lizard", after a ferry crossing on the Jinsha River.
+
+## Kentrosaurus
+Edwin Hennig named it in 1915.
+Its species name, aethiopicus, refers to Ethiopia, an old name for much of Africa.
+Its fossils come from the Tendaguru Formation in Tanzania.
+German expeditions dug up over a thousand of its bones between 1909 and 1912.
+Many of those bones were destroyed in World War II.
+It had a long spike sticking out from each shoulder or hip.
+It had plates on its neck and back that turned into paired spikes along its back and tail.
+It was about 4.5 meters (15 feet) long, smaller than Stegosaurus.
+It was a stegosaur from Late Jurassic Africa.
+Its name means "prickle lizard" or "spiky lizard".
+
+## Microraptor
+Xu Xing and colleagues named it in 2000.
+Its fossils come from the Jiufotang Formation in Liaoning, China.
+Part of its tail was used in "Archaeoraptor", a faked fossil made of different animals.
+Its species gui was named in 2003, after Gu Zhiwei.
+In 2012, scientists found that its feathers were black and shiny, like a crow's.
+Fossils show it ate fish, birds, lizards and small mammals.
+It was only about 80 centimeters (2.6 feet) long, one of the smallest dinosaurs.
+It was a dromaeosaurid, a relative of Velociraptor.
+It had long flight feathers on its legs as well as its arms, giving it four wings.
+Its name means "small plunderer".
+
+## Muttaburrasaurus
+Alan Bartholomai and Ralph Molnar named it in 1981.
+Its species name, langdoni, honors Doug Langdon, the grazier who found it in 1963.
+Its fossils come from the Mackunda Formation of Queensland.
+It had a hollow, bony bump on its snout, which may have made sounds or helped it smell.
+Its skull shows it had strong jaws with shearing teeth.
+It was an ornithopod, a distant relative of Iguanodon.
+It was about 8 meters (26 feet) long.
+It lived in Australia in the Early Cretaceous.
+It is one of the most complete dinosaurs found in Australia.
+Its name comes from the town of Muttaburra in Queensland.
+
+## Maiasaura
+Jack Horner and Robert Makela named it in 1979.
+Its species name, peeblesorum, honors the Peebles family, who owned the land where it was found.
+Its fossils come from the Two Medicine Formation of Montana.
+A site called Egg Mountain held many of its nests, eggs and babies.
+Its babies stayed in the nest after hatching, so its parents probably fed them.
+A piece of its bone and eggshell flew on Spacelab 2 in 1985, making it the first dinosaur in space.
+It was a hadrosaur, about 9 meters (30 feet) long.
+It is the state fossil of Montana.
+It is famous for showing that some dinosaurs cared for their young.
+Its name means "good mother lizard".
+
+## Majungasaurus
+Charles Depéret first described it in 1896 as a species of Megalosaurus.
+René Lavocat gave it its own name in 1955.
+A skull dome once thought to come from a dome-headed dinosaur turned out to belong to it.
+Its fossils come from the Maevarano Formation of Madagascar.
+Tooth marks on its bones show it sometimes ate others of its own kind.
+It was an abelisaurid, with a short, wide skull and tiny arms.
+It had a single small horn or knob on top of its head.
+It was about 7 meters (23 feet) long.
+It was the top predator of Late Cretaceous Madagascar.
+Its name comes from the Mahajanga province of Madagascar.
+
+## Dimorphodon
+Mary Anning found its first fossil at Lyme Regis in 1828.
+William Buckland first named it as a species of Pterodactylus in 1829.
+Richard Owen gave it its own name in 1859.
+Its species name, macronyx, means "large claw".
+It had long front teeth and small back teeth.
+It had a very large, deep head, a bit like a puffin's.
+Its wingspan was about 1.4 meters (4.6 feet).
+It was a pterosaur with a long tail from the Early Jurassic.
+It was one of the first pterosaurs found in Britain.
+Its name means "two-form tooth".
+
+## Elasmosaurus
+Edward Drinker Cope named it in 1868.
+Its species name, platyurus, means "flat tail".
+Its fossils come from the Pierre Shale of Kansas.
+Cope first put its head on the wrong end, at the tip of its tail.
+That mistake was a famous moment in the Bone Wars between Cope and Marsh.
+It had about 72 neck vertebrae, more than almost any other animal.
+Its neck was about 7 meters (23 feet) long.
+It was about 10 meters (33 feet) long.
+It swam in the Western Interior Seaway during the Late Cretaceous.
+Its name means "thin-plate lizard".
+
+## Deinosuchus
+William Jacob Holland named it in 1909.
+Its fossils are found on both sides of the Western Interior Seaway, from Texas to New Jersey.
+Its species include riograndensis, hatcheri and schwimmeri.
+It had blunt back teeth, good for crushing turtle shells.
+Bite marks on dinosaur bones show it ate hadrosaurs.
+Its snout had a bulbous tip.
+It was a relative of alligators, about 10 to 12 meters (33 to 39 feet) long.
+It lived in the Late Cretaceous of North America.
+It was one of the biggest crocodile relatives ever.
+Its name means "terrible crocodile".
