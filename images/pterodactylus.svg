@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Georgia, 'Times New Roman', serif">
+  <rect width="800" height="560" fill="#f4efe4"/>
+  <rect x="14" y="14" width="772" height="532" fill="none" stroke="#c9bca3" stroke-width="1"/>
+  <defs>
+    <g id="wing" stroke="#3b2f24" stroke-linejoin="round" stroke-linecap="round">
+      <!-- propatagium (front membrane) -->
+      <path d="M388 176 Q300 168 232 182 L312 196 L382 205 Z" fill="#e2d5bb" stroke-width="1.5"/>
+      <!-- main wing membrane -->
+      <path d="M382 205 L312 196 L232 182 L140 197 L46 220 C130 246 250 292 368 296 L384 280 Z" fill="#e2d5bb" stroke-width="2"/>
+      <!-- membrane fibres -->
+      <g stroke="#b9a785" stroke-width="0.8" fill="none">
+        <path d="M80 214 Q110 230 112 235"/><path d="M115 206 Q150 232 160 250"/>
+        <path d="M150 199 Q195 236 212 268"/><path d="M195 191 Q245 238 262 281"/>
+        <path d="M245 190 Q290 240 312 290"/><path d="M300 196 Q330 245 348 293"/>
+      </g>
+      <!-- arm and wing-finger bones -->
+      <path d="M384 204 L312 196 L232 182" fill="none" stroke-width="3.5"/>
+      <path d="M232 182 L140 197 L46 220" fill="none" stroke-width="2.6"/>
+      <!-- three small clawed fingers -->
+      <path d="M232 182 q-6 -8 -4 -14 M232 182 q0 -9 4 -15 M232 182 q6 -7 11 -11" fill="none" stroke-width="1.6"/>
+      <!-- hind leg and foot -->
+      <path d="M388 284 L366 300 L371 326" fill="none" stroke-width="3"/>
+      <path d="M371 326 l-8 8 M371 326 l-3 10 M371 326 l2 10 M371 326 l6 8" fill="none" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(800 0) scale(-1 1)"/>
+  <g fill="#d6c6a6" stroke="#3b2f24" stroke-width="2" stroke-linejoin="round">
+    <path d="M396 292 L400 320 L404 292 Z"/>
+    <path d="M400 172 C425 175 428 200 424 230 C420 262 416 285 400 296 C384 285 380 262 376 230 C372 200 375 175 400 172 Z"/>
+    <path d="M393 178 C391 162 393 150 395 142 L405 142 C407 150 409 162 407 178 Z"/>
+    <path d="M400 30 C403 60 406 95 411 118 C414 131 412 142 400 147 C388 142 386 131 389 118 C394 95 397 60 400 30 Z"/>
+  </g>
+  <g fill="#3b2f24"><ellipse cx="392.5" cy="124" rx="2.2" ry="3.2"/><ellipse cx="407.5" cy="124" rx="2.2" ry="3.2"/></g>
+  <!-- scale bar: wingspan ~1 m = 708 px -->
+  <g stroke="#3b2f24" stroke-width="1.5" fill="none">
+    <path d="M620 370 v-6 M620 367 H691 M691 370 v-6"/>
+  </g>
+  <text x="655.5" y="388" font-size="13" text-anchor="middle" fill="#3b2f24">10 cm</text>
+  <line x1="120" y1="420" x2="680" y2="420" stroke="#c9bca3"/>
+  <text x="400" y="456" font-size="24" letter-spacing="4" text-anchor="middle" fill="#2b221a">PTERODACTYLUS</text>
+  <text x="400" y="484" font-size="15" font-style="italic" text-anchor="middle" fill="#5a4a3a">Pterodactylus antiquus · Late Jurassic, about 150 million years ago</text>
+  <text x="400" y="508" font-size="14" text-anchor="middle" fill="#5a4a3a">Solnhofen, Germany · Wingspan up to about 1 m · Viewed from above</text>
+</svg>

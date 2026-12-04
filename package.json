@@ -1,0 +1,9 @@
+{
+  "name": "bonebed-trivia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "backup": "node scripts/update-backup.mjs"
+  }
+}
