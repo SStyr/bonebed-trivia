@@ -2,8 +2,8 @@
 export const CONFIG = {
   // "Publish to web" CSV links for the two tabs of the content sheet.
   // Leave empty to use only the backup copy in data/content.json.
-  creaturesCsvUrl: "",
-  cluesCsvUrl: "",
+  creaturesCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQC2dNk6WloOzdjGTcih541qtRfG0Oea_z_cv1nla5UhEnYcXaXcr3H-RSeKJ9y3En-Q4d7zgtNeRL-/pub?gid=0&single=true&output=csv",
+  cluesCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQC2dNk6WloOzdjGTcih541qtRfG0Oea_z_cv1nla5UhEnYcXaXcr3H-RSeKJ9y3En-Q4d7zgtNeRL-/pub?gid=1&single=true&output=csv",
 
   // v1 uses every clue. Later versions: set to true to use only clues marked "Yes" in "Checked?".
   onlyCheckedClues: false,
