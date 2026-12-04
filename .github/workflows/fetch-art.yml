@@ -1,0 +1,20 @@
+name: Fetch paleoart candidates
+on:
+  push:
+    branches: [art-fetch]
+    paths: [art-fetch/wanted.json, art-fetch/fetch.py]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 art-fetch/fetch.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add art-fetch/images
+          git commit -m "Add fetched paleoart candidates" || exit 0
+          git push
