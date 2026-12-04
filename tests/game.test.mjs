@@ -56,7 +56,8 @@ test("levels limit creatures and need a full set of clues", () => {
   assert.equal(poolForLevel(all, "Apprentice").length, 36);
   assert.equal(poolForLevel(all, "Paleontologist").length, 50);
   assert.equal(poolForLevel(creatures, "Novice").length, 6);
-  assert.equal(poolForLevel(creatures, "Apprentice").length, 0);
+  assert.equal(poolForLevel(creatures, "Apprentice").length, 6);
+  assert.equal(poolForLevel(creatures, "Paleontologist").length, 6);
 });
 
 test("picking: different creatures, recent ones avoided", () => {

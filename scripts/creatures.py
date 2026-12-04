@@ -139,6 +139,159 @@ CLUES = {
     ],
 }
 
+# Sample Apprentice and Paleontologist clues for the same six creatures.
+MORE_CLUES = {
+    "Apprentice": {
+        "Tyrannosaurus": [
+            ("Its species name was given by Henry Fairfield Osborn in 1905.", W + "Tyrannosaurus"),
+            ("Its eyes faced forward more than in most large theropods, giving it good depth perception.", W + "Tyrannosaurus"),
+            ("Barnum Brown of the American Museum of Natural History found its first partial skeletons in Montana in the early 1900s.", W + "Tyrannosaurus"),
+            ("Some scientists once argued it was only a scavenger, but healed bite wounds on the bones of its prey show it also hunted.", W + "Tyrannosaurus"),
+            ("Its skull was up to about 1.5 meters (5 feet) long, with large openings that kept it lighter.", W + "Tyrannosaurus"),
+            ("It is the largest well-known member of the tyrannosaurid family.", W + "Tyrannosaurus"),
+            ("Its fossils come from the Hell Creek Formation of Montana and similar rocks from the last few million years of the Cretaceous.", W + "Tyrannosaurus"),
+            ("Adults weighed around 8 metric tons or more, heavier than an African elephant.", W + "Tyrannosaurus"),
+            ("It was the top predator of western North America at the end of the Cretaceous, hunting animals like Triceratops and Edmontosaurus.", W + "Tyrannosaurus"),
+            ("Its species name, rex, is Latin for \"king\".", W + "Tyrannosaurus"),
+        ],
+        "Triceratops": [
+            ("Its first fossils, a pair of horns found near Denver in 1887, were mistaken for those of a giant bison.", W + "Triceratops"),
+            ("Othniel Charles Marsh named it in 1889.", W + "Triceratops"),
+            ("Some scientists have proposed that Torosaurus was just the fully grown adult form of it, an idea that is still debated.", W + "Torosaurus"),
+            ("Its jaws held hundreds of teeth packed in columns, used to slice through tough plants.", W + "Triceratops"),
+            ("It is one of the most common dinosaurs found in the Hell Creek Formation of Montana and the Dakotas.", W + "Triceratops"),
+            ("Its two brow horns could be about 1 meter (3 feet) long.", W + "Triceratops"),
+            ("It weighed around 6 to 12 metric tons, more than an elephant.", W + "Triceratops"),
+            ("It was a ceratopsian, or horned dinosaur, from western North America at the very end of the Cretaceous.", W + "Triceratops"),
+            ("It had a beak, a solid frill and three horns on its face.", W + "Triceratops"),
+            ("Its name comes from Greek words meaning \"three\", \"horn\" and \"face\".", W + "Triceratops"),
+        ],
+        "Stegosaurus": [
+            ("Othniel Charles Marsh named it in 1877, during the fossil rivalry known as the Bone Wars.", W + "Stegosaurus"),
+            ("Its throat was protected by many small, pebble-like bones in its skin.", W + "Stegosaurus"),
+            ("Its plates had grooves for blood vessels, so they may have helped control its temperature or been used for display.", W + "Stegosaurus"),
+            ("Marsh first thought its plates lay flat over its back like roof tiles, which is how it got its name.", W + "Stegosaurus"),
+            ("It usually had 17 plates, arranged in two staggered rows.", W + "Stegosaurus"),
+            ("Its fossils come mainly from the Morrison Formation of the western United States.", W + "Stegosaurus"),
+            ("It lived about 155 to 145 million years ago, at the same time as Allosaurus and Diplodocus.", W + "Stegosaurus"),
+            ("It is the best-known member of the stegosaurs, a group of plated, spiked plant-eaters.", W + "Stegosaurus"),
+            ("Its four tail spikes formed a weapon nicknamed the thagomizer.", W + "Thagomizer"),
+            ("Its name means \"roofed lizard\".", W + "Stegosaurus"),
+        ],
+        "Velociraptor": [
+            ("Henry Fairfield Osborn named it in 1924.", W + "Velociraptor"),
+            ("Its skull was long and low, with a snout that curved slightly upward.", W + "Velociraptor"),
+            ("Its fossils come from the Djadokhta Formation, rocks laid down in a sandy desert with dunes.", W + "Velociraptor"),
+            ("It was a dromaeosaurid, part of a family of feathered meat-eaters closely related to birds.", W + "Velociraptor"),
+            ("In the Fighting Dinosaurs fossil, its foot claw is lodged in the neck of a Protoceratops.", W + "Fighting_Dinosaurs"),
+            ("It weighed only about 15 to 20 kilograms (33 to 44 pounds).", W + "Velociraptor"),
+            ("Its type species, mongoliensis, is named after the country where it was found.", W + "Velociraptor"),
+            ("The \"raptors\" in the Jurassic Park movies were sized more like its larger relative Deinonychus.", W + "Velociraptor"),
+            ("It was a small, feathered dromaeosaurid from Mongolia, made famous by movies.", W + "Velociraptor"),
+            ("Its name comes from Latin words meaning \"swift\" and \"seizer\".", W + "Velociraptor"),
+        ],
+        "Brachiosaurus": [
+            ("Elmer Riggs of the Field Museum named it in 1903.", W + "Brachiosaurus"),
+            ("For decades, the famous mounted skeleton in Berlin's natural history museum carried its name, but that animal is now called Giraffatitan.", W + "Giraffatitan"),
+            ("Its upper arm bone was about as long as its thigh bone, unusual for a sauropod.", W + "Brachiosaurus"),
+            ("A whole family of sauropods, the brachiosaurids, is named after it.", W + "Brachiosauridae"),
+            ("Its first skeleton was found in the Morrison Formation of western Colorado.", W + "Brachiosaurus"),
+            ("Weight estimates for it range from about 28 to 58 metric tons.", W + "Brachiosaurus"),
+            ("It was a sauropod from North America that lived about 154 million years ago.", W + "Brachiosaurus"),
+            ("It is the first dinosaur the visitors see in the 1993 movie Jurassic Park.", W + "Brachiosaurus"),
+            ("It was a giant, giraffe-shaped sauropod with front legs longer than its back legs.", W + "Brachiosaurus"),
+            ("Its name comes from Greek words meaning \"arm\" and \"lizard\".", W + "Brachiosaurus"),
+        ],
+        "Pterodactylus": [
+            ("Cosimo Alessandro Collini described its first fossil in 1784.", W + "Pterodactylus"),
+            ("The French scientist Georges Cuvier was the first to recognize it as a flying reptile.", W + "Pterodactylus"),
+            ("Many of its fossils are of young animals, which were once thought to be separate species.", W + "Pterodactylus"),
+            ("A whole group of short-tailed pterosaurs, the pterodactyloids, is named after it.", W + "Pterodactyloidea"),
+            ("It probably hunted fish and other small animals along the shores of shallow lagoons.", W + "Pterodactylus"),
+            ("Its fossils come from the Solnhofen limestone of Bavaria, Germany, about 150 million years old.", W + "Pterodactylus"),
+            ("It had a long neck and a long, narrow skull with many small teeth.", W + "Pterodactylus"),
+            ("It was a small, short-tailed pterosaur from the Late Jurassic of Europe.", W + "Pterodactylus"),
+            ("The everyday word \"pterodactyl\" comes from its name.", W + "Pterodactylus"),
+            ("Its name comes from Greek words meaning \"wing\" and \"finger\".", W + "Pterodactylus"),
+        ],
+    },
+    "Paleontologist": {
+        "Tyrannosaurus": [
+            ("Its bite force has been estimated at about 35,000 to 57,000 newtons.", W + "Tyrannosaurus"),
+            ("Specimen MOR 1125 was reported in 2005 to contain soft tissue and structures like blood vessels inside its thigh bone.", W + "Tyrannosaurus"),
+            ("Its holotype, CM 9380, is at the Carnegie Museum of Natural History in Pittsburgh.", W + "Tyrannosaurus"),
+            ("Specimen FMNH PR 2081 is one of the most complete skeletons known of it, about 90 percent complete.", W + "Sue_(dinosaur)"),
+            ("Edward Drinker Cope's 1892 name Manospondylus gigas may belong to the same animal, but the later name was kept.", W + "Tyrannosaurus"),
+            ("Bone growth studies suggest it grew fastest as a teenager, gaining roughly 2 kilograms (4 pounds) a day.", W + "Tyrannosaurus"),
+            ("Its nasal bones were fused, which helped its skull withstand the stress of a bone-crushing bite.", W + "Tyrannosaurus"),
+            ("Its forelimbs were only about 1 meter (3 feet) long but very muscular, with two functional fingers.", W + "Tyrannosaurus"),
+            ("It was a tyrannosaurid theropod from the Maastrichtian of western North America, with a skull about 1.5 meters (5 feet) long.", W + "Tyrannosaurus"),
+            ("Its only widely accepted species is T. rex.", W + "Tyrannosaurus"),
+        ],
+        "Triceratops": [
+            ("The holotype of its type species, a partial skull, is YPM 1820 at Yale's Peabody Museum.", W + "Triceratops"),
+            ("Two species are usually recognized: horridus and prorsus.", W + "Triceratops"),
+            ("John Bell Hatcher collected its type specimen in Wyoming in 1888.", W + "Triceratops"),
+            ("Growth studies show its horns curved backward when young and turned forward as it matured.", W + "Triceratops"),
+            ("Unusual for a chasmosaurine ceratopsid, its frill had no large openings.", W + "Triceratops"),
+            ("Its fossils come from the Maastrichtian Hell Creek, Lance and Scollard formations.", W + "Triceratops"),
+            ("Its dental batteries held 36 to 40 tooth columns on each side of each jaw.", W + "Triceratops"),
+            ("Healed lesions on its frill and face match wounds from horn-to-horn combat with its own kind.", W + "Triceratops"),
+            ("It is the largest and best-known chasmosaurine from the very end of the Cretaceous of North America.", W + "Triceratops"),
+            ("Its type species is T. horridus, and its genus name means \"three-horned face\".", W + "Triceratops"),
+        ],
+        "Stegosaurus": [
+            ("In 2013 the ICZN replaced its poorly known original type species, armatus, with stenops.", W + "Stegosaurus"),
+            ("A specimen nicknamed Apex sold at auction in 2024 for about $44.6 million, a record for a fossil.", W + "Stegosaurus"),
+            ("Its species stenops was named by Marsh in 1887 from a nearly complete skeleton found at Garden Park, Colorado.", W + "Stegosaurus"),
+            ("Its plates were osteoderms set in the skin, not attached to the skeleton.", W + "Stegosaurus"),
+            ("Small bony ossicles covered its throat.", W + "Stegosaurus"),
+            ("Its specimen nicknamed Sophie, at the Natural History Museum in London, is about 85 percent complete.", W + "Stegosaurus"),
+            ("Its small, leaf-shaped teeth and weak bite suggest it ate low-growing, soft plants.", W + "Stegosaurus"),
+            ("A puncture in an Allosaurus tail vertebra matches the shape of one of its tail spikes.", W + "Stegosaurus"),
+            ("It was a stegosaurid thyreophoran from the Morrison Formation, about 155 to 145 million years ago.", W + "Stegosaurus"),
+            ("Marsh named its genus in 1877; the name means \"roofed lizard\".", W + "Stegosaurus"),
+        ],
+        "Velociraptor": [
+            ("Its holotype, AMNH 6515, is a crushed skull and a toe claw found in 1923 by Peter Kaisen.", W + "Velociraptor"),
+            ("A second species, osmolskae, was named in 2008 from fossils found in Inner Mongolia, China.", W + "Velociraptor"),
+            ("A 2007 study found quill knobs on one of its forearm bones (the ulna).", W + "Velociraptor"),
+            ("The Fighting Dinosaurs specimen was found in 1971 by a Polish-Mongolian expedition.", W + "Fighting_Dinosaurs"),
+            ("It had 26 to 28 teeth on each side of its upper jaw, with more serrations on the back edges than the front.", W + "Velociraptor"),
+            ("Its enlarged second-toe claw was about 6.5 centimeters (2.6 inches) long along the outer curve.", W + "Velociraptor"),
+            ("It lived in the Campanian, about 75 to 71 million years ago.", W + "Velociraptor"),
+            ("It belongs to the subfamily Velociraptorinae of the Dromaeosauridae.", W + "Velociraptor"),
+            ("It is the best-known dromaeosaurid from the Djadokhta Formation of Mongolia.", W + "Velociraptor"),
+            ("Its type species is V. mongoliensis; the genus name means \"swift seizer\".", W + "Velociraptor"),
+        ],
+        "Brachiosaurus": [
+            ("Its holotype, FMNH P 25107, is at the Field Museum in Chicago.", W + "Brachiosaurus"),
+            ("Its type species name, altithorax, means \"deep chest\".", W + "Brachiosaurus"),
+            ("A 2009 study by Michael Taylor confirmed that the Tanzanian species once placed in its genus belongs in Giraffatitan.", W + "Giraffatitan"),
+            ("Its trunk was proportionally longer than that of Giraffatitan, one of the differences between the two.", W + "Brachiosaurus"),
+            ("Its holotype includes back vertebrae, the hips, a humerus and a femur, but no skull.", W + "Brachiosaurus"),
+            ("It is known from only a few specimens, all from the Morrison Formation.", W + "Brachiosaurus"),
+            ("Its humerus was at least as long as its femur.", W + "Brachiosaurus"),
+            ("Elmer Riggs's team collected its holotype in 1900 near Grand Junction, Colorado.", W + "Brachiosaurus"),
+            ("It is the namesake of Brachiosauridae, sauropods with forelimbs longer than their hindlimbs.", W + "Brachiosauridae"),
+            ("Its genus name means \"arm lizard\"; its type species is B. altithorax.", W + "Brachiosaurus"),
+        ],
+        "Pterodactylus": [
+            ("Its type species is antiquus, meaning \"ancient\".", W + "Pterodactylus"),
+            ("Several species once placed in its genus were moved to new genera, such as Aerodactylus and Ardeadactylus.", W + "Pterodactylus"),
+            ("The largest known adult had a wingspan of about 1.04 meters (3.4 feet).", W + "Pterodactylus"),
+            ("Growth-series studies show that adults developed a soft-tissue head crest that juveniles lacked.", W + "Pterodactylus"),
+            ("Collini, who described its first specimen in 1784, suggested it might be a marine animal.", W + "Pterodactylus"),
+            ("Its fossils come from the Tithonian-age Solnhofen limestone of Bavaria.", W + "Pterodactylus"),
+            ("Its skull had about 90 teeth.", W + "Pterodactylus"),
+            ("Cuvier named it in 1809, making it the first pterosaur genus named.", W + "Pterodactylus"),
+            ("It is the namesake of Pterodactyloidea, the short-tailed pterosaurs.", W + "Pterodactyloidea"),
+            ("Its genus name means \"winged finger\".", W + "Pterodactylus"),
+        ],
+    },
+}
+
+
 CREATURE_HEADERS = ["Creature", "Accepted spellings", "Group", "Period", "Fossils found in", "Lowest level", "Drawing file", "Drawing credit"]
 CLUE_HEADERS = ["Creature", "Level", "Clue number", "Clue text", "Source", "Checked?"]
 
@@ -153,9 +306,12 @@ def creature_rows():
 
 def clue_rows():
     rows = []
-    for name, clues in CLUES.items():
-        for i, (text, src) in enumerate(clues, 1):
-            rows.append([name, "Novice", i, text, src, "No"])
+    by_level = {"Novice": CLUES, **MORE_CLUES}
+    for level, creatures in by_level.items():
+        for name, clues in creatures.items():
+            assert len(clues) == 10, (level, name)
+            for i, (text, src) in enumerate(clues, 1):
+                rows.append([name, level, i, text, src, "No"])
     return rows
 
 
