@@ -506,7 +506,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It lived at the very end of the age of dinosaurs, about 68 to 66 million years ago.",
+   "Clue text": "Each of its tiny arms had only two clawed fingers.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -514,7 +514,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was a meat-eater.",
+   "Clue text": "Its teeth were thick and rounded, a bit like bananas, and strong enough to crush bone.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -522,23 +522,23 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils have been found in western North America.",
-   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+   "Clue text": "A skeleton of it nicknamed Stan sold at auction in 2020 for about $32 million, a record for a fossil at the time.",
+   "Source": "https://en.wikipedia.org/wiki/Stan_(dinosaur)",
    "Checked?": "No"
   },
   {
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It walked on two strong back legs.",
-   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+   "Clue text": "A famous skeleton of it, nicknamed Sue, is at the Field Museum in Chicago.",
+   "Source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
    "Checked?": "No"
   },
   {
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It was one of the biggest meat-eating dinosaurs, about 12 meters (40 feet) long.",
+   "Clue text": "It had one of the strongest bites of any land animal that ever lived.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -546,7 +546,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "Its biggest teeth, including the root, were about 30 centimeters (1 foot) long.",
+   "Clue text": "It was the biggest meat-eater in North America at the very end of the age of dinosaurs, about 12 meters (40 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -554,7 +554,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It had a huge head and one of the strongest bites of any land animal ever.",
+   "Clue text": "It lived alongside Triceratops and probably hunted it.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -562,7 +562,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "Its arms were tiny, with just two fingers on each hand.",
+   "Clue text": "It walked on two huge back legs and had a giant head but very small arms.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -570,8 +570,8 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "A famous skeleton of this dinosaur, nicknamed Sue, is at the Field Museum in Chicago.",
-   "Source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
+   "Clue text": "It is often called the king of the dinosaurs.",
+   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
   {
@@ -586,7 +586,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It lived at the very end of the age of dinosaurs, about 68 to 66 million years ago.",
+   "Clue text": "Its bony neck frill was solid, without the big holes that most horned dinosaurs had in theirs.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -594,7 +594,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was a plant-eater.",
+   "Clue text": "Some of its skulls have healed wounds that match the horn tips of others of its kind, so they probably locked horns.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -602,7 +602,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils have been found in the western United States and Canada.",
+   "Clue text": "Its skull was one of the biggest of any land animal, up to about 2.5 meters (8 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -610,7 +610,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It walked on four sturdy legs.",
+   "Clue text": "It is the state fossil of South Dakota and the state dinosaur of Wyoming.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -618,7 +618,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It was about 8 to 9 meters (26 to 30 feet) long, about as long as a school bus.",
+   "Clue text": "It was one of the last dinosaurs alive before the asteroid hit, and it lived alongside Tyrannosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -626,7 +626,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It had a beak at the front of its mouth, a bit like a parrot's.",
+   "Clue text": "It was one of the biggest horned dinosaurs, about 8 to 9 meters (26 to 30 feet) long, as long as a school bus.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -634,7 +634,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It lived in the same time and place as Tyrannosaurus, which probably hunted it.",
+   "Clue text": "It had a beak like a parrot's and a big bony frill at the back of its head.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -642,7 +642,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It had a big, solid, bony frill at the back of its head.",
+   "Clue text": "It probably defended itself from Tyrannosaurus with the horns on its face.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -666,7 +666,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It lived in the Late Jurassic, about 155 to 145 million years ago.",
+   "Clue text": "Scientists once wrongly believed it had a second brain in its hips.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -674,7 +674,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was a plant-eater.",
+   "Clue text": "A neck bone of an Allosaurus was found with a hole that matches the shape of one of its tail spikes.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -682,15 +682,15 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils have been found mostly in the western United States, and also in Portugal.",
-   "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
+   "Clue text": "Its tail spikes are nicknamed the \"thagomizer\", a word that started in a newspaper cartoon.",
+   "Source": "https://en.wikipedia.org/wiki/Thagomizer",
    "Checked?": "No"
   },
   {
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It walked on four legs, and its back legs were much longer than its front legs.",
+   "Clue text": "The most complete skeleton of it, nicknamed Sophie, is at the Natural History Museum in London.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -698,7 +698,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "The biggest ones were about 9 meters (30 feet) long.",
+   "Clue text": "It is the state fossil of Colorado.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -706,7 +706,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It had a very small head for such a big body.",
+   "Clue text": "Its back legs were much longer than its front legs, so its back arched high over its hips while its tiny head stayed low.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -722,15 +722,15 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "Its tail spikes are nicknamed the \"thagomizer\", a word that started in a newspaper cartoon.",
-   "Source": "https://en.wikipedia.org/wiki/Thagomizer",
+   "Clue text": "It had two rows of large, flat, upright plates along its back.",
+   "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It had two rows of large, flat, upright plates along its back.",
+   "Clue text": "It is the most famous dinosaur with plates on its back and spikes on its tail.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -746,7 +746,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It lived in the Late Cretaceous, about 75 to 71 million years ago.",
+   "Clue text": "Its arm bones have small bumps, called quill knobs, that show where big feathers were attached.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -754,15 +754,15 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was a meat-eater.",
-   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
+   "Clue text": "A famous fossil found in Mongolia in 1971, called the Fighting Dinosaurs, shows one locked in battle with a Protoceratops.",
+   "Source": "https://en.wikipedia.org/wiki/Fighting_Dinosaurs",
    "Checked?": "No"
   },
   {
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils have been found in Mongolia and China.",
+   "Clue text": "Its fossils were first found in 1923 in Mongolia's Gobi Desert, by a team from the American Museum of Natural History.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -770,7 +770,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It walked on two legs.",
+   "Clue text": "It was a feathered meat-eater about the size of a turkey, up to about 2 meters (6.5 feet) long including its tail.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -778,7 +778,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It was about the size of a turkey, up to about 2 meters (6.5 feet) long including its long tail.",
+   "Clue text": "It had a large, curved claw on the second toe of each foot, which it held up off the ground as it walked.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -786,7 +786,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It had feathers. Its arm bones have small bumps where big feathers were attached.",
+   "Clue text": "It had feathers, even though it could not fly.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -794,7 +794,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It had a large, curved claw on the second toe of each foot.",
+   "Clue text": "In the Jurassic Park movies it was shown much bigger than it really was, and without feathers.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -802,15 +802,15 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "A famous fossil shows one locked in a fight with a Protoceratops.",
-   "Source": "https://en.wikipedia.org/wiki/Fighting_Dinosaurs",
+   "Clue text": "It is the best-known of the fast, clever-looking meat-eaters with a sickle-shaped claw on each foot.",
+   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
   {
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "Movies made it look much bigger, and scaly instead of feathered.",
+   "Clue text": "Its name is often shortened to \"raptor\".",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -818,7 +818,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"swift seizer\", and it is often called a raptor for short.",
+   "Clue text": "Its name means \"swift seizer\".",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -826,7 +826,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It lived in the Late Jurassic, about 154 million years ago.",
+   "Clue text": "Its first skeleton was found in 1900 near Grand Junction, Colorado.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -834,46 +834,14 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was a plant-eater.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Clue text": "A huge relative from Tanzania, in Africa, was once thought to be the same animal but now has its own name, Giraffatitan.",
+   "Source": "https://en.wikipedia.org/wiki/Giraffatitan",
    "Checked?": "No"
   },
   {
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils have been found in the western United States.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Novice",
-   "Clue number": 4,
-   "Clue text": "It walked on four legs.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Novice",
-   "Clue number": 5,
-   "Clue text": "It was one of the biggest land animals ever, about 18 to 22 meters (60 to 72 feet) long.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Novice",
-   "Clue number": 6,
-   "Clue text": "It had a very long neck and could reach leaves high up in the trees.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Novice",
-   "Clue number": 7,
    "Clue text": "Unlike most long-necked dinosaurs, its front legs were longer than its back legs.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
@@ -881,8 +849,40 @@
   {
    "Creature": "Brachiosaurus",
    "Level": "Novice",
+   "Clue number": 4,
+   "Clue text": "Its shoulders were so high that its back sloped down to its tail, a bit like a giraffe's.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Novice",
+   "Clue number": 5,
+   "Clue text": "It probably held its neck upright and could reach leaves about 9 meters (30 feet) above the ground.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Novice",
+   "Clue number": 6,
+   "Clue text": "It was one of the biggest land animals ever, about 18 to 22 meters (60 to 72 feet) long.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Novice",
+   "Clue number": 7,
+   "Clue text": "It was a giant, giraffe-shaped plant-eater that lived in North America in the Late Jurassic.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "Its back sloped down from its shoulders to its tail, a bit like a giraffe's.",
+   "Clue text": "In the first Jurassic Park movie, one rears up on its back legs to eat from a tall tree.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -906,7 +906,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It lived in the Late Jurassic, about 150 million years ago.",
+   "Clue text": "When its first fossil was studied in 1784, a scientist thought it might be a sea animal that used its long arms as flippers.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -914,7 +914,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It ate small animals, probably including fish.",
+   "Clue text": "It was the first flying reptile ever to be named, in 1809.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -922,7 +922,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils come from limestone quarries in southern Germany.",
+   "Clue text": "Its fossils come from the fine limestone of Solnhofen, Germany, the same rocks where Archaeopteryx was found.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -930,7 +930,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It was a flying reptile, not a dinosaur.",
+   "Clue text": "Some very well-preserved fossils show a low crest of soft tissue on top of its head.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -938,15 +938,15 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Its wings were made of skin, stretched from one very long finger on each hand down to its legs.",
-   "Source": "https://en.wikipedia.org/wiki/Pterosaur",
+   "Clue text": "It had a long, narrow head with about 90 small, pointed teeth.",
+   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
   {
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "The biggest adults had wings about 1 meter (3 feet) across.",
+   "Clue text": "It was small for a flying reptile: the biggest adults had wings about 1 meter (3 feet) across.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -954,7 +954,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It had long, narrow jaws filled with small, pointed teeth.",
+   "Clue text": "It was a flying reptile with a short tail that lived in Europe in the Late Jurassic.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -962,8 +962,8 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It was the first flying reptile ever to be named, in 1809.",
-   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
+   "Clue text": "It was not a dinosaur, but a flying reptile with wings of skin stretched from one very long finger on each hand.",
+   "Source": "https://en.wikipedia.org/wiki/Pterosaur",
    "Checked?": "No"
   },
   {
