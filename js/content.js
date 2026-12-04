@@ -42,6 +42,7 @@ export function buildContent(creatureRows, clueRows, { onlyChecked = CONFIG.only
       level: levelIds.includes(r["Lowest level"]) ? r["Lowest level"] : "Paleontologist",
       drawing: r["Drawing file"] || "",
       credit: r["Drawing credit"] || "",
+      description: r["Description"] || "",
       clues: {},
     }));
   const byName = new Map(creatures.map((c) => [c.name.toLowerCase(), c]));

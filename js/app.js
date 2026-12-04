@@ -145,6 +145,7 @@ function endRound(guessedOn) {
         <figcaption>
           <span class="specimen-name">${esc(c.name)}</span>
           <span class="specimen-meta">${esc([c.group, c.period, c.where].filter(Boolean).join(" · "))}</span>
+          ${c.description ? `<span class="specimen-desc">${esc(c.description)}</span>` : ""}
           ${c.credit ? `<span class="credit">${esc(c.credit)}</span>` : ""}
         </figcaption>
       </figure>

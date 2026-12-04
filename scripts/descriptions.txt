@@ -1,0 +1,152 @@
+# Short descriptions shown under the drawing when a creature is revealed.
+# Format: "## Creature" then one line of text (one or two sentences).
+
+## Herrerasaurus
+One of the very first dinosaurs, this sharp-toothed hunter prowled Argentina's Valley of the Moon some 231 million years ago, when dinosaurs were still newcomers in a world ruled by other reptiles.
+
+## Eoraptor
+Barely the size of a fox, the "dawn plunderer" shows what the earliest dinosaurs looked like: small, quick and nimble, long before any giants walked the Earth.
+
+## Coelophysis
+Light as a feather for its size, this slender hunter lived in packs or crowds; hundreds of skeletons were found together at Ghost Ranch, New Mexico, and one of its skulls has even been to space.
+
+## Plateosaurus
+An early cousin of the giant long-necked dinosaurs, it strode across Triassic Europe on two legs, and whole herds were trapped in the mud of what is now Germany.
+
+## Dilophosaurus
+Forget the venom and frill from the movies: the real animal was a 7-meter hunter with a pair of delicate crests on its head, one of the biggest predators of its time.
+
+## Cryolophosaurus
+Antarctica was once warm enough for forests, and this crested hunter ruled them, sporting a strange sideways crest that earned it the nickname "Elvisaurus".
+
+## Megalosaurus
+The first dinosaur ever given a scientific name, in 1824, it was imagined as a giant lizard long before anyone knew what a dinosaur really was.
+
+## Allosaurus
+The top predator of Jurassic North America, it could open its jaws remarkably wide and hunted giants like Stegosaurus, 80 million years before Tyrannosaurus appeared.
+
+## Stegosaurus
+With a brain about the size of a lime, it carried a row of tall plates down its back and a deadly spiked tail that could punch straight through a predator's bone.
+
+## Brachiosaurus
+Built like a giraffe the size of a building, it lifted its head high into the treetops to browse leaves no other plant-eater could reach.
+
+## Diplodocus
+Longer than a tennis court, it balanced a long neck with an even longer tail that tapered to a thin whip at the very end.
+
+## Apatosaurus
+This massive, thick-necked giant is better known by another name, Brontosaurus, the "thunder lizard", at the heart of one of the most famous mix-ups in fossil history.
+
+## Ceratosaurus
+A fierce Jurassic hunter with a blade-like horn on its nose, a row of bony studs down its back and some of the longest teeth for its size of any meat-eating dinosaur.
+
+## Archaeopteryx
+Half bird and half dinosaur, it had feathered wings but also teeth, clawed fingers and a long bony tail, a perfect snapshot of evolution in action.
+
+## Compsognathus
+About the size of a turkey, this tiny, speedy hunter darted through the islands of Jurassic Europe chasing lizards, and one skeleton still has its last meal inside it.
+
+## Mamenchisaurus
+Its neck alone may have stretched about 15 meters, one of the longest necks of any animal ever, letting it graze a huge area without taking a step.
+
+## Kentrosaurus
+A smaller African cousin of Stegosaurus, it bristled with spikes from its back to the tip of its tail, plus a long spike jutting from each side of its body.
+
+## Iguanodon
+One of the first dinosaurs ever discovered, it was first rebuilt with its thumb spike on its nose, until a mine full of skeletons in Belgium set the record straight.
+
+## Baryonyx
+A fish-eating hunter with a crocodile-like snout and a huge hooked claw on each thumb, it was found in a clay pit in England by an amateur fossil hunter.
+
+## Deinonychus
+The "terrible claw" was a wolf-sized, feathered hunter with a deadly sickle claw on each foot, and the real inspiration for the raptors of Jurassic Park.
+
+## Microraptor
+Crow-sized and shimmering black, this little dinosaur had long feathers on its arms and legs, giving it four wings for gliding between the trees.
+
+## Muttaburrasaurus
+One of Australia's best-known dinosaurs, this big plant-eater had a strange hollow bump on its snout that may have helped it call to others.
+
+## Tyrannosaurus
+The king of the dinosaurs: a 12-meter predator with bone-crushing jaws, one of the strongest bites of any land animal, and famously tiny arms.
+
+## Triceratops
+With three horns, a huge bony frill and a skull up to 2.5 meters long, it was one of the last dinosaurs standing, and it went head to head with Tyrannosaurus.
+
+## Ankylosaurus
+A living tank, it was covered in bony armor from head to tail and carried a heavy club on the end of its tail to swing at attackers.
+
+## Parasaurolophus
+Its long, hollow head crest worked like a trombone, letting it send deep, rumbling calls across the forests of Cretaceous North America.
+
+## Edmontosaurus
+A giant duck-billed plant-eater with hundreds of grinding teeth, it lived alongside Tyrannosaurus, and one survivor still carries a healed T. rex bite on its tail.
+
+## Styracosaurus
+Its frill was crowned with long spikes, and a single great horn rose from its nose, making it one of the most spectacular horned dinosaurs.
+
+## Pachycephalosaurus
+The bone-headed dinosaur wore a dome of solid bone up to 25 centimeters thick, ringed with knobs and spikes.
+
+## Maiasaura
+The "good mother lizard" nested in large colonies and cared for its babies, proof that some dinosaurs were devoted parents.
+
+## Velociraptor
+Smaller than the movies suggest, about the size of a turkey, this feathered hunter was quick, clever and armed with a killer claw on each foot.
+
+## Protoceratops
+A sheep-sized, beaked plant-eater from the Gobi Desert, it was found locked in a fight to the death with a Velociraptor, and its skulls may have inspired the legend of the griffin.
+
+## Oviraptor
+Wrongly named the "egg thief", it was actually a caring parent, guarding nests of its own eggs.
+
+## Gallimimus
+Built like a giant ostrich, it was one of the fastest dinosaurs, sprinting across Mongolia on long, powerful legs.
+
+## Therizinosaurus
+A plant-eater from a family of meat-eaters, it had a pot belly and the longest claws of any known animal, each like a giant scythe.
+
+## Spinosaurus
+Longer than Tyrannosaurus, this sail-backed giant hunted fish along the rivers of North Africa and may have been a strong swimmer.
+
+## Giganotosaurus
+The "giant southern lizard" was one of the biggest meat-eating dinosaurs ever, a 12-meter hunter that may have taken on the largest long-necked dinosaurs of South America.
+
+## Carnotaurus
+With two bull-like horns above its eyes and arms even tinier than T. rex's, this fast hunter is one of the strangest-looking predators of the dinosaur age.
+
+## Argentinosaurus
+One of the largest animals ever to walk the Earth, it may have weighed as much as ten elephants, and a single one of its backbones is as tall as a person.
+
+## Majungasaurus
+The top predator of ancient Madagascar had a short, stubby skull and a single horn, and its bones show it sometimes ate others of its own kind.
+
+## Dimorphodon
+A flying reptile with a huge, puffin-like head and two kinds of teeth, it was found by the fossil hunter Mary Anning on the cliffs of southern England.
+
+## Pterodactylus
+The first flying reptile ever named, it was a small hunter with long, narrow jaws and wings of skin stretched from a single long finger on each hand.
+
+## Pteranodon
+A giant toothless flying reptile with a long crest on its head, it soared over the ancient seas of North America on wings more than 6 meters across.
+
+## Quetzalcoatlus
+As tall as a giraffe and with wings as wide as a small plane, it is one of the largest flying animals ever, and it stalked prey on the ground like a giant stork.
+
+## Ichthyosaurus
+A dolphin-shaped reptile that gave birth to live young at sea, it raced through Jurassic oceans hunting fish and squid with its big eyes.
+
+## Plesiosaurus
+With a long neck, a small head and four flippers, it "flew" through Jurassic seas, and it has been linked with the legend of the Loch Ness Monster.
+
+## Liopleurodon
+A powerful short-necked sea predator with huge jaws, it ruled the Jurassic seas of Europe, though it was never the 25-meter monster shown on TV.
+
+## Elasmosaurus
+Its neck was longer than the rest of its body, with more neck bones than almost any other animal, so long that its discoverer first put the head on the tail.
+
+## Mosasaurus
+A giant sea lizard related to today's monitor lizards, it was a top ocean predator of the Late Cretaceous and could grow to about 17 meters long.
+
+## Deinosuchus
+The "terrible crocodile" was a giant alligator relative, about as long as a bus, that ambushed dinosaurs at the water's edge.

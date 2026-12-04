@@ -101,6 +101,7 @@ button:focus-visible, input:focus-visible { outline: 3px solid #b9a06a; outline-
 .specimen figcaption { display: grid; gap: 4px; padding: 14px 16px 16px; border-top: 1px solid var(--rule); text-align: center; }
 .specimen-name { font-family: var(--serif); font-size: 26px; letter-spacing: 0.06em; }
 .specimen-meta { font-size: 14px; color: var(--ink-soft); }
+.specimen-desc { font-family: var(--serif); font-size: 17px; line-height: 1.45; margin: 6px 0 2px; text-align: left; }
 .credit { font-size: 12px; color: var(--ink-soft); font-style: italic; }
 
 /* Summary */

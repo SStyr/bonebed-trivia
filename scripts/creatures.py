@@ -294,15 +294,30 @@ MORE_CLUES = {
     },
 }
 
-CREATURE_HEADERS = ["Creature", "Accepted spellings", "Group", "Period", "Fossils found in", "Lowest level", "Drawing file", "Drawing credit"]
+CREATURE_HEADERS = ["Creature", "Accepted spellings", "Group", "Period", "Fossils found in", "Lowest level", "Drawing file", "Drawing credit", "Description"]
 CLUE_HEADERS = ["Creature", "Level", "Clue number", "Clue text", "Source", "Checked?"]
 
 
+def read_descriptions():
+    """Reads scripts/descriptions.txt: "## Creature" headings, each followed by one line."""
+    out, name = {}, None
+    for line in (pathlib.Path(__file__).resolve().parent / "descriptions.txt").read_text().splitlines():
+        line = line.strip()
+        if line.startswith("## "):
+            name = line[3:].strip()
+        elif line and not line.startswith("#"):
+            assert name and name not in out, ("description", name)
+            out[name] = line
+    return out
+
+
 def creature_rows():
+    descriptions = read_descriptions()
+    assert set(descriptions) == {c[0] for c in CREATURES}, set(descriptions) ^ {c[0] for c in CREATURES}
     rows = []
     for name, alts, group, period, where, level in CREATURES:
         f = DRAWINGS.get(name, "")
-        rows.append([name, alts, group, period, where, level, f, "Original drawing, Bonebed Trivia" if f else ""])
+        rows.append([name, alts, group, period, where, level, f, "Original drawing, Bonebed Trivia" if f else "", descriptions[name]])
     return rows
 
 
