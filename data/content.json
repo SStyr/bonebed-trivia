@@ -986,15 +986,15 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 1,
-   "Clue text": "Its species name was given by Henry Fairfield Osborn in 1905.",
-   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+   "Clue text": "One of its most famous skeletons is nicknamed Sue.",
+   "Source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
    "Checked?": "No"
   },
   {
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 2,
-   "Clue text": "Its eyes faced forward more than in most large theropods, giving it good depth perception.",
+   "Clue text": "Its eyes faced forward, giving it good depth perception, a bit like a hawk.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1002,7 +1002,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 3,
-   "Clue text": "Barnum Brown of the American Museum of Natural History found its first partial skeletons in Montana in the early 1900s.",
+   "Clue text": "Its thick, banana-shaped teeth could crush bone, and bones with its bite marks have been found.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1010,7 +1010,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 4,
-   "Clue text": "Some scientists once argued it was only a scavenger, but healed bite wounds on the bones of its prey show it also hunted.",
+   "Clue text": "Some scientists once argued it was only a scavenger, but healed bite wounds on its prey show it also hunted.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1018,7 +1018,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 5,
-   "Clue text": "Its skull was up to about 1.5 meters (5 feet) long, with large openings that kept it lighter.",
+   "Clue text": "Its skull was up to about 1.5 meters (5 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1026,7 +1026,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 6,
-   "Clue text": "It is the largest well-known member of the tyrannosaurid family.",
+   "Clue text": "It is the biggest and best-known member of the tyrannosaur family.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1034,7 +1034,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 7,
-   "Clue text": "Its fossils come from the Hell Creek Formation of Montana and similar rocks from the last few million years of the Cretaceous.",
+   "Clue text": "It lived in western North America at the very end of the Cretaceous, alongside Triceratops.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1042,7 +1042,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 8,
-   "Clue text": "Adults weighed around 8 metric tons or more, heavier than an African elephant.",
+   "Clue text": "It had a huge head and strong back legs, but tiny arms with two fingers each.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1050,7 +1050,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Apprentice",
    "Clue number": 9,
-   "Clue text": "It was the top predator of western North America at the end of the Cretaceous, hunting animals like Triceratops and Edmontosaurus.",
+   "Clue text": "It is often called the king of the dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1066,7 +1066,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 1,
-   "Clue text": "Its first fossils, a pair of horns found near Denver in 1887, were mistaken for those of a giant bison.",
+   "Clue text": "Its skull was one of the biggest of any land animal, up to about 2.5 meters (8 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1074,7 +1074,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 2,
-   "Clue text": "Othniel Charles Marsh named it in 1889.",
+   "Clue text": "Its first fossil horns, found near Denver, were mistaken for those of a giant bison.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1082,15 +1082,15 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 3,
-   "Clue text": "Some scientists have proposed that Torosaurus was just the fully grown adult form of it, an idea that is still debated.",
-   "Source": "https://en.wikipedia.org/wiki/Torosaurus",
+   "Clue text": "Unlike most horned dinosaurs, its frill was solid bone with no holes in it.",
+   "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
   {
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 4,
-   "Clue text": "Its jaws held hundreds of teeth packed in columns, used to slice through tough plants.",
+   "Clue text": "Some of its skulls show healed wounds from horn-locking fights with others of its kind.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1098,7 +1098,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 5,
-   "Clue text": "It is one of the most common dinosaurs found in the Hell Creek Formation of Montana and the Dakotas.",
+   "Clue text": "It is the state fossil of South Dakota.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1114,7 +1114,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 7,
-   "Clue text": "It weighed around 6 to 12 metric tons, more than an elephant.",
+   "Clue text": "It was one of the last dinosaurs alive before the asteroid hit, and lived alongside Tyrannosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1122,7 +1122,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 8,
-   "Clue text": "It was a ceratopsian, or horned dinosaur, from western North America at the very end of the Cretaceous.",
+   "Clue text": "It had a beak like a parrot's and a big bony frill.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1130,7 +1130,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 9,
-   "Clue text": "It had a beak, a solid frill and three horns on its face.",
+   "Clue text": "It had three horns on its face.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1138,7 +1138,7 @@
    "Creature": "Triceratops",
    "Level": "Apprentice",
    "Clue number": 10,
-   "Clue text": "Its name comes from Greek words meaning \"three\", \"horn\" and \"face\".",
+   "Clue text": "Its name means \"three-horned face\".",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1146,7 +1146,7 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 1,
-   "Clue text": "Othniel Charles Marsh named it in 1877, during the fossil rivalry known as the Bone Wars.",
+   "Clue text": "A skeleton of it nicknamed Apex sold at auction in 2024 for about $44.6 million, a record for a fossil.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1154,7 +1154,7 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 2,
-   "Clue text": "Its throat was protected by many small, pebble-like bones in its skin.",
+   "Clue text": "Scientists once wrongly believed it had a second brain in its hips.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1162,7 +1162,7 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 3,
-   "Clue text": "Its plates had grooves for blood vessels, so they may have helped control its temperature or been used for display.",
+   "Clue text": "Its throat was protected by many small, pebble-like bones in its skin.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1170,7 +1170,7 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 4,
-   "Clue text": "Marsh first thought its plates lay flat over its back like roof tiles, which is how it got its name.",
+   "Clue text": "Its plates had grooves for blood vessels, so they may have been used for display or to control its temperature.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1178,7 +1178,7 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 5,
-   "Clue text": "It usually had 17 plates, arranged in two staggered rows.",
+   "Clue text": "An Allosaurus neck bone has a hole that matches the shape of one of its tail spikes.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1186,7 +1186,7 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 6,
-   "Clue text": "Its fossils come mainly from the Morrison Formation of the western United States.",
+   "Clue text": "It is the state fossil of Colorado.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1194,15 +1194,15 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 7,
-   "Clue text": "It lived about 155 to 145 million years ago, at the same time as Allosaurus and Diplodocus.",
-   "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
+   "Clue text": "Its tail spikes are nicknamed the \"thagomizer\".",
+   "Source": "https://en.wikipedia.org/wiki/Thagomizer",
    "Checked?": "No"
   },
   {
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 8,
-   "Clue text": "It is the best-known member of the stegosaurs, a group of plated, spiked plant-eaters.",
+   "Clue text": "It had a tiny head, and its back legs were much longer than its front legs.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1210,8 +1210,8 @@
    "Creature": "Stegosaurus",
    "Level": "Apprentice",
    "Clue number": 9,
-   "Clue text": "Its four tail spikes formed a weapon nicknamed the thagomizer.",
-   "Source": "https://en.wikipedia.org/wiki/Thagomizer",
+   "Clue text": "It had two rows of large, flat plates along its back and spikes on its tail.",
+   "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
   {
@@ -1226,7 +1226,7 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 1,
-   "Clue text": "Henry Fairfield Osborn named it in 1924.",
+   "Clue text": "It weighed only about 15 to 20 kilograms (33 to 44 pounds), about as much as a medium-sized dog.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1234,15 +1234,15 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 2,
-   "Clue text": "Its skull was long and low, with a snout that curved slightly upward.",
-   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
+   "Clue text": "A famous fossil called the Fighting Dinosaurs shows one locked in battle with a Protoceratops.",
+   "Source": "https://en.wikipedia.org/wiki/Fighting_Dinosaurs",
    "Checked?": "No"
   },
   {
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 3,
-   "Clue text": "Its fossils come from the Djadokhta Formation, rocks laid down in a sandy desert with dunes.",
+   "Clue text": "Its arm bones have small bumps, called quill knobs, that show it had feathers.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1250,6 +1250,14 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 4,
+   "Clue text": "Its fossils were first found in Mongolia's Gobi Desert in the 1920s.",
+   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Velociraptor",
+   "Level": "Apprentice",
+   "Clue number": 5,
    "Clue text": "It was a dromaeosaurid, part of a family of feathered meat-eaters closely related to birds.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
@@ -1257,16 +1265,8 @@
   {
    "Creature": "Velociraptor",
    "Level": "Apprentice",
-   "Clue number": 5,
-   "Clue text": "In the Fighting Dinosaurs fossil, its foot claw is lodged in the neck of a Protoceratops.",
-   "Source": "https://en.wikipedia.org/wiki/Fighting_Dinosaurs",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Velociraptor",
-   "Level": "Apprentice",
    "Clue number": 6,
-   "Clue text": "It weighed only about 15 to 20 kilograms (33 to 44 pounds).",
+   "Clue text": "It had a large, curved claw on the second toe of each foot.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1274,7 +1274,7 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 7,
-   "Clue text": "Its type species, mongoliensis, is named after the country where it was found.",
+   "Clue text": "The \"raptors\" in the Jurassic Park movies were much bigger than it really was.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1282,7 +1282,7 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 8,
-   "Clue text": "The \"raptors\" in the Jurassic Park movies were sized more like its larger relative Deinonychus.",
+   "Clue text": "It was a turkey-sized, feathered meat-eater from Mongolia.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1290,7 +1290,7 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 9,
-   "Clue text": "It was a small, feathered dromaeosaurid from Mongolia, made famous by movies.",
+   "Clue text": "It is often called a \"raptor\" for short.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1298,7 +1298,7 @@
    "Creature": "Velociraptor",
    "Level": "Apprentice",
    "Clue number": 10,
-   "Clue text": "Its name comes from Latin words meaning \"swift\" and \"seizer\".",
+   "Clue text": "Its name means \"swift seizer\".",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1306,23 +1306,23 @@
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
    "Clue number": 1,
-   "Clue text": "Elmer Riggs of the Field Museum named it in 1903.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Apprentice",
-   "Clue number": 2,
-   "Clue text": "For decades, the famous mounted skeleton in Berlin's natural history museum carried its name, but that animal is now called Giraffatitan.",
+   "Clue text": "The famous mounted skeleton in Berlin's natural history museum once carried its name, but that animal is now called Giraffatitan.",
    "Source": "https://en.wikipedia.org/wiki/Giraffatitan",
    "Checked?": "No"
   },
   {
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
+   "Clue number": 2,
+   "Clue text": "Its first skeleton was found in 1900 near Grand Junction, Colorado.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Apprentice",
    "Clue number": 3,
-   "Clue text": "Its upper arm bone was about as long as its thigh bone, unusual for a sauropod.",
+   "Clue text": "Unlike most long-necked dinosaurs, its front legs were longer than its back legs.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1330,7 +1330,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
    "Clue number": 4,
-   "Clue text": "A whole family of sauropods, the brachiosaurids, is named after it.",
+   "Clue text": "A whole family of long-necked dinosaurs, the brachiosaurids, is named after it.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosauridae",
    "Checked?": "No"
   },
@@ -1338,14 +1338,6 @@
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
    "Clue number": 5,
-   "Clue text": "Its first skeleton was found in the Morrison Formation of western Colorado.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Apprentice",
-   "Clue number": 6,
    "Clue text": "Weight estimates for it range from about 28 to 58 metric tons.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
@@ -1353,8 +1345,16 @@
   {
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
+   "Clue number": 6,
+   "Clue text": "It could probably reach leaves about 9 meters (30 feet) above the ground.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Apprentice",
    "Clue number": 7,
-   "Clue text": "It was a sauropod from North America that lived about 154 million years ago.",
+   "Clue text": "It was a giant sauropod that lived in North America about 154 million years ago.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1370,7 +1370,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
    "Clue number": 9,
-   "Clue text": "It was a giant, giraffe-shaped sauropod with front legs longer than its back legs.",
+   "Clue text": "It was a giraffe-shaped, long-necked dinosaur whose back sloped down to its tail.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1378,7 +1378,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Apprentice",
    "Clue number": 10,
-   "Clue text": "Its name comes from Greek words meaning \"arm\" and \"lizard\".",
+   "Clue text": "Its name means \"arm lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1386,7 +1386,7 @@
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
    "Clue number": 1,
-   "Clue text": "Cosimo Alessandro Collini described its first fossil in 1784.",
+   "Clue text": "When its first fossil was studied in 1784, a scientist thought it might be a sea animal.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1394,14 +1394,6 @@
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
    "Clue number": 2,
-   "Clue text": "The French scientist Georges Cuvier was the first to recognize it as a flying reptile.",
-   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Pterodactylus",
-   "Level": "Apprentice",
-   "Clue number": 3,
    "Clue text": "Many of its fossils are of young animals, which were once thought to be separate species.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
@@ -1409,7 +1401,7 @@
   {
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
-   "Clue number": 4,
+   "Clue number": 3,
    "Clue text": "A whole group of short-tailed pterosaurs, the pterodactyloids, is named after it.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactyloidea",
    "Checked?": "No"
@@ -1417,8 +1409,16 @@
   {
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
+   "Clue number": 4,
+   "Clue text": "It was the first flying reptile ever to be named, in 1809.",
+   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Pterodactylus",
+   "Level": "Apprentice",
    "Clue number": 5,
-   "Clue text": "It probably hunted fish and other small animals along the shores of shallow lagoons.",
+   "Clue text": "Its fossils come from Solnhofen, Germany, the same limestone where Archaeopteryx was found.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1426,7 +1426,7 @@
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
    "Clue number": 6,
-   "Clue text": "Its fossils come from the Solnhofen limestone of Bavaria, Germany, about 150 million years old.",
+   "Clue text": "It had a long neck and a narrow skull with many small teeth.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1434,7 +1434,7 @@
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
    "Clue number": 7,
-   "Clue text": "It had a long neck and a long, narrow skull with many small teeth.",
+   "Clue text": "It was small for a flying reptile, with wings about 1 meter (3 feet) across.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1442,7 +1442,7 @@
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
    "Clue number": 8,
-   "Clue text": "It was a small, short-tailed pterosaur from the Late Jurassic of Europe.",
+   "Clue text": "It was a short-tailed flying reptile from the Late Jurassic of Europe.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1458,7 +1458,7 @@
    "Creature": "Pterodactylus",
    "Level": "Apprentice",
    "Clue number": 10,
-   "Clue text": "Its name comes from Greek words meaning \"wing\" and \"finger\".",
+   "Clue text": "Its name means \"winged finger\".",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1474,7 +1474,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "Specimen MOR 1125 was reported in 2005 to contain soft tissue and structures like blood vessels inside its thigh bone.",
+   "Clue text": "Its species name was given by Henry Fairfield Osborn in 1905.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1482,7 +1482,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 3,
-   "Clue text": "Its holotype, CM 9380, is at the Carnegie Museum of Natural History in Pittsburgh.",
+   "Clue text": "Its eyes faced forward more than in most large theropods, giving it good depth perception.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1490,15 +1490,15 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 4,
-   "Clue text": "Specimen FMNH PR 2081 is one of the most complete skeletons known of it, about 90 percent complete.",
-   "Source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
+   "Clue text": "Barnum Brown of the American Museum of Natural History found its first partial skeletons in Montana in the early 1900s.",
+   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 5,
-   "Clue text": "Edward Drinker Cope's 1892 name Manospondylus gigas may belong to the same animal, but the later name was kept.",
+   "Clue text": "Some scientists once argued it was only a scavenger, but healed bite wounds on the bones of its prey show it also hunted.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1506,7 +1506,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 6,
-   "Clue text": "Bone growth studies suggest it grew fastest as a teenager, gaining roughly 2 kilograms (4 pounds) a day.",
+   "Clue text": "Its skull was up to about 1.5 meters (5 feet) long, with large openings that kept it lighter.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1514,7 +1514,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 7,
-   "Clue text": "Its nasal bones were fused, which helped its skull withstand the stress of a bone-crushing bite.",
+   "Clue text": "Its fossils come from the Hell Creek Formation of Montana and similar rocks from the last few million years of the Cretaceous.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1522,7 +1522,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 8,
-   "Clue text": "Its forelimbs were only about 1 meter (3 feet) long but very muscular, with two functional fingers.",
+   "Clue text": "Adults weighed around 8 metric tons or more, heavier than an African elephant.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1530,7 +1530,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 9,
-   "Clue text": "It was a tyrannosaurid theropod from the Maastrichtian of western North America, with a skull about 1.5 meters (5 feet) long.",
+   "Clue text": "It was the top predator of western North America at the end of the Cretaceous, hunting animals like Triceratops and Edmontosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1538,7 +1538,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Paleontologist",
    "Clue number": 10,
-   "Clue text": "Its only widely accepted species is T. rex.",
+   "Clue text": "Its species name, rex, is Latin for \"king\".",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1546,7 +1546,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 1,
-   "Clue text": "The holotype of its type species, a partial skull, is YPM 1820 at Yale's Peabody Museum.",
+   "Clue text": "Its first fossils, a pair of horns found near Denver in 1887, were mistaken for those of a giant bison.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1554,7 +1554,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "Two species are usually recognized: horridus and prorsus.",
+   "Clue text": "Othniel Charles Marsh named it in 1889.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1562,15 +1562,15 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 3,
-   "Clue text": "John Bell Hatcher collected its type specimen in Wyoming in 1888.",
-   "Source": "https://en.wikipedia.org/wiki/Triceratops",
+   "Clue text": "Some scientists have proposed that Torosaurus was just the fully grown adult form of it, an idea that is still debated.",
+   "Source": "https://en.wikipedia.org/wiki/Torosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 4,
-   "Clue text": "Growth studies show its horns curved backward when young and turned forward as it matured.",
+   "Clue text": "Its jaws held hundreds of teeth packed in columns, used to slice through tough plants.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1578,7 +1578,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 5,
-   "Clue text": "Unusual for a chasmosaurine ceratopsid, its frill had no large openings.",
+   "Clue text": "It is one of the most common dinosaurs found in the Hell Creek Formation of Montana and the Dakotas.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1586,7 +1586,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 6,
-   "Clue text": "Its fossils come from the Maastrichtian Hell Creek, Lance and Scollard formations.",
+   "Clue text": "Its two brow horns could be about 1 meter (3 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1594,7 +1594,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 7,
-   "Clue text": "Its dental batteries held 36 to 40 tooth columns on each side of each jaw.",
+   "Clue text": "It weighed around 6 to 12 metric tons, more than an elephant.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1602,7 +1602,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 8,
-   "Clue text": "Healed lesions on its frill and face match wounds from horn-to-horn combat with its own kind.",
+   "Clue text": "It was a ceratopsian, or horned dinosaur, from western North America at the very end of the Cretaceous.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1610,7 +1610,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 9,
-   "Clue text": "It is the largest and best-known chasmosaurine from the very end of the Cretaceous of North America.",
+   "Clue text": "It had a beak, a solid frill and three horns on its face.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1618,7 +1618,7 @@
    "Creature": "Triceratops",
    "Level": "Paleontologist",
    "Clue number": 10,
-   "Clue text": "Its type species is T. horridus, and its genus name means \"three-horned face\".",
+   "Clue text": "Its name comes from Greek words meaning \"three\", \"horn\" and \"face\".",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -1626,7 +1626,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 1,
-   "Clue text": "In 2013 the ICZN replaced its poorly known original type species, armatus, with stenops.",
+   "Clue text": "Othniel Charles Marsh named it in 1877, during the fossil rivalry known as the Bone Wars.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1634,7 +1634,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "A specimen nicknamed Apex sold at auction in 2024 for about $44.6 million, a record for a fossil.",
+   "Clue text": "Its throat was protected by many small, pebble-like bones in its skin.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1642,7 +1642,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 3,
-   "Clue text": "Its species stenops was named by Marsh in 1887 from a nearly complete skeleton found at Garden Park, Colorado.",
+   "Clue text": "Its plates had grooves for blood vessels, so they may have helped control its temperature or been used for display.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1650,7 +1650,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 4,
-   "Clue text": "Its plates were osteoderms set in the skin, not attached to the skeleton.",
+   "Clue text": "Marsh first thought its plates lay flat over its back like roof tiles, which is how it got its name.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1658,7 +1658,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 5,
-   "Clue text": "Small bony ossicles covered its throat.",
+   "Clue text": "It usually had 17 plates, arranged in two staggered rows.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1666,7 +1666,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 6,
-   "Clue text": "Its specimen nicknamed Sophie, at the Natural History Museum in London, is about 85 percent complete.",
+   "Clue text": "Its fossils come mainly from the Morrison Formation of the western United States.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1674,7 +1674,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 7,
-   "Clue text": "Its small, leaf-shaped teeth and weak bite suggest it ate low-growing, soft plants.",
+   "Clue text": "It lived about 155 to 145 million years ago, at the same time as Allosaurus and Diplodocus.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1682,7 +1682,7 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 8,
-   "Clue text": "A puncture in an Allosaurus tail vertebra matches the shape of one of its tail spikes.",
+   "Clue text": "It is the best-known member of the stegosaurs, a group of plated, spiked plant-eaters.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1690,15 +1690,15 @@
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 9,
-   "Clue text": "It was a stegosaurid thyreophoran from the Morrison Formation, about 155 to 145 million years ago.",
-   "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
+   "Clue text": "Its four tail spikes formed a weapon nicknamed the thagomizer.",
+   "Source": "https://en.wikipedia.org/wiki/Thagomizer",
    "Checked?": "No"
   },
   {
    "Creature": "Stegosaurus",
    "Level": "Paleontologist",
    "Clue number": 10,
-   "Clue text": "Marsh named its genus in 1877; the name means \"roofed lizard\".",
+   "Clue text": "Its name means \"roofed lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -1706,7 +1706,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 1,
-   "Clue text": "Its holotype, AMNH 6515, is a crushed skull and a toe claw found in 1923 by Peter Kaisen.",
+   "Clue text": "Henry Fairfield Osborn named it in 1924.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1714,7 +1714,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "A second species, osmolskae, was named in 2008 from fossils found in Inner Mongolia, China.",
+   "Clue text": "Its skull was long and low, with a snout that curved slightly upward.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1722,7 +1722,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 3,
-   "Clue text": "A 2007 study found quill knobs on one of its forearm bones (the ulna).",
+   "Clue text": "Its fossils come from the Djadokhta Formation, rocks laid down in a sandy desert with dunes.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1730,23 +1730,23 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 4,
-   "Clue text": "The Fighting Dinosaurs specimen was found in 1971 by a Polish-Mongolian expedition.",
+   "Clue text": "It was a dromaeosaurid, part of a family of feathered meat-eaters closely related to birds.",
+   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Velociraptor",
+   "Level": "Paleontologist",
+   "Clue number": 5,
+   "Clue text": "In the Fighting Dinosaurs fossil, its foot claw is lodged in the neck of a Protoceratops.",
    "Source": "https://en.wikipedia.org/wiki/Fighting_Dinosaurs",
    "Checked?": "No"
   },
   {
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
-   "Clue number": 5,
-   "Clue text": "It had 26 to 28 teeth on each side of its upper jaw, with more serrations on the back edges than the front.",
-   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Velociraptor",
-   "Level": "Paleontologist",
    "Clue number": 6,
-   "Clue text": "Its enlarged second-toe claw was about 6.5 centimeters (2.6 inches) long along the outer curve.",
+   "Clue text": "It weighed only about 15 to 20 kilograms (33 to 44 pounds).",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1754,7 +1754,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 7,
-   "Clue text": "It lived in the Campanian, about 75 to 71 million years ago.",
+   "Clue text": "Its type species, mongoliensis, is named after the country where it was found.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1762,7 +1762,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 8,
-   "Clue text": "It belongs to the subfamily Velociraptorinae of the Dromaeosauridae.",
+   "Clue text": "The \"raptors\" in the Jurassic Park movies were sized more like its larger relative Deinonychus.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1770,7 +1770,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 9,
-   "Clue text": "It is the best-known dromaeosaurid from the Djadokhta Formation of Mongolia.",
+   "Clue text": "It was a small, feathered dromaeosaurid from Mongolia, made famous by movies.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1778,7 +1778,7 @@
    "Creature": "Velociraptor",
    "Level": "Paleontologist",
    "Clue number": 10,
-   "Clue text": "Its type species is V. mongoliensis; the genus name means \"swift seizer\".",
+   "Clue text": "Its name comes from Latin words meaning \"swift\" and \"seizer\".",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -1786,7 +1786,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 1,
-   "Clue text": "Its holotype, FMNH P 25107, is at the Field Museum in Chicago.",
+   "Clue text": "Elmer Riggs of the Field Museum named it in 1903.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1794,31 +1794,31 @@
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "Its type species name, altithorax, means \"deep chest\".",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Paleontologist",
-   "Clue number": 3,
-   "Clue text": "A 2009 study by Michael Taylor confirmed that the Tanzanian species once placed in its genus belongs in Giraffatitan.",
+   "Clue text": "For decades, the famous mounted skeleton in Berlin's natural history museum carried its name, but that animal is now called Giraffatitan.",
    "Source": "https://en.wikipedia.org/wiki/Giraffatitan",
    "Checked?": "No"
   },
   {
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
-   "Clue number": 4,
-   "Clue text": "Its trunk was proportionally longer than that of Giraffatitan, one of the differences between the two.",
+   "Clue number": 3,
+   "Clue text": "Its upper arm bone was about as long as its thigh bone, unusual for a sauropod.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
+   "Clue number": 4,
+   "Clue text": "A whole family of sauropods, the brachiosaurids, is named after it.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosauridae",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Brachiosaurus",
+   "Level": "Paleontologist",
    "Clue number": 5,
-   "Clue text": "Its holotype includes back vertebrae, the hips, a humerus and a femur, but no skull.",
+   "Clue text": "Its first skeleton was found in the Morrison Formation of western Colorado.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1826,7 +1826,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 6,
-   "Clue text": "It is known from only a few specimens, all from the Morrison Formation.",
+   "Clue text": "Weight estimates for it range from about 28 to 58 metric tons.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1834,7 +1834,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 7,
-   "Clue text": "Its humerus was at least as long as its femur.",
+   "Clue text": "It was a sauropod from North America that lived about 154 million years ago.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1842,7 +1842,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 8,
-   "Clue text": "Elmer Riggs's team collected its holotype in 1900 near Grand Junction, Colorado.",
+   "Clue text": "It is the first dinosaur the visitors see in the 1993 movie Jurassic Park.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1850,15 +1850,15 @@
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 9,
-   "Clue text": "It is the namesake of Brachiosauridae, sauropods with forelimbs longer than their hindlimbs.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosauridae",
+   "Clue text": "It was a giant, giraffe-shaped sauropod with front legs longer than its back legs.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Brachiosaurus",
    "Level": "Paleontologist",
    "Clue number": 10,
-   "Clue text": "Its genus name means \"arm lizard\"; its type species is B. altithorax.",
+   "Clue text": "Its name comes from Greek words meaning \"arm\" and \"lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -1866,7 +1866,7 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 1,
-   "Clue text": "Its type species is antiquus, meaning \"ancient\".",
+   "Clue text": "Cosimo Alessandro Collini described its first fossil in 1784.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1874,7 +1874,7 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "Several species once placed in its genus were moved to new genera, such as Aerodactylus and Ardeadactylus.",
+   "Clue text": "The French scientist Georges Cuvier was the first to recognize it as a flying reptile.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1882,7 +1882,7 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 3,
-   "Clue text": "The largest known adult had a wingspan of about 1.04 meters (3.4 feet).",
+   "Clue text": "Many of its fossils are of young animals, which were once thought to be separate species.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1890,15 +1890,15 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 4,
-   "Clue text": "Growth-series studies show that adults developed a soft-tissue head crest that juveniles lacked.",
-   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
+   "Clue text": "A whole group of short-tailed pterosaurs, the pterodactyloids, is named after it.",
+   "Source": "https://en.wikipedia.org/wiki/Pterodactyloidea",
    "Checked?": "No"
   },
   {
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 5,
-   "Clue text": "Collini, who described its first specimen in 1784, suggested it might be a marine animal.",
+   "Clue text": "It probably hunted fish and other small animals along the shores of shallow lagoons.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1906,7 +1906,7 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 6,
-   "Clue text": "Its fossils come from the Tithonian-age Solnhofen limestone of Bavaria.",
+   "Clue text": "Its fossils come from the Solnhofen limestone of Bavaria, Germany, about 150 million years old.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1914,7 +1914,7 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 7,
-   "Clue text": "Its skull had about 90 teeth.",
+   "Clue text": "It had a long neck and a long, narrow skull with many small teeth.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1922,7 +1922,7 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 8,
-   "Clue text": "Cuvier named it in 1809, making it the first pterosaur genus named.",
+   "Clue text": "It was a small, short-tailed pterosaur from the Late Jurassic of Europe.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1930,15 +1930,15 @@
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 9,
-   "Clue text": "It is the namesake of Pterodactyloidea, the short-tailed pterosaurs.",
-   "Source": "https://en.wikipedia.org/wiki/Pterodactyloidea",
+   "Clue text": "The everyday word \"pterodactyl\" comes from its name.",
+   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
   {
    "Creature": "Pterodactylus",
    "Level": "Paleontologist",
    "Clue number": 10,
-   "Clue text": "Its genus name means \"winged finger\".",
+   "Clue text": "Its name comes from Greek words meaning \"wing\" and \"finger\".",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   }
