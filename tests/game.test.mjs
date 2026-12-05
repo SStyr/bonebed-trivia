@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { isCorrectGuess, editDistance, normalize } from "../js/match.js";
 import { buildContent, parseCSV, rowsToObjects } from "../js/content.js";
-import { poolForLevel, pickCreatures, roundScore } from "../js/game.js";
+import { poolForLevel, pickCreatures, pickMultiplayer, roundScore, standings } from "../js/game.js";
 
 const data = JSON.parse(readFileSync(new URL("../data/content.json", import.meta.url)));
 const creatures = buildContent(data.creatures, data.clues);
@@ -80,4 +80,35 @@ test("only-checked setting drops unchecked clues", () => {
 test("CSV parsing handles quotes, commas and line breaks", () => {
   const rows = rowsToObjects(parseCSV('Creature,Clue text\r\nA,"Its name means ""x"", y"\r\nB,"two\nlines"\r\n'));
   assert.deepEqual(rows, [{ Creature: "A", "Clue text": 'Its name means "x", y' }, { Creature: "B", "Clue text": "two\nlines" }]);
+});
+
+test("pass the phone: different creatures in a round, no repeats for a player", () => {
+  for (const level of ["Novice", "Apprentice", "Paleontologist"]) {
+    const pool = poolForLevel(creatures, level);
+    for (let players = 2; players <= 6; players++) {
+      for (let i = 0; i < 20; i++) {
+        const picks = pickMultiplayer(pool, players, 5, ["Tyrannosaurus"]);
+        assert.equal(picks.length, 5);
+        for (const row of picks) {
+          assert.equal(row.length, players);
+          assert.equal(new Set(row.map((c) => c.name)).size, players, "same creature twice in a round");
+        }
+        for (let p = 0; p < players; p++) {
+          assert.equal(new Set(picks.map((row) => row[p].name)).size, 5, "player got a creature twice");
+        }
+        const all = picks.flat().map((c) => c.name);
+        // No repeats anywhere in the game when the level has enough creatures.
+        if (pool.length >= players * 5) assert.equal(new Set(all).size, all.length);
+        else assert.equal(new Set(all).size, pool.length);
+        // Recent creatures are only used once fresh ones run out.
+        if (pool.length > players * 5) assert.ok(!all.includes("Tyrannosaurus"));
+      }
+    }
+  }
+});
+
+test("pass the phone: standings, lowest first, ties share a place", () => {
+  const p = (name, ...scores) => ({ name, results: scores.map((score) => ({ score })) });
+  const rows = standings([p("Ann", 3, 4), p("Ben", 2, 2), p("Cal", 1, 6), p("Dee", 11, 11)]);
+  assert.deepEqual(rows.map((r) => [r.name, r.total, r.place]), [["Ben", 4, 1], ["Ann", 7, 2], ["Cal", 7, 2], ["Dee", 22, 4]]);
 });

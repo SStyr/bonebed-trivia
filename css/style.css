@@ -66,10 +66,33 @@ h2, .label {
 .level-meta { font-size: 13px; color: var(--ink-soft); }
 
 .modes { display: flex; gap: 10px; flex-wrap: wrap; }
-.mode { border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: 15px; background: var(--card); }
-.mode.is-selected { border-color: var(--accent); color: var(--accent); }
-.mode.is-disabled { color: var(--ink-soft); opacity: 0.7; }
-.mode small { font-size: 12px; }
+.mode, .count { position: relative; border: 1px solid var(--rule); border-radius: 999px; padding: 8px 16px; font-size: 15px; background: var(--card); cursor: pointer; }
+.mode input, .count input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.mode:has(input:checked), .count:has(input:checked) { border-color: var(--accent); color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.mode:has(input:focus-visible), .count:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.players { margin-top: 14px; }
+.players[hidden] { display: none; }
+.counts { display: flex; gap: 8px; flex-wrap: wrap; border: 0; padding: 0; margin: 0; }
+.counts legend { width: 100%; margin-bottom: 6px; padding: 0; }
+.count { padding: 8px 0; width: 46px; text-align: center; }
+.player-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.player-field input { width: 100%; font: inherit; font-size: 16px; padding: 9px 11px; border: 1px solid var(--ink-soft); border-radius: 6px; background: #fff; color: var(--ink); }
+
+/* Pass the phone */
+.handoff { text-align: center; padding-top: 28px; }
+.pass-to { font-size: 16px; color: var(--ink-soft); margin: 28px 0 0; }
+.pass-name { font-family: var(--serif); font-size: 40px; line-height: 1.15; margin: 4px 0 0; overflow-wrap: anywhere; }
+.handoff .primary { width: 100%; margin-top: 28px; }
+.standings { margin-top: 28px; }
+.standings tr.is-current td, .standings tr.is-winner td { font-weight: 600; }
+.winner { font-family: var(--serif); font-size: 32px; line-height: 1.2; margin: 8px 0 4px; color: var(--accent); overflow-wrap: anywhere; }
+.by-round { table-layout: fixed; }
+.by-round th:first-child { width: 40%; }
+.results.by-round th:not(:first-child), .results.by-round td:not(:first-child) { text-align: center; }
+.by-round td:first-child { overflow-wrap: anywhere; }
+.creatures-list { text-align: left; margin: 0 0 20px; font-size: 15px; }
+.creatures-list summary { cursor: pointer; color: var(--accent); margin-bottom: 6px; }
+.creatures-list p { margin: 6px 0; }
 
 /* Buttons and inputs */
 button { font: inherit; cursor: pointer; border-radius: 6px; padding: 12px 18px; min-height: 48px; }

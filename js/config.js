@@ -9,6 +9,8 @@ export const CONFIG = {
   onlyCheckedClues: false,
 
   roundsPerGame: 5,
+  minPlayers: 2, // pass-the-phone mode
+  maxPlayers: 6,
   cluesPerRound: 10,
   missScore: 11, // points when a creature is not guessed after all clues
 

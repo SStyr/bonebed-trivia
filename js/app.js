@@ -1,13 +1,16 @@
-// Screens and game flow for single-player.
+// Screens and game flow. Single-player is a game with one player; pass-the-phone has 2 to 6.
 import { CONFIG, LEVELS } from "./config.js";
 import { loadContent } from "./content.js";
 import { isCorrectGuess } from "./match.js";
-import { poolForLevel, pickCreatures, roundScore } from "./game.js";
+import { poolForLevel, pickCreatures, pickMultiplayer, roundScore, standings } from "./game.js";
 import { getRecent, addRecent, getStats, recordGame } from "./storage.js";
 
 const app = document.getElementById("app");
 let creatures = [];
 let selectedLevel = "Novice";
+let selectedMode = "single"; // "single" or "pass"
+let playerCount = 2;
+let playerNames = []; // kept only while the page is open; never saved
 let game = null;
 
 const esc = (s) =>
@@ -20,8 +23,23 @@ function render(html, focusSelector) {
   if (el) el.focus();
 }
 
+const defaultName = (i) => `Player ${i + 1}`;
+const totalOf = (player) => player.results.reduce((s, r) => s + r.score, 0);
+const listNames = (names) => (names.length < 3 ? names.join(" and ") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`);
+const points = (n) => `${n} ${n === 1 ? "point" : "points"}`;
+
 // ---------- Home ----------
+function playerFields() {
+  return Array.from({ length: playerCount }, (_, i) => `
+    <label class="player-field">
+      <span class="visually-hidden">Name of player ${i + 1}</span>
+      <input type="text" name="player" maxlength="20" placeholder="${defaultName(i)}" value="${esc(playerNames[i] || "")}"
+        autocomplete="off" autocapitalize="words" spellcheck="false">
+    </label>`).join("");
+}
+
 function showHome() {
+  game = null;
   const stats = getStats();
   const levels = LEVELS.map((l) => {
     const count = poolForLevel(creatures, l.id).length;
@@ -38,6 +56,11 @@ function showHome() {
       </label>`;
   }).join("");
 
+  const counts = [];
+  for (let n = CONFIG.minPlayers; n <= CONFIG.maxPlayers; n++) {
+    counts.push(`<label class="count"><input type="radio" name="count" value="${n}" ${n === playerCount ? "checked" : ""}><span>${n}</span></label>`);
+  }
+
   render(`
     <section class="home">
       <p class="lede">Name the prehistoric creature in as few clues as possible. Lowest score wins.</p>
@@ -45,9 +68,18 @@ function showHome() {
       <form id="start-form">
         <div class="levels">${levels}</div>
         <h2 class="label">Players</h2>
-        <div class="modes">
-          <span class="mode is-selected">Single player</span>
-          <span class="mode is-disabled" title="Coming soon">Pass the phone <small>coming soon</small></span>
+        <div class="modes" role="radiogroup" aria-label="Players">
+          <label class="mode"><input type="radio" name="mode" value="single" ${selectedMode === "single" ? "checked" : ""}><span>Single player</span></label>
+          <label class="mode"><input type="radio" name="mode" value="pass" ${selectedMode === "pass" ? "checked" : ""}><span>Pass the phone</span></label>
+        </div>
+        <div class="players" ${selectedMode === "pass" ? "" : "hidden"}>
+          <p class="small muted">Share one phone and take turns. Everyone plays ${CONFIG.roundsPerGame} rounds, each with their own creature. Lowest total wins.</p>
+          <fieldset class="counts">
+            <legend class="small muted">How many players?</legend>
+            ${counts.join("")}
+          </fieldset>
+          <p class="small muted">Names (optional)</p>
+          <div class="player-fields">${playerFields()}</div>
         </div>
         <button type="submit" class="primary">Start game</button>
       </form>
@@ -55,43 +87,97 @@ function showHome() {
     </section>`);
 
   const form = document.getElementById("start-form");
-  form.addEventListener("change", (e) => { if (e.target.name === "level") selectedLevel = e.target.value; });
+  const saveNames = () => {
+    form.querySelectorAll('input[name="player"]').forEach((input, i) => { playerNames[i] = input.value; });
+  };
+  form.addEventListener("input", (e) => { if (e.target.name === "player") saveNames(); });
+  form.addEventListener("change", (e) => {
+    if (e.target.name === "level") selectedLevel = e.target.value;
+    if (e.target.name === "mode") {
+      selectedMode = e.target.value;
+      form.querySelector(".players").hidden = selectedMode !== "pass";
+    }
+    if (e.target.name === "count") {
+      saveNames();
+      playerCount = Number(e.target.value);
+      form.querySelector(".player-fields").innerHTML = playerFields();
+    }
+  });
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const chosen = form.querySelector('input[name="level"]:checked');
-    if (chosen) startGame(chosen.value);
+    if (!chosen) return;
+    if (selectedMode === "pass") {
+      saveNames();
+      const names = Array.from({ length: playerCount }, (_, i) => (playerNames[i] || "").trim() || defaultName(i));
+      // Same name twice: number the repeats so turns are never ambiguous ("Sam", "Sam 2").
+      const seen = new Map();
+      names.forEach((n, i) => {
+        const key = n.toLowerCase();
+        const count = (seen.get(key) || 0) + 1;
+        seen.set(key, count);
+        if (count > 1) names[i] = `${n} ${count}`;
+      });
+      startGame(chosen.value, names);
+    } else {
+      startGame(chosen.value, [""]);
+    }
   });
 }
 
 // ---------- Game ----------
-function startGame(level) {
+// game.players[i] = { name, results: [] }; game.picks[round][player] = creature.
+function startGame(level, names) {
   const pool = poolForLevel(creatures, level);
-  const picks = pickCreatures(pool, CONFIG.roundsPerGame, getRecent());
-  addRecent(picks.map((c) => c.name));
-  game = { level, picks, round: 0, results: [] };
-  startRound();
+  const recent = getRecent();
+  const multi = names.length > 1;
+  const picks = multi
+    ? pickMultiplayer(pool, names.length, CONFIG.roundsPerGame, recent)
+    : pickCreatures(pool, CONFIG.roundsPerGame, recent).map((c) => [c]);
+  addRecent([...new Set(picks.flat().map((c) => c.name))]);
+  game = { level, multi, picks, round: 0, turn: 0, players: names.map((name) => ({ name, results: [] })) };
+  startTurn();
 }
 
-function startRound() {
+const player = () => game.players[game.turn];
+const current = () => game.picks[game.round][game.turn];
+
+function startTurn() {
   game.clueCount = 1;
   game.wrong = [];
-  showRound();
+  if (game.multi) showHandoff();
+  else showRound();
 }
 
-function current() {
-  return game.picks[game.round];
+// Between turns: hides the clues until the right player has the phone.
+function showHandoff() {
+  const p = player();
+  const table = standings(game.players);
+  const firstTurn = game.round === 0 && game.turn === 0;
+  render(`
+    <section class="handoff">
+      <p class="label">Round ${game.round + 1} of ${CONFIG.roundsPerGame} · ${esc(game.level)}</p>
+      <p class="pass-to">${firstTurn ? "First up:" : "Pass the phone to"}</p>
+      <p class="pass-name">${esc(p.name)}</p>
+      <button id="ready" class="primary">I'm ${esc(p.name)}, start my turn</button>
+      ${firstTurn ? "" : `
+      <table class="results standings">
+        <thead><tr><th>Place</th><th>Player</th><th>Total</th></tr></thead>
+        <tbody>${table.map((r) => `<tr class="${r.index === game.turn ? "is-current" : ""}"><td>${r.place}</td><td>${esc(r.name)}</td><td>${r.total}</td></tr>`).join("")}</tbody>
+      </table>`}
+    </section>`, "#ready");
+  document.getElementById("ready").addEventListener("click", () => showRound());
 }
 
 function showRound(feedback = "") {
   const c = current();
   const clues = c.clues[game.level].slice(0, game.clueCount);
-  const total = game.results.reduce((s, r) => s + r.score, 0);
   render(`
     <section class="round">
       <div class="status">
         <span>Round ${game.round + 1} of ${CONFIG.roundsPerGame}</span>
-        <span>${esc(game.level)}</span>
-        <span>Score ${total}</span>
+        <span>${esc(game.multi ? player().name : game.level)}</span>
+        <span>Score ${totalOf(player())}</span>
       </div>
       <ol class="clues" aria-live="polite">
         ${clues.map((t, i) => `<li class="${i === clues.length - 1 ? "is-new" : ""}"><span class="num">Clue ${i + 1}</span>${esc(t)}</li>`).join("")}
@@ -116,9 +202,9 @@ function showRound(feedback = "") {
 
 function handleGuess(guess) {
   const c = current();
-  if (isCorrectGuess(guess, c, creatures)) return endRound(game.clueCount);
+  if (isCorrectGuess(guess, c, creatures)) return endTurn(game.clueCount);
   game.wrong.push(guess);
-  if (game.clueCount >= CONFIG.cluesPerRound) return endRound(null);
+  if (game.clueCount >= CONFIG.cluesPerRound) return endTurn(null);
   game.clueCount++;
   showRound(`"${guess}" is not right. Here is another clue.`);
 }
@@ -137,15 +223,22 @@ function drawingHtml(c) {
   return `<div class="drawing placeholder" role="img" aria-label="Drawing coming soon"><span>Drawing coming soon</span></div>`;
 }
 
-function endRound(guessedOn) {
+function endTurn(guessedOn) {
   const c = current();
   const score = roundScore(guessedOn);
-  game.results.push({ name: c.name, guessedOn, score });
-  const last = game.round === CONFIG.roundsPerGame - 1;
+  player().results.push({ name: c.name, guessedOn, score });
+  const lastTurn = game.turn === game.players.length - 1;
+  const lastRound = game.round === CONFIG.roundsPerGame - 1;
+  const gameOver = lastTurn && lastRound;
+  const who = game.multi ? `${esc(player().name)}: ` : "";
+  let next;
+  if (gameOver) next = game.multi ? "See final scores" : "See final score";
+  else if (game.multi) next = `Next: ${esc(game.players[(game.turn + 1) % game.players.length].name)}`;
+  else next = "Next round";
   render(`
     <section class="reveal">
       <p class="result ${guessedOn ? "is-right" : "is-missed"}">
-        ${guessedOn ? `Correct on clue ${guessedOn}. ${score} ${score === 1 ? "point" : "points"}.` : `Not guessed this time. ${score} points.`}
+        ${who}${guessedOn ? `Correct on clue ${guessedOn}. ${points(score)}.` : `Not guessed this time. ${points(score)}.`}
       </p>
       <figure class="specimen">
         ${drawingHtml(c)}
@@ -156,17 +249,20 @@ function endRound(guessedOn) {
           ${creditHtml(c)}
         </figcaption>
       </figure>
-      <button id="next" class="primary">${last ? "See final score" : "Next round"}</button>
+      <button id="next" class="primary">${next}</button>
     </section>`, "#next");
   document.getElementById("next").addEventListener("click", () => {
-    if (last) return showSummary();
-    game.round++;
-    startRound();
+    if (gameOver) return showSummary();
+    if (lastTurn) { game.round++; game.turn = 0; } else game.turn++;
+    startTurn();
   });
 }
 
 function showSummary() {
-  const total = game.results.reduce((s, r) => s + r.score, 0);
+  game.over = true;
+  if (game.multi) return showMultiSummary();
+  const p = game.players[0];
+  const total = totalOf(p);
   const isBest = recordGame(game.level, total);
   render(`
     <section class="summary">
@@ -176,22 +272,64 @@ function showSummary() {
       <table class="results">
         <thead><tr><th>Round</th><th>Creature</th><th>Clue</th><th>Points</th></tr></thead>
         <tbody>
-          ${game.results.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)}</td><td>${r.guessedOn ?? "–"}</td><td>${r.score}</td></tr>`).join("")}
+          ${p.results.map((r, i) => `<tr><td>${i + 1}</td><td>${esc(r.name)}</td><td>${r.guessedOn ?? "–"}</td><td>${r.score}</td></tr>`).join("")}
         </tbody>
       </table>
+      ${summaryActions()}
+    </section>`, "#again");
+  bindSummaryActions();
+}
+
+function showMultiSummary() {
+  const table = standings(game.players);
+  const winners = table.filter((r) => r.place === 1);
+  const headline = winners.length === 1
+    ? `${esc(winners[0].name)} wins!`
+    : `It's a tie between ${listNames(winners.map((w) => esc(w.name)))}!`;
+  const rounds = Array.from({ length: CONFIG.roundsPerGame }, (_, i) => i);
+  render(`
+    <section class="summary">
+      <p class="label">${esc(game.level)} · Final scores</p>
+      <p class="winner">${headline}</p>
+      <p class="small muted">Lowest total wins, with ${points(winners[0].total)}.</p>
+      <table class="results standings">
+        <thead><tr><th>Place</th><th>Player</th><th>Total</th></tr></thead>
+        <tbody>${table.map((r) => `<tr class="${r.place === 1 ? "is-winner" : ""}"><td>${r.place}</td><td>${esc(r.name)}</td><td>${r.total}</td></tr>`).join("")}</tbody>
+      </table>
+      <h2 class="label">Round by round</h2>
+      <table class="results by-round">
+        <thead><tr><th>Player</th>${rounds.map((i) => `<th>${i + 1}</th>`).join("")}</tr></thead>
+        <tbody>
+          ${game.players.map((p) => `<tr><td>${esc(p.name)}</td>${p.results.map((r) => `<td>${r.score}</td>`).join("")}</tr>`).join("")}
+        </tbody>
+      </table>
+      <details class="creatures-list">
+        <summary>See everyone's creatures</summary>
+        ${game.players.map((p) => `<p><strong>${esc(p.name)}:</strong> ${p.results.map((r) => `${esc(r.name)} (${r.score})`).join(", ")}</p>`).join("")}
+      </details>
+      ${summaryActions()}
+    </section>`, "#again");
+  bindSummaryActions();
+}
+
+function summaryActions() {
+  return `
       <div class="actions">
         <button id="again" class="primary">Play again</button>
-        <button id="home" class="secondary">Change level</button>
-      </div>
-    </section>`, "#again");
-  document.getElementById("again").addEventListener("click", () => startGame(game.level));
+        <button id="home" class="secondary">${game.multi ? "Change players or level" : "Change level"}</button>
+      </div>`;
+}
+
+function bindSummaryActions() {
+  const { level, players } = game;
+  document.getElementById("again").addEventListener("click", () => startGame(level, players.map((p) => p.name)));
   document.getElementById("home").addEventListener("click", showHome);
 }
 
 // ---------- Start ----------
 document.getElementById("home-link").addEventListener("click", (e) => {
   e.preventDefault();
-  if (!game || confirm("Leave this game and go back to the start?")) { game = null; showHome(); }
+  if (!game || game.over || confirm("Leave this game and go back to the start?")) showHome();
 });
 
 loadContent()
