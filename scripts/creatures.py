@@ -59,7 +59,8 @@ CREATURES = [
     ("Deinosuchus", "", "Crocodile relative", "Late Cretaceous", "USA, Mexico", "Paleontologist"),
 ]
 
-DRAWINGS = {"Pterodactylus": "pterodactylus.svg"}
+# Creature images: freely licensed paleoart from Wikimedia Commons (see images/CREDITS.md).
+IMAGES = json.loads((pathlib.Path(__file__).resolve().parent / "image_credits.json").read_text())
 
 # Sample clues (Novice level) for six creatures.
 # Rule: every clue, even clue 1, is specific enough to point to this creature for someone who knows the fact.
@@ -294,7 +295,7 @@ MORE_CLUES = {
     },
 }
 
-CREATURE_HEADERS = ["Creature", "Accepted spellings", "Group", "Period", "Fossils found in", "Lowest level", "Drawing file", "Drawing credit", "Description"]
+CREATURE_HEADERS = ["Creature", "Accepted spellings", "Group", "Period", "Fossils found in", "Lowest level", "Drawing file", "Drawing credit", "Description", "Image source"]
 CLUE_HEADERS = ["Creature", "Level", "Clue number", "Clue text", "Source", "Checked?"]
 
 
@@ -316,8 +317,8 @@ def creature_rows():
     assert set(descriptions) == {c[0] for c in CREATURES}, set(descriptions) ^ {c[0] for c in CREATURES}
     rows = []
     for name, alts, group, period, where, level in CREATURES:
-        f = DRAWINGS.get(name, "")
-        rows.append([name, alts, group, period, where, level, f, "Original drawing, Bonebed Trivia" if f else "", descriptions[name]])
+        img = IMAGES[name]
+        rows.append([name, alts, group, period, where, level, img["file"], img["credit"], descriptions[name], img["source"]])
     return rows
 
 

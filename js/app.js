@@ -123,9 +123,16 @@ function handleGuess(guess) {
   showRound(`"${guess}" is not right. Here is another clue.`);
 }
 
+function creditHtml(c) {
+  if (!c.credit) return "";
+  const safe = /^https:\/\//.test(c.source) ? c.source : "";
+  const text = esc(c.credit);
+  return `<span class="credit">${safe ? `<a href="${esc(safe)}" target="_blank" rel="noopener">${text}</a>` : text}</span>`;
+}
+
 function drawingHtml(c) {
   if (c.drawing) {
-    return `<img class="drawing" src="images/${encodeURIComponent(c.drawing)}" alt="Drawing of ${esc(c.name)}">`;
+    return `<img class="drawing" src="images/${encodeURIComponent(c.drawing)}" alt="Illustration of ${esc(c.name)}">`;
   }
   return `<div class="drawing placeholder" role="img" aria-label="Drawing coming soon"><span>Drawing coming soon</span></div>`;
 }
@@ -146,7 +153,7 @@ function endRound(guessedOn) {
           <span class="specimen-name">${esc(c.name)}</span>
           <span class="specimen-meta">${esc([c.group, c.period, c.where].filter(Boolean).join(" · "))}</span>
           ${c.description ? `<span class="specimen-desc">${esc(c.description)}</span>` : ""}
-          ${c.credit ? `<span class="credit">${esc(c.credit)}</span>` : ""}
+          ${creditHtml(c)}
         </figcaption>
       </figure>
       <button id="next" class="primary">${last ? "See final score" : "Next round"}</button>

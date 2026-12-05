@@ -7,9 +7,10 @@
    "Period": "Late Triassic",
    "Fossils found in": "Argentina",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "One of the very first dinosaurs, this sharp-toothed hunter prowled Argentina's Valley of the Moon some 231 million years ago, when dinosaurs were still newcomers in a world ruled by other reptiles."
+   "Drawing file": "herrerasaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "One of the very first dinosaurs, this sharp-toothed hunter prowled Argentina's Valley of the Moon some 231 million years ago, when dinosaurs were still newcomers in a world ruled by other reptiles.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_BW.jpg"
   },
   {
    "Creature": "Eoraptor",
@@ -18,9 +19,10 @@
    "Period": "Late Triassic",
    "Fossils found in": "Argentina",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Barely the size of a fox, the \"dawn plunderer\" shows what the earliest dinosaurs looked like: small, quick and nimble, long before any giants walked the Earth."
+   "Drawing file": "eoraptor.jpg",
+   "Drawing credit": "Conty, CC BY 3.0, via Wikimedia Commons",
+   "Description": "Barely the size of a fox, the \"dawn plunderer\" shows what the earliest dinosaurs looked like: small, quick and nimble, long before any giants walked the Earth.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Eoraptor_resto._01.png"
   },
   {
    "Creature": "Coelophysis",
@@ -29,9 +31,10 @@
    "Period": "Late Triassic",
    "Fossils found in": "New Mexico, USA",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Light as a feather for its size, this slender hunter lived in packs or crowds; hundreds of skeletons were found together at Ghost Ranch, New Mexico, and one of its skulls has even been to space."
+   "Drawing file": "coelophysis.jpg",
+   "Drawing credit": "Jeff Martz (U.S. National Park Service) (public domain), via Wikimedia Commons",
+   "Description": "Light as a feather for its size, this slender hunter lived in packs or crowds; hundreds of skeletons were found together at Ghost Ranch, New Mexico, and one of its skulls has even been to space.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Coelophysis_Jeff_Martz_%28flipped%29.jpg"
   },
   {
    "Creature": "Plateosaurus",
@@ -40,9 +43,10 @@
    "Period": "Late Triassic",
    "Fossils found in": "Germany",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "An early cousin of the giant long-necked dinosaurs, it strode across Triassic Europe on two legs, and whole herds were trapped in the mud of what is now Germany."
+   "Drawing file": "plateosaurus.jpg",
+   "Drawing credit": "Leandra Walters, CC BY 4.0, via Wikimedia Commons",
+   "Description": "An early cousin of the giant long-necked dinosaurs, it strode across Triassic Europe on two legs, and whole herds were trapped in the mud of what is now Germany.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Plateosaurus_engelhardti.png"
   },
   {
    "Creature": "Dilophosaurus",
@@ -51,9 +55,10 @@
    "Period": "Early Jurassic",
    "Fossils found in": "Arizona, USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Forget the venom and frill from the movies: the real animal was a 7-meter hunter with a pair of delicate crests on its head, one of the biggest predators of its time."
+   "Drawing file": "dilophosaurus.jpg",
+   "Drawing credit": "Leandra Walters, CC BY 4.0, via Wikimedia Commons",
+   "Description": "Forget the venom and frill from the movies: the real animal was a 7-meter hunter with a pair of delicate crests on its head, one of the biggest predators of its time.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Dilophosaurus_wetherilli_%28flipped%29.PNG"
   },
   {
    "Creature": "Cryolophosaurus",
@@ -62,9 +67,10 @@
    "Period": "Early Jurassic",
    "Fossils found in": "Antarctica",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Antarctica was once warm enough for forests, and this crested hunter ruled them, sporting a strange sideways crest that earned it the nickname \"Elvisaurus\"."
+   "Drawing file": "cryolophosaurus.jpg",
+   "Drawing credit": "Dibrangosaurus, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "Antarctica was once warm enough for forests, and this crested hunter ruled them, sporting a strange sideways crest that earned it the nickname \"Elvisaurus\".",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_reconstruction_%28flipped%29.jpg"
   },
   {
    "Creature": "Megalosaurus",
@@ -73,9 +79,10 @@
    "Period": "Middle Jurassic",
    "Fossils found in": "England",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The first dinosaur ever given a scientific name, in 1824, it was imagined as a giant lizard long before anyone knew what a dinosaur really was."
+   "Drawing file": "megalosaurus.jpg",
+   "Drawing credit": "Mariana Ruiz (LadyofHats), altered by FunkMonk (public domain), via Wikimedia Commons",
+   "Description": "The first dinosaur ever given a scientific name, in 1824, it was imagined as a giant lizard long before anyone knew what a dinosaur really was.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Megalosaurus_dinosaur.png"
   },
   {
    "Creature": "Allosaurus",
@@ -84,9 +91,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The top predator of Jurassic North America, it could open its jaws remarkably wide and hunted giants like Stegosaurus, 80 million years before Tyrannosaurus appeared."
+   "Drawing file": "allosaurus.jpg",
+   "Drawing credit": "Fred Wierum, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "The top predator of Jurassic North America, it could open its jaws remarkably wide and hunted giants like Stegosaurus, 80 million years before Tyrannosaurus appeared.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Allosaurus_Revised_%28flipped%29.jpg"
   },
   {
    "Creature": "Stegosaurus",
@@ -95,9 +103,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "With a brain about the size of a lime, it carried a row of tall plates down its back and a deadly spiked tail that could punch straight through a predator's bone."
+   "Drawing file": "stegosaurus.jpg",
+   "Drawing credit": "Fred Wierum, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "With a brain about the size of a lime, it carried a row of tall plates down its back and a deadly spiked tail that could punch straight through a predator's bone.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png"
   },
   {
    "Creature": "Brachiosaurus",
@@ -106,9 +115,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Built like a giraffe the size of a building, it lifted its head high into the treetops to browse leaves no other plant-eater could reach."
+   "Drawing file": "brachiosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "Built like a giraffe the size of a building, it lifted its head high into the treetops to browse leaves no other plant-eater could reach.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_NT_new.jpg"
   },
   {
    "Creature": "Diplodocus",
@@ -117,9 +127,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Longer than a tennis court, it balanced a long neck with an even longer tail that tapered to a thin whip at the very end."
+   "Drawing file": "diplodocus.jpg",
+   "Drawing credit": "Fred Wierum, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "Longer than a tennis court, it balanced a long neck with an even longer tail that tapered to a thin whip at the very end.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Diplodocus_carnegii_flipped.jpg"
   },
   {
    "Creature": "Apatosaurus",
@@ -128,9 +139,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "This massive, thick-necked giant is better known by another name, Brontosaurus, the \"thunder lizard\", at the heart of one of the most famous mix-ups in fossil history."
+   "Drawing file": "apatosaurus.jpg",
+   "Drawing credit": "Durbed, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "This massive, thick-necked giant is better known by another name, Brontosaurus, the \"thunder lizard\", at the heart of one of the most famous mix-ups in fossil history.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae_by_durbed_flipped.jpg"
   },
   {
    "Creature": "Ceratosaurus",
@@ -139,9 +151,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "USA",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A fierce Jurassic hunter with a blade-like horn on its nose, a row of bony studs down its back and some of the longest teeth for its size of any meat-eating dinosaur."
+   "Drawing file": "ceratosaurus.jpg",
+   "Drawing credit": "Dmitry Bogdanov, CC BY 2.5, via Wikimedia Commons",
+   "Description": "A fierce Jurassic hunter with a blade-like horn on its nose, a row of bony studs down its back and some of the longest teeth for its size of any meat-eating dinosaur.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_nasicornis_DB.jpg"
   },
   {
    "Creature": "Archaeopteryx",
@@ -150,9 +163,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "Germany",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Half bird and half dinosaur, it had feathered wings but also teeth, clawed fingers and a long bony tail, a perfect snapshot of evolution in action."
+   "Drawing file": "archaeopteryx.jpg",
+   "Drawing credit": "Pedro José Salas Fontelles, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "Half bird and half dinosaur, it had feathered wings but also teeth, clawed fingers and a long bony tail, a perfect snapshot of evolution in action.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_-_Pedro_Jos%C3%A9_Salas_Fontelles.jpg"
   },
   {
    "Creature": "Compsognathus",
@@ -161,9 +175,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "Germany, France",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "About the size of a turkey, this tiny, speedy hunter darted through the islands of Jurassic Europe chasing lizards, and one skeleton still has its last meal inside it."
+   "Drawing file": "compsognathus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "About the size of a turkey, this tiny, speedy hunter darted through the islands of Jurassic Europe chasing lizards, and one skeleton still has its last meal inside it.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Compsognathus_BW.jpg"
   },
   {
    "Creature": "Mamenchisaurus",
@@ -172,9 +187,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "China",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Its neck alone may have stretched about 15 meters, one of the longest necks of any animal ever, letting it graze a huge area without taking a step."
+   "Drawing file": "mamenchisaurus.jpg",
+   "Drawing credit": "Steveoc 86, CC BY-SA 2.5, via Wikimedia Commons",
+   "Description": "Its neck alone may have stretched about 15 meters, one of the longest necks of any animal ever, letting it graze a huge area without taking a step.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_youngi_steveoc_86.jpg"
   },
   {
    "Creature": "Kentrosaurus",
@@ -183,9 +199,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "Tanzania",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A smaller African cousin of Stegosaurus, it bristled with spikes from its back to the tip of its tail, plus a long spike jutting from each side of its body."
+   "Drawing file": "kentrosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "A smaller African cousin of Stegosaurus, it bristled with spikes from its back to the tip of its tail, plus a long spike jutting from each side of its body.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_NT.jpg"
   },
   {
    "Creature": "Iguanodon",
@@ -194,9 +211,10 @@
    "Period": "Early Cretaceous",
    "Fossils found in": "Belgium, England",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "One of the first dinosaurs ever discovered, it was first rebuilt with its thumb spike on its nose, until a mine full of skeletons in Belgium set the record straight."
+   "Drawing file": "iguanodon.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "One of the first dinosaurs ever discovered, it was first rebuilt with its thumb spike on its nose, until a mine full of skeletons in Belgium set the record straight.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Iguanodon_new_NT.jpg"
   },
   {
    "Creature": "Baryonyx",
@@ -205,9 +223,10 @@
    "Period": "Early Cretaceous",
    "Fossils found in": "England",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A fish-eating hunter with a crocodile-like snout and a huge hooked claw on each thumb, it was found in a clay pit in England by an amateur fossil hunter."
+   "Drawing file": "baryonyx.jpg",
+   "Drawing credit": "Robinson Kunz, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "A fish-eating hunter with a crocodile-like snout and a huge hooked claw on each thumb, it was found in a clay pit in England by an amateur fossil hunter.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Baryonyx_walkeri_restoration.jpg"
   },
   {
    "Creature": "Deinonychus",
@@ -216,9 +235,10 @@
    "Period": "Early Cretaceous",
    "Fossils found in": "USA",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The \"terrible claw\" was a wolf-sized, feathered hunter with a deadly sickle claw on each foot, and the real inspiration for the raptors of Jurassic Park."
+   "Drawing file": "deinonychus.jpg",
+   "Drawing credit": "Emily Willoughby, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "The \"terrible claw\" was a wolf-sized, feathered hunter with a deadly sickle claw on each foot, and the real inspiration for the raptors of Jurassic Park.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Deinonychus_ewilloughby.png"
   },
   {
    "Creature": "Microraptor",
@@ -227,9 +247,10 @@
    "Period": "Early Cretaceous",
    "Fossils found in": "China",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Crow-sized and shimmering black, this little dinosaur had long feathers on its arms and legs, giving it four wings for gliding between the trees."
+   "Drawing file": "microraptor.jpg",
+   "Drawing credit": "Entelognathus, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "Crow-sized and shimmering black, this little dinosaur had long feathers on its arms and legs, giving it four wings for gliding between the trees.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Microraptor_recon.jpg"
   },
   {
    "Creature": "Muttaburrasaurus",
@@ -238,9 +259,10 @@
    "Period": "Early Cretaceous",
    "Fossils found in": "Australia",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "One of Australia's best-known dinosaurs, this big plant-eater had a strange hollow bump on its snout that may have helped it call to others."
+   "Drawing file": "muttaburrasaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "One of Australia's best-known dinosaurs, this big plant-eater had a strange hollow bump on its snout that may have helped it call to others.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_NT.jpg"
   },
   {
    "Creature": "Tyrannosaurus",
@@ -249,9 +271,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "USA, Canada",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The king of the dinosaurs: a 12-meter predator with bone-crushing jaws, one of the strongest bites of any land animal, and famously tiny arms."
+   "Drawing file": "tyrannosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "The king of the dinosaurs: a 12-meter predator with bone-crushing jaws, one of the strongest bites of any land animal, and famously tiny arms.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_BW.jpg"
   },
   {
    "Creature": "Triceratops",
@@ -260,9 +283,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "USA, Canada",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "With three horns, a huge bony frill and a skull up to 2.5 meters long, it was one of the last dinosaurs standing, and it went head to head with Tyrannosaurus."
+   "Drawing file": "triceratops.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "With three horns, a huge bony frill and a skull up to 2.5 meters long, it was one of the last dinosaurs standing, and it went head to head with Tyrannosaurus.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Triceratops_BW.jpg"
   },
   {
    "Creature": "Ankylosaurus",
@@ -271,9 +295,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "USA, Canada",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A living tank, it was covered in bony armor from head to tail and carried a heavy club on the end of its tail to swing at attackers."
+   "Drawing file": "ankylosaurus.jpg",
+   "Drawing credit": "Plegadis (CC0), via Wikimedia Commons",
+   "Description": "A living tank, it was covered in bony armor from head to tail and carried a heavy club on the end of its tail to swing at attackers.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_2026.jpg"
   },
   {
    "Creature": "Parasaurolophus",
@@ -282,9 +307,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Canada, USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Its long, hollow head crest worked like a trombone, letting it send deep, rumbling calls across the forests of Cretaceous North America."
+   "Drawing file": "parasaurolophus.jpg",
+   "Drawing credit": "Tom Parker, CC BY 3.0, via Wikimedia Commons",
+   "Description": "Its long, hollow head crest worked like a trombone, letting it send deep, rumbling calls across the forests of Cretaceous North America.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_with_frill.jpg"
   },
   {
    "Creature": "Edmontosaurus",
@@ -293,9 +319,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Canada, USA",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A giant duck-billed plant-eater with hundreds of grinding teeth, it lived alongside Tyrannosaurus, and one survivor still carries a healed T. rex bite on its tail."
+   "Drawing file": "edmontosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "A giant duck-billed plant-eater with hundreds of grinding teeth, it lived alongside Tyrannosaurus, and one survivor still carries a healed T. rex bite on its tail.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Edmontosaurus_BW.jpg"
   },
   {
    "Creature": "Styracosaurus",
@@ -304,9 +331,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Canada",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Its frill was crowned with long spikes, and a single great horn rose from its nose, making it one of the most spectacular horned dinosaurs."
+   "Drawing file": "styracosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 3.0, via Wikimedia Commons",
+   "Description": "Its frill was crowned with long spikes, and a single great horn rose from its nose, making it one of the most spectacular horned dinosaurs.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Styracosaurus_BW.jpg"
   },
   {
    "Creature": "Pachycephalosaurus",
@@ -315,9 +343,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The bone-headed dinosaur wore a dome of solid bone up to 25 centimeters thick, ringed with knobs and spikes."
+   "Drawing file": "pachycephalosaurus.jpg",
+   "Drawing credit": "Fred Wierum, CC BY 4.0, via Wikimedia Commons",
+   "Description": "The bone-headed dinosaur wore a dome of solid bone up to 25 centimeters thick, ringed with knobs and spikes.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg"
   },
   {
    "Creature": "Maiasaura",
@@ -326,9 +355,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Montana, USA",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The \"good mother lizard\" nested in large colonies and cared for its babies, proof that some dinosaurs were devoted parents."
+   "Drawing file": "maiasaura.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 3.0, via Wikimedia Commons",
+   "Description": "The \"good mother lizard\" nested in large colonies and cared for its babies, proof that some dinosaurs were devoted parents.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Maiasaura_BW.jpg"
   },
   {
    "Creature": "Velociraptor",
@@ -337,9 +367,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Mongolia",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Smaller than the movies suggest, about the size of a turkey, this feathered hunter was quick, clever and armed with a killer claw on each foot."
+   "Drawing file": "velociraptor.jpg",
+   "Drawing credit": "Fred Wierum, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "Smaller than the movies suggest, about the size of a turkey, this feathered hunter was quick, clever and armed with a killer claw on each foot.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Fred_Wierum_Velociraptor.png"
   },
   {
    "Creature": "Protoceratops",
@@ -348,9 +379,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Mongolia",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A sheep-sized, beaked plant-eater from the Gobi Desert, it was found locked in a fight to the death with a Velociraptor, and its skulls may have inspired the legend of the griffin."
+   "Drawing file": "protoceratops.jpg",
+   "Drawing credit": "PaleoNeolitic, CC BY 4.0, via Wikimedia Commons",
+   "Description": "A sheep-sized, beaked plant-eater from the Gobi Desert, it was found locked in a fight to the death with a Velociraptor, and its skulls may have inspired the legend of the griffin.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png"
   },
   {
    "Creature": "Oviraptor",
@@ -359,9 +391,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Mongolia",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Wrongly named the \"egg thief\", it was actually a caring parent, guarding nests of its own eggs."
+   "Drawing file": "oviraptor.jpg",
+   "Drawing credit": "PaleoNeolitic, CC BY 4.0, via Wikimedia Commons",
+   "Description": "Wrongly named the \"egg thief\", it was actually a caring parent, guarding nests of its own eggs.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png"
   },
   {
    "Creature": "Gallimimus",
@@ -370,9 +403,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Mongolia",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Built like a giant ostrich, it was one of the fastest dinosaurs, sprinting across Mongolia on long, powerful legs."
+   "Drawing file": "gallimimus.jpg",
+   "Drawing credit": "Steveoc 86, CC BY 2.5, via Wikimedia Commons",
+   "Description": "Built like a giant ostrich, it was one of the fastest dinosaurs, sprinting across Mongolia on long, powerful legs.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Gallimimus_Steveoc86_%28flipped%29.jpg"
   },
   {
    "Creature": "Therizinosaurus",
@@ -381,9 +415,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Mongolia",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A plant-eater from a family of meat-eaters, it had a pot belly and the longest claws of any known animal, each like a giant scythe."
+   "Drawing file": "therizinosaurus.jpg",
+   "Drawing credit": "PaleoNeolitic, CC BY 4.0, via Wikimedia Commons",
+   "Description": "A plant-eater from a family of meat-eaters, it had a pot belly and the longest claws of any known animal, each like a giant scythe.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png"
   },
   {
    "Creature": "Spinosaurus",
@@ -392,9 +427,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Egypt, Morocco",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Longer than Tyrannosaurus, this sail-backed giant hunted fish along the rivers of North Africa and may have been a strong swimmer."
+   "Drawing file": "spinosaurus.jpg",
+   "Drawing credit": "Dinoguy2, CC BY 2.5, via Wikimedia Commons",
+   "Description": "Longer than Tyrannosaurus, this sail-backed giant hunted fish along the rivers of North Africa and may have been a strong swimmer.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Spinosaurus_BW2.png"
   },
   {
    "Creature": "Giganotosaurus",
@@ -403,9 +439,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Argentina",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The \"giant southern lizard\" was one of the biggest meat-eating dinosaurs ever, a 12-meter hunter that may have taken on the largest long-necked dinosaurs of South America."
+   "Drawing file": "giganotosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "The \"giant southern lizard\" was one of the biggest meat-eating dinosaurs ever, a 12-meter hunter that may have taken on the largest long-necked dinosaurs of South America.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_BW.jpg"
   },
   {
    "Creature": "Carnotaurus",
@@ -414,9 +451,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Argentina",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "With two bull-like horns above its eyes and arms even tinier than T. rex's, this fast hunter is one of the strangest-looking predators of the dinosaur age."
+   "Drawing file": "carnotaurus.jpg",
+   "Drawing credit": "Steveoc 86, altered by Mariomassone, CC BY 2.5, via Wikimedia Commons",
+   "Description": "With two bull-like horns above its eyes and arms even tinier than T. rex's, this fast hunter is one of the strangest-looking predators of the dinosaur age.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Carnotaurus_DB_2_white_background.jpg"
   },
   {
    "Creature": "Argentinosaurus",
@@ -425,9 +463,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Argentina",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "One of the largest animals ever to walk the Earth, it may have weighed as much as ten elephants, and a single one of its backbones is as tall as a person."
+   "Drawing file": "argentinosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 3.0, via Wikimedia Commons",
+   "Description": "One of the largest animals ever to walk the Earth, it may have weighed as much as ten elephants, and a single one of its backbones is as tall as a person.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW_%28flipped%29.jpg"
   },
   {
    "Creature": "Majungasaurus",
@@ -436,9 +475,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Madagascar",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The top predator of ancient Madagascar had a short, stubby skull and a single horn, and its bones show it sometimes ate others of its own kind."
+   "Drawing file": "majungasaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 2.5, via Wikimedia Commons",
+   "Description": "The top predator of ancient Madagascar had a short, stubby skull and a single horn, and its bones show it sometimes ate others of its own kind.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Majungasaurus_BW.jpg"
   },
   {
    "Creature": "Dimorphodon",
@@ -447,9 +487,10 @@
    "Period": "Early Jurassic",
    "Fossils found in": "England",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A flying reptile with a huge, puffin-like head and two kinds of teeth, it was found by the fossil hunter Mary Anning on the cliffs of southern England."
+   "Drawing file": "dimorphodon.jpg",
+   "Drawing credit": "Dmitry Bogdanov, CC BY 3.0, via Wikimedia Commons",
+   "Description": "A flying reptile with a huge, puffin-like head and two kinds of teeth, it was found by the fossil hunter Mary Anning on the cliffs of southern England.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Dimorphodon2DB_white_background.jpg"
   },
   {
    "Creature": "Pterodactylus",
@@ -458,9 +499,10 @@
    "Period": "Late Jurassic",
    "Fossils found in": "Germany",
    "Lowest level": "Novice",
-   "Drawing file": "pterodactylus.svg",
-   "Drawing credit": "Original drawing, Bonebed Trivia",
-   "Description": "The first flying reptile ever named, it was a small hunter with long, narrow jaws and wings of skin stretched from a single long finger on each hand."
+   "Drawing file": "pterodactylus.jpg",
+   "Drawing credit": "Matthew Martyniuk, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "The first flying reptile ever named, it was a small hunter with long, narrow jaws and wings of skin stretched from a single long finger on each hand.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Pterodactylus_BMMS7_life.png"
   },
   {
    "Creature": "Pteranodon",
@@ -469,9 +511,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Kansas, USA",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A giant toothless flying reptile with a long crest on its head, it soared over the ancient seas of North America on wings more than 6 meters across."
+   "Drawing file": "pteranodon.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "A giant toothless flying reptile with a long crest on its head, it soared over the ancient seas of North America on wings more than 6 meters across.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Pteranodon_NT.jpg"
   },
   {
    "Creature": "Quetzalcoatlus",
@@ -480,9 +523,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Texas, USA",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "As tall as a giraffe and with wings as wide as a small plane, it is one of the largest flying animals ever, and it stalked prey on the ground like a giant stork."
+   "Drawing file": "quetzalcoatlus.jpg",
+   "Drawing credit": "Jfstudiospaleoart, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "As tall as a giraffe and with wings as wide as a small plane, it is one of the largest flying animals ever, and it stalked prey on the ground like a giant stork.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:QuetzalcoatlusNorthropiJF.png"
   },
   {
    "Creature": "Ichthyosaurus",
@@ -491,9 +535,10 @@
    "Period": "Early Jurassic",
    "Fossils found in": "England",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A dolphin-shaped reptile that gave birth to live young at sea, it raced through Jurassic oceans hunting fish and squid with its big eyes."
+   "Drawing file": "ichthyosaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY 3.0, via Wikimedia Commons",
+   "Description": "A dolphin-shaped reptile that gave birth to live young at sea, it raced through Jurassic oceans hunting fish and squid with its big eyes.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_BW.jpg"
   },
   {
    "Creature": "Plesiosaurus",
@@ -502,9 +547,10 @@
    "Period": "Early Jurassic",
    "Fossils found in": "England",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "With a long neck, a small head and four flippers, it \"flew\" through Jurassic seas, and it has been linked with the legend of the Loch Ness Monster."
+   "Drawing file": "plesiosaurus.jpg",
+   "Drawing credit": "Dmitry Bogdanov, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "With a long neck, a small head and four flippers, it \"flew\" through Jurassic seas, and it has been linked with the legend of the Loch Ness Monster.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_dolich1DB.jpg"
   },
   {
    "Creature": "Liopleurodon",
@@ -513,9 +559,10 @@
    "Period": "Middle Jurassic",
    "Fossils found in": "England, France",
    "Lowest level": "Apprentice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A powerful short-necked sea predator with huge jaws, it ruled the Jurassic seas of Europe, though it was never the 25-meter monster shown on TV."
+   "Drawing file": "liopleurodon.jpg",
+   "Drawing credit": "El fosilmaníaco, CC BY-SA 3.0, via Wikimedia Commons",
+   "Description": "A powerful short-necked sea predator with huge jaws, it ruled the Jurassic seas of Europe, though it was never the 25-meter monster shown on TV.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Liopleurodon_EF.jpg"
   },
   {
    "Creature": "Elasmosaurus",
@@ -524,9 +571,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Kansas, USA",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "Its neck was longer than the rest of its body, with more neck bones than almost any other animal, so long that its discoverer first put the head on the tail."
+   "Drawing file": "elasmosaurus.jpg",
+   "Drawing credit": "Dmitry Bogdanov, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "Its neck was longer than the rest of its body, with more neck bones than almost any other animal, so long that its discoverer first put the head on the tail.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Elasmosaurus_platyurus.jpg"
   },
   {
    "Creature": "Mosasaurus",
@@ -535,9 +583,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "Netherlands",
    "Lowest level": "Novice",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "A giant sea lizard related to today's monitor lizards, it was a top ocean predator of the Late Cretaceous and could grow to about 17 meters long."
+   "Drawing file": "mosasaurus.jpg",
+   "Drawing credit": "Nobu Tamura, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "A giant sea lizard related to today's monitor lizards, it was a top ocean predator of the Late Cretaceous and could grow to about 17 meters long.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Mosasaurus_missouriensis_NT.png"
   },
   {
    "Creature": "Deinosuchus",
@@ -546,9 +595,10 @@
    "Period": "Late Cretaceous",
    "Fossils found in": "USA, Mexico",
    "Lowest level": "Paleontologist",
-   "Drawing file": "",
-   "Drawing credit": "",
-   "Description": "The \"terrible crocodile\" was a giant alligator relative, about as long as a bus, that ambushed dinosaurs at the water's edge."
+   "Drawing file": "deinosuchus.jpg",
+   "Drawing credit": "Andrey Atuchin, CC BY-SA 4.0, via Wikimedia Commons",
+   "Description": "The \"terrible crocodile\" was a giant alligator relative, about as long as a bus, that ambushed dinosaurs at the water's edge.",
+   "Image source": "https://commons.wikimedia.org/wiki/File:Deinosuchus_illustration_Andrey_Atuchin.jpg"
   }
  ],
  "clues": [

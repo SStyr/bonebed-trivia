@@ -42,6 +42,7 @@ export function buildContent(creatureRows, clueRows, { onlyChecked = CONFIG.only
       level: levelIds.includes(r["Lowest level"]) ? r["Lowest level"] : "Paleontologist",
       drawing: r["Drawing file"] || "",
       credit: r["Drawing credit"] || "",
+      source: r["Image source"] || "",
       description: r["Description"] || "",
       clues: {},
     }));
