@@ -29,7 +29,7 @@ All creature images are freely licensed paleoart from Wikimedia Commons. They we
 | Tyrannosaurus | Nobu Tamura | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Commons](https://commons.wikimedia.org/wiki/File:Tyrannosaurus_BW.jpg) |
 | Triceratops | Nobu Tamura | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Commons](https://commons.wikimedia.org/wiki/File:Triceratops_BW.jpg) |
 | Ankylosaurus | Plegadis | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Ankylosaurus_2026.jpg) |
-| Parasaurolophus | Tom Parker | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Parasaurolophus_with_frill.jpg) |
+| Parasaurolophus | Leandra Walters | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri.png) |
 | Edmontosaurus | Nobu Tamura | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Commons](https://commons.wikimedia.org/wiki/File:Edmontosaurus_BW.jpg) |
 | Styracosaurus | Nobu Tamura | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Styracosaurus_BW.jpg) |
 | Pachycephalosaurus | Fred Wierum | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg) |
@@ -45,7 +45,7 @@ All creature images are freely licensed paleoart from Wikimedia Commons. They we
 | Argentinosaurus | Nobu Tamura | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW_%28flipped%29.jpg) |
 | Majungasaurus | Nobu Tamura | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Commons](https://commons.wikimedia.org/wiki/File:Majungasaurus_BW.jpg) |
 | Dimorphodon | Dmitry Bogdanov | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Dimorphodon2DB_white_background.jpg) |
-| Pterodactylus | Matthew Martyniuk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Pterodactylus_BMMS7_life.png) |
+| Pterodactylus | Matthew Martyniuk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Pterodactylus_holotype_fly_mmartyniuk_white_background.png) |
 | Pteranodon | Nobu Tamura | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Pteranodon_NT.jpg) |
 | Quetzalcoatlus | Jfstudiospaleoart | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:QuetzalcoatlusNorthropiJF.png) |
 | Ichthyosaurus | Nobu Tamura | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Ichthyosaurus_BW.jpg) |

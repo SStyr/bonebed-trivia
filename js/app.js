@@ -3,14 +3,15 @@ import { CONFIG, LEVELS } from "./config.js";
 import { loadContent } from "./content.js";
 import { isCorrectGuess } from "./match.js";
 import { poolForLevel, pickCreatures, pickMultiplayer, roundScore, standings } from "./game.js";
-import { getRecent, addRecent, getStats, recordGame } from "./storage.js";
+import { getRecent, addRecent, getStats, recordGame, saveGame, loadGame, clearGame } from "./storage.js";
+import { toSaved, fromSaved } from "./resume.js";
 
 const app = document.getElementById("app");
 let creatures = [];
 let selectedLevel = "Novice";
 let selectedMode = "single"; // "single" or "pass"
 let playerCount = 2;
-let playerNames = []; // kept only while the page is open; never saved
+let playerNames = []; // what is typed on the start screen; only a game in progress is saved (see persist)
 let game = null;
 
 const esc = (s) =>
@@ -28,6 +29,66 @@ const totalOf = (player) => player.results.reduce((s, r) => s + r.score, 0);
 const listNames = (names) => (names.length < 3 ? names.join(" and ") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`);
 const points = (n) => `${n} ${n === 1 ? "point" : "points"}`;
 
+// ---------- Saving a game in progress ----------
+// The game is saved after every step, so pressing Back, following a picture credit link or
+// reloading never loses it. It can be resumed from the start screen for CONFIG.resumeHours.
+const maxAgeMs = () => CONFIG.resumeHours * 60 * 60 * 1000;
+const inProgress = () => Boolean(game && !game.over);
+
+function persist(screen) {
+  if (inProgress()) saveGame(toSaved(game, screen));
+}
+
+function savedGame() {
+  const restored = fromSaved(loadGame(), creatures, { maxAgeMs: maxAgeMs(), rounds: CONFIG.roundsPerGame });
+  if (!restored) clearGame();
+  return restored;
+}
+
+function resumeGame(restored) {
+  game = restored.game;
+  guardBack();
+  if (restored.screen === "reveal") return showReveal();
+  if (game.multi) return showHandoff();
+  showRound();
+}
+
+// Back button: during a game, an extra history entry catches the first Back press so it
+// asks before leaving instead of closing the game.
+function guardBack() {
+  if (!(history.state && history.state.bonebedGame)) history.pushState({ bonebedGame: true }, "");
+}
+
+window.addEventListener("popstate", () => {
+  if (inProgress()) {
+    if (confirm(`Leave this game? It's saved, so you can resume it from the start screen for the next ${CONFIG.resumeHours} hours.`)) {
+      showHome();
+    } else {
+      guardBack();
+    }
+  } else if (game) {
+    showHome(); // Back from the final scores goes to the start screen
+  }
+});
+
+function resumeCard(restored) {
+  const g = restored.game;
+  const p = g.players[g.turn];
+  const where = `Round ${g.round + 1} of ${CONFIG.roundsPerGame}`;
+  const detail = g.multi
+    ? `${g.players.length} players · ${where} · ${esc(p.name)}'s turn`
+    : `${where} · Score ${totalOf(p)}`;
+  return `
+    <div class="resume">
+      <p class="resume-title">You have an unfinished ${esc(g.level)} game</p>
+      <p class="small muted">${detail}</p>
+      <div class="actions">
+        <button type="button" id="resume" class="primary">Resume game</button>
+        <button type="button" id="discard" class="secondary">Discard it</button>
+      </div>
+    </div>`;
+}
+
 // ---------- Home ----------
 function playerFields() {
   return Array.from({ length: playerCount }, (_, i) => `
@@ -40,6 +101,7 @@ function playerFields() {
 
 function showHome() {
   game = null;
+  const restored = savedGame();
   const stats = getStats();
   const levels = LEVELS.map((l) => {
     const count = poolForLevel(creatures, l.id).length;
@@ -63,6 +125,7 @@ function showHome() {
 
   render(`
     <section class="home">
+      ${restored ? resumeCard(restored) : ""}
       <p class="lede">Name the prehistoric creature in as few clues as possible. Lowest score wins.</p>
       <h2 class="label">Choose a level</h2>
       <form id="start-form">
@@ -85,6 +148,11 @@ function showHome() {
       </form>
       ${stats.gamesPlayed ? `<p class="small muted">Games played on this device: ${stats.gamesPlayed}</p>` : ""}
     </section>`);
+
+  if (restored) {
+    document.getElementById("resume").addEventListener("click", () => resumeGame(restored));
+    document.getElementById("discard").addEventListener("click", () => { clearGame(); showHome(); });
+  }
 
   const form = document.getElementById("start-form");
   const saveNames = () => {
@@ -136,6 +204,7 @@ function startGame(level, names) {
     : pickCreatures(pool, CONFIG.roundsPerGame, recent).map((c) => [c]);
   addRecent([...new Set(picks.flat().map((c) => c.name))]);
   game = { level, multi, picks, round: 0, turn: 0, players: names.map((name) => ({ name, results: [] })) };
+  guardBack();
   startTurn();
 }
 
@@ -145,6 +214,7 @@ const current = () => game.picks[game.round][game.turn];
 function startTurn() {
   game.clueCount = 1;
   game.wrong = [];
+  persist("turn");
   if (game.multi) showHandoff();
   else showRound();
 }
@@ -206,6 +276,7 @@ function handleGuess(guess) {
   game.wrong.push(guess);
   if (game.clueCount >= CONFIG.cluesPerRound) return endTurn(null);
   game.clueCount++;
+  persist("turn");
   showRound(`"${guess}" is not right. Here is another clue.`);
 }
 
@@ -225,8 +296,15 @@ function drawingHtml(c) {
 
 function endTurn(guessedOn) {
   const c = current();
-  const score = roundScore(guessedOn);
-  player().results.push({ name: c.name, guessedOn, score });
+  player().results.push({ name: c.name, guessedOn, score: roundScore(guessedOn) });
+  persist("reveal");
+  showReveal();
+}
+
+// The answer screen. Shown after a turn, or again when a game is resumed at this point.
+function showReveal() {
+  const c = current();
+  const { guessedOn, score } = player().results.at(-1);
   const lastTurn = game.turn === game.players.length - 1;
   const lastRound = game.round === CONFIG.roundsPerGame - 1;
   const gameOver = lastTurn && lastRound;
@@ -260,6 +338,7 @@ function endTurn(guessedOn) {
 
 function showSummary() {
   game.over = true;
+  clearGame();
   if (game.multi) return showMultiSummary();
   const p = game.players[0];
   const total = totalOf(p);
@@ -329,7 +408,7 @@ function bindSummaryActions() {
 // ---------- Start ----------
 document.getElementById("home-link").addEventListener("click", (e) => {
   e.preventDefault();
-  if (!game || game.over || confirm("Leave this game and go back to the start?")) showHome();
+  if (!inProgress() || confirm(`Go back to the start? This game is saved, so you can resume it for the next ${CONFIG.resumeHours} hours.`)) showHome();
 });
 
 loadContent()

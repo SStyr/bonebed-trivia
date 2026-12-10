@@ -47,3 +47,31 @@ export function recordGame(level, total) {
   write(data);
   return isBest;
 }
+
+// ---------- Game in progress ----------
+// Kept separately so a broken save can never affect stats. Removed when the game ends.
+const GAME_KEY = "bonebed-trivia-game-v1";
+
+export function saveGame(saved) {
+  try {
+    localStorage.setItem(GAME_KEY, JSON.stringify(saved));
+  } catch {
+    /* no storage: the game still works, it just can't be resumed */
+  }
+}
+
+export function loadGame() {
+  try {
+    return JSON.parse(localStorage.getItem(GAME_KEY));
+  } catch {
+    return null;
+  }
+}
+
+export function clearGame() {
+  try {
+    localStorage.removeItem(GAME_KEY);
+  } catch {
+    /* nothing to clear */
+  }
+}

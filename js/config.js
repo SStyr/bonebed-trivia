@@ -17,6 +17,10 @@ export const CONFIG = {
   // How many recently played creatures to avoid repeating in the next games.
   recentMemory: 10,
 
+  // An unfinished game is saved on the device and can be resumed for this many hours
+  // (after pressing Back by mistake, opening a picture credit, reloading, and so on).
+  resumeHours: 24,
+
   // How long to wait for the live sheet before using the backup copy.
   liveTimeoutMs: 6000,
 };

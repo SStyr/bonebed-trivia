@@ -201,11 +201,11 @@
  },
  "Parasaurolophus": {
   "file": "parasaurolophus.jpg",
-  "credit": "Tom Parker, CC BY 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_with_frill.jpg",
-  "author": "Tom Parker",
-  "license": "CC BY 3.0",
-  "license_url": "https://creativecommons.org/licenses/by/3.0/"
+  "credit": "Leandra Walters, CC BY 4.0, via Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri.png",
+  "author": "Leandra Walters",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/"
  },
  "Edmontosaurus": {
   "file": "edmontosaurus.jpg",
@@ -330,7 +330,7 @@
  "Pterodactylus": {
   "file": "pterodactylus.jpg",
   "credit": "Matthew Martyniuk, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pterodactylus_BMMS7_life.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Pterodactylus_holotype_fly_mmartyniuk_white_background.png",
   "author": "Matthew Martyniuk",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"

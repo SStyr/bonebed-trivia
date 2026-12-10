@@ -308,9 +308,9 @@
    "Fossils found in": "Canada, USA",
    "Lowest level": "Novice",
    "Drawing file": "parasaurolophus.jpg",
-   "Drawing credit": "Tom Parker, CC BY 3.0, via Wikimedia Commons",
+   "Drawing credit": "Leandra Walters, CC BY 4.0, via Wikimedia Commons",
    "Description": "Its long, hollow head crest worked like a trombone, letting it send deep, rumbling calls across the forests of Cretaceous North America.",
-   "Image source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_with_frill.jpg"
+   "Image source": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_walkeri.png"
   },
   {
    "Creature": "Edmontosaurus",
@@ -502,7 +502,7 @@
    "Drawing file": "pterodactylus.jpg",
    "Drawing credit": "Matthew Martyniuk, CC BY-SA 4.0, via Wikimedia Commons",
    "Description": "The first flying reptile ever named, it was a small hunter with long, narrow jaws and wings of skin stretched from a single long finger on each hand.",
-   "Image source": "https://commons.wikimedia.org/wiki/File:Pterodactylus_BMMS7_life.png"
+   "Image source": "https://commons.wikimedia.org/wiki/File:Pterodactylus_holotype_fly_mmartyniuk_white_background.png"
   },
   {
    "Creature": "Pteranodon",
@@ -1254,7 +1254,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Underneath the middle of its tail were unusual double-beamed bones, which may have protected it when the tail touched the ground.",
+   "Clue text": "It is one of the most famous long-necked dinosaurs, long and slim with a whip-like tail.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1262,7 +1262,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "One of its species is named after Andrew Carnegie, the steel tycoon who paid to dig it up.",
+   "Clue text": "It was a plant-eater that probably swallowed leaves whole, without chewing them.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1270,7 +1270,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Carnegie gave copies of its skeleton to museums in many countries, including Britain, France, Germany and Argentina.",
+   "Clue text": "Its front legs were shorter than its back legs, so its back sloped down toward its shoulders.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1278,7 +1278,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "A copy of its skeleton nicknamed Dippy stood in the main hall of London's Natural History Museum for over 100 years.",
+   "Clue text": "Underneath the middle of its tail were unusual double-beamed bones, which may have protected it when the tail touched the ground.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1286,7 +1286,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "Its tail had about 80 bones and ended in a thin, whip-like tip.",
+   "Clue text": "A copy of its skeleton nicknamed Dippy stood in the main hall of London's Natural History Museum for over 100 years.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1294,7 +1294,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It was one of the longest dinosaurs known from a fairly complete skeleton, about 26 meters (85 feet) long.",
+   "Clue text": "Its tail had about 80 bones and ended in a thin, whip-like tip.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1302,7 +1302,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It lived in North America in the Late Jurassic, alongside Apatosaurus, Stegosaurus and Allosaurus.",
+   "Clue text": "It was one of the longest dinosaurs known from a fairly complete skeleton, about 26 meters (85 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1310,7 +1310,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is one of the most famous long-necked dinosaurs, long and slim with a whip-like tail.",
+   "Clue text": "It lived in North America in the Late Jurassic, alongside Apatosaurus, Stegosaurus and Allosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -2126,7 +2126,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its first skull was found in a chalk quarry near Maastricht, in the Netherlands, in the late 1700s.",
+   "Clue text": "It was a giant reptile that lived in the ocean at the same time as the dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2134,14 +2134,6 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "In 1795, French soldiers took that skull to Paris as a prize of war.",
-   "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Mosasaurus",
-   "Level": "Novice",
-   "Clue number": 3,
    "Clue text": "It had an extra row of teeth on the roof of its mouth to help grip slippery prey.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
@@ -2149,15 +2141,7 @@
   {
    "Creature": "Mosasaurus",
    "Level": "Novice",
-   "Clue number": 4,
-   "Clue text": "Its closest living relatives are probably monitor lizards and snakes.",
-   "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Mosasaurus",
-   "Level": "Novice",
-   "Clue number": 5,
+   "Clue number": 3,
    "Clue text": "Its tail ended in a fin shaped a bit like a shark's tail, but upside down.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
@@ -2165,8 +2149,24 @@
   {
    "Creature": "Mosasaurus",
    "Level": "Novice",
+   "Clue number": 4,
+   "Clue text": "Its first skull was found in a chalk quarry near Maastricht, in the Netherlands, in the late 1700s.",
+   "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Mosasaurus",
+   "Level": "Novice",
+   "Clue number": 5,
+   "Clue text": "In 1795, French soldiers took that skull to Paris as a prize of war.",
+   "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Mosasaurus",
+   "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was one of the biggest sea predators of the Late Cretaceous, up to about 17 meters (56 feet) long.",
+   "Clue text": "It was not a dinosaur. Its closest living relatives are probably monitor lizards and snakes.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2174,7 +2174,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It was not a dinosaur, but a giant sea-going lizard.",
+   "Clue text": "It was one of the biggest sea predators of the Late Cretaceous, up to about 17 meters (56 feet) long.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2862,7 +2862,7 @@
    "Creature": "Diplodocus",
    "Level": "Apprentice",
    "Clue number": 3,
-   "Clue text": "One of its species is named after the steel tycoon Andrew Carnegie.",
+   "Clue text": "Its nostrils sat high up on its skull, between its eyes.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -5734,7 +5734,7 @@
    "Creature": "Diplodocus",
    "Level": "Paleontologist",
    "Clue number": 2,
-   "Clue text": "John Bell Hatcher named its species carnegii in 1901, after the man who paid for the dig.",
+   "Clue text": "Its nostril openings sat far back on the skull, above and between the eye sockets.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },

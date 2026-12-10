@@ -50,6 +50,12 @@ h2, .label {
   margin: 28px 0 10px;
 }
 .lede { font-family: var(--serif); font-size: 20px; margin: 28px 0 0; }
+
+/* Unfinished game banner on the start screen */
+.resume { margin-top: 24px; background: var(--card); border: 1px solid var(--accent); border-left-width: 4px; border-radius: 6px; padding: 14px 16px; }
+.resume-title { font-family: var(--serif); font-size: 19px; margin: 0; }
+.resume .small { margin: 4px 0 0; }
+.resume .actions { margin-top: 12px; }
 .small { font-size: 14px; }
 .muted { color: var(--ink-soft); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

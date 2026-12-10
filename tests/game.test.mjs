@@ -112,3 +112,27 @@ test("pass the phone: standings, lowest first, ties share a place", () => {
   const rows = standings([p("Ann", 3, 4), p("Ben", 2, 2), p("Cal", 1, 6), p("Dee", 11, 11)]);
   assert.deepEqual(rows.map((r) => [r.name, r.total, r.place]), [["Ben", 4, 1], ["Ann", 7, 2], ["Cal", 7, 2], ["Dee", 22, 4]]);
 });
+
+import { toSaved, fromSaved } from "../js/resume.js";
+
+test("a game in progress survives saving and loading", () => {
+  const pool = creatures.filter((c) => c.clues.Novice && c.clues.Novice.length);
+  const picks = [0, 1, 2, 3, 4].map((r) => [pool[r * 2], pool[r * 2 + 1]]);
+  const g = { level: "Novice", multi: true, picks, round: 2, turn: 1, clueCount: 4, wrong: ["T. rex"],
+    players: [{ name: "Ava", results: [{ name: "x", guessedOn: 2, score: 2 }] }, { name: "Ben", results: [] }] };
+  const saved = JSON.parse(JSON.stringify(toSaved(g, "turn", 1000)));
+  const opts = { now: 1000 + 60_000, maxAgeMs: 24 * 3600_000, rounds: 5 };
+  const back = fromSaved(saved, creatures, opts);
+  assert.equal(back.screen, "turn");
+  assert.deepEqual(back.game.picks.map((row) => row.map((c) => c.name)), picks.map((row) => row.map((c) => c.name)));
+  assert.equal(back.game.picks[0][0], picks[0][0]);
+  assert.deepEqual(back.game.players, g.players);
+  assert.equal(back.game.clueCount, 4);
+  assert.deepEqual(back.game.wrong, ["T. rex"]);
+  // Too old, from the future, unknown creature, or junk: nothing to resume.
+  assert.equal(fromSaved(saved, creatures, { ...opts, now: 1000 + 25 * 3600_000 }), null);
+  assert.equal(fromSaved(saved, creatures, { ...opts, now: 0 }), null);
+  assert.equal(fromSaved({ ...saved, picks: [["Nope", "Nope"], ...saved.picks.slice(1)] }, creatures, opts), null);
+  assert.equal(fromSaved(null, creatures, opts), null);
+  assert.equal(fromSaved({ v: 1 }, creatures, opts), null);
+});
