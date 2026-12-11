@@ -17,7 +17,11 @@ let game = null;
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-function render(html, focusSelector) {
+const homeButton = document.getElementById("home-button");
+
+// onHome: true only for the start screen, where the Home button is hidden.
+function render(html, focusSelector, onHome = false) {
+  homeButton.hidden = onHome;
   app.innerHTML = html;
   window.scrollTo(0, 0);
   const el = focusSelector && app.querySelector(focusSelector);
@@ -147,7 +151,7 @@ function showHome() {
         <button type="submit" class="primary">Start game</button>
       </form>
       ${stats.gamesPlayed ? `<p class="small muted">Games played on this device: ${stats.gamesPlayed}</p>` : ""}
-    </section>`);
+    </section>`, null, true);
 
   if (restored) {
     document.getElementById("resume").addEventListener("click", () => resumeGame(restored));
@@ -406,10 +410,11 @@ function bindSummaryActions() {
 }
 
 // ---------- Start ----------
-document.getElementById("home-link").addEventListener("click", (e) => {
-  e.preventDefault();
+function goHome() {
   if (!inProgress() || confirm(`Go back to the start? This game is saved, so you can resume it for the next ${CONFIG.resumeHours} hours.`)) showHome();
-});
+}
+document.getElementById("home-link").addEventListener("click", (e) => { e.preventDefault(); goHome(); });
+homeButton.addEventListener("click", goHome);
 
 loadContent()
   .then((data) => {
@@ -419,5 +424,5 @@ loadContent()
   })
   .catch((err) => {
     console.error(err);
-    render(`<p class="feedback">Sorry, the game content could not be loaded. Please check your connection and reload.</p>`);
+    render(`<p class="feedback">Sorry, the game content could not be loaded. Please check your connection and reload.</p>`, null, true);
   });

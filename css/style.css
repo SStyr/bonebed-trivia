@@ -29,7 +29,38 @@ body {
 
 .container { width: 100%; max-width: 540px; margin: 0 auto; padding: 0 20px 32px; flex: 1; }
 
-.site-header { border-bottom: 1px solid var(--rule); padding: 14px 20px; text-align: center; }
+.site-header {
+  border-bottom: 1px solid var(--rule);
+  /* Side padding lines the header up with the game column (540px less its 20px padding) on wide screens. */
+  padding: 14px max(20px, calc((100% - 500px) / 2));
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+}
+.site-header .wordmark { grid-column: 2; text-align: center; }
+/* Shown on every screen except the start screen, so leaving a game is always one obvious tap. */
+.home-button {
+  grid-column: 1;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--accent);
+  font: 15px/1 var(--sans);
+  cursor: pointer;
+}
+.home-button:hover { border-color: var(--accent); }
+.home-button[hidden] { display: none; }
+@media (max-width: 420px) {
+  .site-header { padding: 10px 14px; }
+  .site-header:has(.home-button:not([hidden])) .wordmark { font-size: 17px; letter-spacing: 0.12em; }
+}
 .wordmark {
   font-family: var(--serif);
   font-size: 22px;
