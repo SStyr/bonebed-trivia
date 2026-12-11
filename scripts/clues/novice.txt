@@ -2,8 +2,10 @@
 # A clue may end with " @ Page_name" to use a different Wikipedia page as its source;
 # otherwise the source is the creature's own Wikipedia page.
 #
-# Novice is for players, including children, who know little about dinosaurs, so most
-# should get each creature within the first few clues. Every Novice set follows one ladder:
+# Novice is for players, of any age, who know little about dinosaurs, so most should get
+# each creature within the first few clues. Plain words, but not childish: common terms
+# such as "marine reptile" or "pterosaur" are fine when the clue explains them, and
+# references can be to any well-known film (Jurassic Park and so on), not only children's films. Every Novice set follows one ladder:
 #   1     What kind of animal it is (meat-eating or plant-eating dinosaur, flying reptile,
 #         sea reptile) plus a fact about it.
 #   2-4   Body, size (compared with things kids know, such as a school bus) and how it lived.
@@ -57,7 +59,7 @@ It was about 22 meters (72 feet) long, almost as long as two school buses.
 It was as heavy as three or four elephants.
 Its long, thin tail may have been able to swing fast enough to crack like a whip.
 It lived in North America at the same time as Stegosaurus and Allosaurus.
-Littlefoot, the young long-necked hero of The Land Before Time movies, is one of these.
+Littlefoot, the hero of the animated film The Land Before Time, is one of these.
 For many years it was mixed up with another long-necked dinosaur called Brontosaurus, and many people still use that name for it.
 Its name means "deceptive lizard".
 Its name starts with "Apato".
@@ -91,7 +93,7 @@ It was a plant-eating dinosaur that was low, wide and heavy, a bit like a tank.
 It had small, leaf-shaped teeth for eating low plants.
 It lived at the same time as Tyrannosaurus rex.
 It was about 8 meters (26 feet) long, as long as two cars.
-Its back and head were covered in bony plates and spikes, like a suit of armor.
+Its back and head were covered in bony plates and spikes, like armor.
 It had a big, heavy club of bone at the end of its tail.
 It could swing its tail club hard enough to break an attacker's bones.
 It is the most famous of the armored dinosaurs.
@@ -129,25 +131,25 @@ It probably spent lots of time in rivers, and its tail was shaped like a paddle 
 Its fossils come from North Africa, in countries like Egypt and Morocco.
 It may have been even longer than Tyrannosaurus rex.
 It had a huge sail on its back.
-The sail was held up by very long spines, some nearly as tall as a grown-up.
+The sail was held up by very long spines, some nearly as tall as an adult.
 In the movie Jurassic Park III, it fights a Tyrannosaurus rex.
 Its name means "spine lizard".
 Its name starts with "Spino".
 
 ## Giganotosaurus
 It was a huge meat-eating dinosaur from South America.
-Its skull was about as long as a grown-up is tall.
+Its skull was about as long as an adult is tall.
 Its teeth were thin and blade-like, good for slicing meat rather than crushing bones.
 It may have hunted giant long-necked dinosaurs, some of the biggest animals ever.
 It lived millions of years before Tyrannosaurus rex, so the two never met.
 Its fossils were found in Argentina.
 It was one of the biggest meat-eating dinosaurs ever, about as big as T. rex.
-In the movie Jurassic World Dominion, it is the biggest, scariest dinosaur.
+In the movie Jurassic World Dominion, it is the main dinosaur villain.
 Its name means "giant southern lizard".
 Its name starts with "Giga", like the word "giant".
 
 ## Pteranodon
-It was a flying reptile, not a dinosaur, that lived over a shallow sea that once covered the middle of North America.
+It was a pterosaur, a flying reptile (not a dinosaur), that lived over a shallow sea that once covered the middle of North America.
 Its wings were up to about 6 meters (20 feet) across, wider than a car is long.
 It had no teeth at all.
 It probably caught fish by skimming or diving into the sea.
@@ -159,11 +161,11 @@ Its name means "wing without teeth".
 Its name starts with "Ptera" and ends with "don".
 
 ## Plesiosaurus
-It was a reptile that swam in the sea at the same time as the dinosaurs, but it was not a dinosaur.
+It was a marine reptile that swam in the sea at the same time as the dinosaurs, but it was not a dinosaur.
 It breathed air, so it had to come up to the surface, like a whale.
-It swam with four big flippers, a bit like a sea turtle.
 It had a small head on a very long neck.
-It ate fish and other small sea animals.
+It swam with four big flippers, a bit like a sea turtle.
+It gave its name to a whole group of marine reptiles, which includes Elasmosaurus.
 It was about 3.5 meters (11 feet) long, about as long as a small car.
 Its body was wide and flat, with a short tail.
 Some people say the Loch Ness Monster of Scotland looks like one.
@@ -171,13 +173,13 @@ Its name means "near to lizard".
 Its name starts with "Plesio".
 
 ## Mosasaurus
-It was a giant reptile that lived in the ocean at the same time as the dinosaurs.
+It was a giant marine reptile that lived in the ocean at the same time as the dinosaurs.
 Its jaws were full of big, cone-shaped teeth, and it even had extra teeth on the roof of its mouth.
 It breathed air, so it had to come up to the surface, like a whale.
 It ate fish, turtles and even other sea reptiles.
 It swam with four flippers and a big tail fin.
 It was longer than a school bus, up to about 17 meters (56 feet).
 Its closest living relatives are probably lizards like the Komodo dragon, and snakes.
-In the movie Jurassic World, one leaps out of a giant pool to eat a shark.
+In the movie Jurassic World, one leaps out of a huge lagoon to eat a great white shark.
 Its name means "Meuse lizard", after a river in Europe.
 Its name starts with "Mosa".

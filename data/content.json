@@ -662,7 +662,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "Rex, the nervous green toy dinosaur in the Toy Story movies, is one of these.",
+   "Clue text": "It is the star of the Jurassic Park movies, famous for chasing a jeep in the first film.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -1006,7 +1006,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It was a flying reptile, not a dinosaur, with wings made of skin.",
+   "Clue text": "It was a pterosaur, a flying reptile that lived at the same time as the dinosaurs but was not a dinosaur.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1022,7 +1022,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "It was small, with wings about as wide as a child's outstretched arms.",
+   "Clue text": "It was small, with wings only about 1 meter (3 feet) across.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1374,7 +1374,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "Littlefoot, the young long-necked hero of The Land Before Time movies, is one of these.",
+   "Clue text": "Littlefoot, the hero of the animated film The Land Before Time, is one of these.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1598,7 +1598,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Its back and head were covered in bony plates and spikes, like a suit of armor.",
+   "Clue text": "Its back and head were covered in bony plates and spikes, like armor.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1854,7 +1854,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "The sail was held up by very long spines, some nearly as tall as a grown-up.",
+   "Clue text": "The sail was held up by very long spines, some nearly as tall as an adult.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1894,7 +1894,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Its skull was about as long as a grown-up is tall.",
+   "Clue text": "Its skull was about as long as an adult is tall.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1942,7 +1942,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "In the movie Jurassic World Dominion, it is the biggest, scariest dinosaur.",
+   "Clue text": "In the movie Jurassic World Dominion, it is the main dinosaur villain.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1966,7 +1966,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It was a flying reptile, not a dinosaur, that lived over a shallow sea that once covered the middle of North America.",
+   "Clue text": "It was a pterosaur, a flying reptile (not a dinosaur), that lived over a shallow sea that once covered the middle of North America.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2046,7 +2046,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It was a reptile that swam in the sea at the same time as the dinosaurs, but it was not a dinosaur.",
+   "Clue text": "It was a marine reptile that swam in the sea at the same time as the dinosaurs, but it was not a dinosaur.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2062,14 +2062,6 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "It swam with four big flippers, a bit like a sea turtle.",
-   "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Plesiosaurus",
-   "Level": "Novice",
-   "Clue number": 4,
    "Clue text": "It had a small head on a very long neck.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
@@ -2077,8 +2069,16 @@
   {
    "Creature": "Plesiosaurus",
    "Level": "Novice",
+   "Clue number": 4,
+   "Clue text": "It swam with four big flippers, a bit like a sea turtle.",
+   "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Plesiosaurus",
+   "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It ate fish and other small sea animals.",
+   "Clue text": "It gave its name to a whole group of marine reptiles, which includes Elasmosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2126,7 +2126,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "It was a giant reptile that lived in the ocean at the same time as the dinosaurs.",
+   "Clue text": "It was a giant marine reptile that lived in the ocean at the same time as the dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2182,7 +2182,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "In the movie Jurassic World, one leaps out of a giant pool to eat a shark.",
+   "Clue text": "In the movie Jurassic World, one leaps out of a huge lagoon to eat a great white shark.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
