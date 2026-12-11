@@ -263,7 +263,7 @@ function showRound(feedback = "") {
         <input id="guess" name="guess" type="text" placeholder="Type your guess" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
         <button type="submit" class="primary">Guess</button>
       </form>
-      <p class="small muted">Clue ${game.clueCount} of ${CONFIG.cluesPerRound}. A right guess now scores ${game.clueCount}.</p>
+      <p class="small muted">Clue ${game.clueCount} of ${CONFIG.cluesPerRound}.</p>
     </section>`, "#guess");
 
   document.getElementById("guess-form").addEventListener("submit", (e) => {
