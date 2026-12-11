@@ -606,7 +606,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Each of its tiny arms had only two clawed fingers.",
+   "Clue text": "It was a giant meat-eating dinosaur with teeth about as big as bananas.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -614,7 +614,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Its teeth were thick and rounded, a bit like bananas, and strong enough to crush bone.",
+   "Clue text": "It had one of the strongest bites of any land animal ever, strong enough to crush bones.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -622,23 +622,23 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "A skeleton of it nicknamed Stan sold at auction in 2020 for about $32 million, a record for a fossil at the time.",
-   "Source": "https://en.wikipedia.org/wiki/Stan_(dinosaur)",
+   "Clue text": "It was about as long as a school bus, around 12 meters (40 feet).",
+   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "A famous skeleton of it, nicknamed Sue, is at the Field Museum in Chicago.",
-   "Source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)",
+   "Clue text": "It lived at the same time as Triceratops and probably hunted it.",
+   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It had one of the strongest bites of any land animal that ever lived.",
+   "Clue text": "It walked on two huge back legs and had an enormous head.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -646,7 +646,7 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was the biggest meat-eater in North America at the very end of the age of dinosaurs, about 12 meters (40 feet) long.",
+   "Clue text": "Its arms were tiny, with only two fingers on each hand.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -654,22 +654,6 @@
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It lived alongside Triceratops and probably hunted it.",
-   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Tyrannosaurus",
-   "Level": "Novice",
-   "Clue number": 8,
-   "Clue text": "It walked on two huge back legs and had a giant head but very small arms.",
-   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Tyrannosaurus",
-   "Level": "Novice",
-   "Clue number": 9,
    "Clue text": "It is often called the king of the dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
@@ -677,8 +661,24 @@
   {
    "Creature": "Tyrannosaurus",
    "Level": "Novice",
+   "Clue number": 8,
+   "Clue text": "Rex, the nervous green toy dinosaur in the Toy Story movies, is one of these.",
+   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Tyrannosaurus",
+   "Level": "Novice",
+   "Clue number": 9,
+   "Clue text": "Its name means \"tyrant lizard king\".",
+   "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Tyrannosaurus",
+   "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"tyrant lizard king\", and many people call it by a short nickname.",
+   "Clue text": "Most people call it by its short nickname, which starts with \"T\".",
    "Source": "https://en.wikipedia.org/wiki/Tyrannosaurus",
    "Checked?": "No"
   },
@@ -686,7 +686,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its bony neck frill was solid, without the big holes that most horned dinosaurs had in theirs.",
+   "Clue text": "It was a plant-eating dinosaur with a sharp beak like a parrot's and rows of grinding teeth in its cheeks.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -694,7 +694,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Some of its skulls have healed wounds that match the horn tips of others of its kind, so they probably locked horns.",
+   "Clue text": "It walked on four sturdy legs and was heavier than an elephant.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -702,7 +702,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its skull was one of the biggest of any land animal, up to about 2.5 meters (8 feet) long.",
+   "Clue text": "It lived at the same time as Tyrannosaurus rex, and some of its fossil bones have T. rex bite marks on them.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -710,7 +710,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It is the state fossil of South Dakota and the state dinosaur of Wyoming.",
+   "Clue text": "It had a big, bony frill at the back of its head, like a shield over its neck.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -718,7 +718,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It was one of the last dinosaurs alive before the asteroid hit, and it lived alongside Tyrannosaurus.",
+   "Clue text": "It had a short horn on its nose.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -726,7 +726,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was one of the biggest horned dinosaurs, about 8 to 9 meters (26 to 30 feet) long, as long as a school bus.",
+   "Clue text": "It had two long horns above its eyes.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -734,7 +734,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It had a beak like a parrot's and a big bony frill at the back of its head.",
+   "Clue text": "It had three horns on its face altogether.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -742,7 +742,7 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It probably defended itself from Tyrannosaurus with the horns on its face.",
+   "Clue text": "It is one of the most famous dinosaurs, often shown facing T. rex with its horns down.",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
@@ -750,23 +750,23 @@
    "Creature": "Triceratops",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It had three horns on its face: two long ones above its eyes and a short one on its nose.",
-   "Source": "https://en.wikipedia.org/wiki/Triceratops",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Triceratops",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"three-horned face\".",
    "Source": "https://en.wikipedia.org/wiki/Triceratops",
    "Checked?": "No"
   },
   {
+   "Creature": "Triceratops",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Tri\", which means three.",
+   "Source": "https://en.wikipedia.org/wiki/Triceratops",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Scientists once wrongly believed it had a second brain in its hips.",
+   "Clue text": "It was a plant-eating dinosaur with a tiny head for its big body.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -774,7 +774,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "A neck bone of an Allosaurus was found with a hole that matches the shape of one of its tail spikes.",
+   "Clue text": "Its back legs were much longer than its front legs, so its back made a high hump.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -782,15 +782,15 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its tail spikes are nicknamed the \"thagomizer\", a word that started in a newspaper cartoon.",
-   "Source": "https://en.wikipedia.org/wiki/Thagomizer",
+   "Clue text": "It was about 9 meters (30 feet) long, as long as two cars parked end to end.",
+   "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "The most complete skeleton of it, nicknamed Sophie, is at the Natural History Museum in London.",
+   "Clue text": "It lived in North America at the same time as Allosaurus, which may have hunted it.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -798,7 +798,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It is the state fossil of Colorado.",
+   "Clue text": "It had a toothless beak at the front of its mouth and small teeth further back for chewing leaves.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -806,7 +806,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "Its back legs were much longer than its front legs, so its back arched high over its hips while its tiny head stayed low.",
+   "Clue text": "It had two rows of big, flat, pointed plates standing up along its back.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -814,7 +814,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "Its tail ended in four long, sharp spikes, which it probably swung at attackers.",
+   "Clue text": "It had four long, sharp spikes on the end of its tail to protect itself.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -822,7 +822,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It had two rows of large, flat, upright plates along its back.",
+   "Clue text": "It is famous for the plates on its back and the spikes on its tail.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -830,7 +830,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the most famous dinosaur with plates on its back and spikes on its tail.",
+   "Clue text": "Its name means \"roof lizard\", because scientists first thought its plates lay flat like roof tiles.",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -838,7 +838,7 @@
    "Creature": "Stegosaurus",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"roofed lizard\".",
+   "Clue text": "Its name starts with \"Stego\".",
    "Source": "https://en.wikipedia.org/wiki/Stegosaurus",
    "Checked?": "No"
   },
@@ -846,7 +846,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its arm bones have small bumps, called quill knobs, that show where big feathers were attached.",
+   "Clue text": "It was a meat-eating dinosaur about the size of a turkey.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -854,15 +854,15 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "A famous fossil found in Mongolia in 1971, called the Fighting Dinosaurs, shows one locked in battle with a Protoceratops.",
-   "Source": "https://en.wikipedia.org/wiki/Fighting_Dinosaurs",
+   "Clue text": "It was covered in feathers, but it could not fly.",
+   "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
   {
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils were first found in 1923 in Mongolia's Gobi Desert, by a team from the American Museum of Natural History.",
+   "Clue text": "Its long, stiff tail helped it keep its balance while it ran.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -870,7 +870,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It was a feathered meat-eater about the size of a turkey, up to about 2 meters (6.5 feet) long including its tail.",
+   "Clue text": "Its fossils come from the deserts of Mongolia, in Asia.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -878,7 +878,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It had a large, curved claw on the second toe of each foot, which it held up off the ground as it walked.",
+   "Clue text": "A famous fossil shows one locked in a fight with a plant-eating dinosaur, both buried by sand.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -886,7 +886,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It had feathers, even though it could not fly.",
+   "Clue text": "It had one big, curved claw on each foot, which it held up off the ground.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -894,7 +894,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "In the Jurassic Park movies it was shown much bigger than it really was, and without feathers.",
+   "Clue text": "In the Jurassic Park movies, it is shown much bigger than it really was, and without feathers.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -902,7 +902,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It is the best-known of the fast, clever-looking meat-eaters with a sickle-shaped claw on each foot.",
+   "Clue text": "In the Jurassic World movies, a clever one named Blue is trained by Owen.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -910,7 +910,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "Its name is often shortened to \"raptor\".",
+   "Clue text": "Its name means \"swift thief\", and many people call it a \"raptor\" for short.",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -918,7 +918,7 @@
    "Creature": "Velociraptor",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"swift seizer\".",
+   "Clue text": "Its name starts with \"Veloci\".",
    "Source": "https://en.wikipedia.org/wiki/Velociraptor",
    "Checked?": "No"
   },
@@ -926,7 +926,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its first skeleton was found in 1900 near Grand Junction, Colorado.",
+   "Clue text": "It was a huge plant-eating dinosaur whose front legs were longer than its back legs.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -934,15 +934,15 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "A huge relative from Tanzania, in Africa, was once thought to be the same animal but now has its own name, Giraffatitan.",
-   "Source": "https://en.wikipedia.org/wiki/Giraffatitan",
+   "Clue text": "It held its long neck high, so it could eat leaves from the tops of tall trees, like a giraffe.",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
   {
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Unlike most long-necked dinosaurs, its front legs were longer than its back legs.",
+   "Clue text": "Its head could reach about 9 meters (30 feet) high, about three times as high as a basketball hoop.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -950,7 +950,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Its shoulders were so high that its back sloped down to its tail, a bit like a giraffe's.",
+   "Clue text": "It was as heavy as several elephants put together.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -958,7 +958,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It probably held its neck upright and could reach leaves about 9 meters (30 feet) above the ground.",
+   "Clue text": "Its nose openings were in a big bump on top of its head.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -966,7 +966,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was one of the biggest land animals ever, about 18 to 22 meters (60 to 72 feet) long.",
+   "Clue text": "It lived in North America at the same time as Stegosaurus and Allosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -974,7 +974,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It was a giant, giraffe-shaped plant-eater that lived in North America in the Late Jurassic.",
+   "Clue text": "Because of its long front legs, its back sloped down from its shoulders to its tail.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -982,7 +982,7 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "In the first Jurassic Park movie, one rears up on its back legs to eat from a tall tree.",
+   "Clue text": "In the first Jurassic Park movie, it is the first dinosaur the visitors see, eating from a tall tree.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
@@ -990,23 +990,23 @@
    "Creature": "Brachiosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is one of the most famous long-necked dinosaurs, often shown eating from treetops.",
-   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Brachiosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"arm lizard\", because of its long front legs.",
    "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
    "Checked?": "No"
   },
   {
+   "Creature": "Brachiosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Brachio\".",
+   "Source": "https://en.wikipedia.org/wiki/Brachiosaurus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "When its first fossil was studied in 1784, a scientist thought it might be a sea animal that used its long arms as flippers.",
+   "Clue text": "It was a flying reptile, not a dinosaur, with wings made of skin.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1014,7 +1014,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was the first flying reptile ever to be named, in 1809.",
+   "Clue text": "Each of its wings was held out by one very long finger.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1022,7 +1022,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its fossils come from the fine limestone of Solnhofen, Germany, the same rocks where Archaeopteryx was found.",
+   "Clue text": "It was small, with wings about as wide as a child's outstretched arms.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1030,7 +1030,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Some very well-preserved fossils show a low crest of soft tissue on top of its head.",
+   "Clue text": "It had a long, narrow beak with many small teeth for catching fish and other small animals.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1038,7 +1038,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It had a long, narrow head with about 90 small, pointed teeth.",
+   "Clue text": "It lived in what is now Germany, near warm, shallow lagoons.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1046,7 +1046,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was small for a flying reptile: the biggest adults had wings about 1 meter (3 feet) across.",
+   "Clue text": "It had a very short tail.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1054,7 +1054,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It was a flying reptile with a short tail that lived in Europe in the Late Jurassic.",
+   "Clue text": "It was the very first flying reptile ever given a scientific name.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1062,15 +1062,15 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It was not a dinosaur, but a flying reptile with wings of skin stretched from one very long finger on each hand.",
-   "Source": "https://en.wikipedia.org/wiki/Pterosaur",
+   "Clue text": "People often call all flying reptiles by a nickname that comes from its name.",
+   "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
   {
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "A shortened form of its name is often used, incorrectly, for any flying reptile from the age of dinosaurs.",
+   "Clue text": "Its name means \"wing finger\".",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1078,7 +1078,7 @@
    "Creature": "Pterodactylus",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"winged finger\".",
+   "Clue text": "Its name starts with \"Ptero\", and the P is silent.",
    "Source": "https://en.wikipedia.org/wiki/Pterodactylus",
    "Checked?": "No"
   },
@@ -1086,7 +1086,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its upper jaw had a sharp kink, or notch, just behind its front teeth.",
+   "Clue text": "It was a meat-eating dinosaur that lived long before Tyrannosaurus rex, early in the age of dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1094,7 +1094,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Its first skeletons were found in 1940 on Navajo Nation land in northern Arizona.",
+   "Clue text": "It had a narrow snout with a notch in its upper jaw, just behind its front teeth.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1102,7 +1102,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "It is the state dinosaur of Connecticut, where many three-toed footprints like its own are preserved in rock.",
+   "Clue text": "It was about 7 meters (23 feet) long, about as long as a minibus.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1110,7 +1110,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Its crests were thin and delicate, so they were probably for show rather than fighting.",
+   "Clue text": "Its fossils were found in the desert of Arizona, in the USA.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1118,7 +1118,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It was one of the biggest meat-eaters of the Early Jurassic, about 7 meters (23 feet) long.",
+   "Clue text": "It had two thin crests on top of its head, side by side.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1126,7 +1126,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "In the movies it is shown much smaller than it really was, with a rattling frill around its neck.",
+   "Clue text": "Its crests were thin and delicate, so they were probably for showing off, not fighting.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1134,7 +1134,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "There is no evidence that it could spit venom, even though it does so in Jurassic Park.",
+   "Clue text": "In the first Jurassic Park movie, it is shown much smaller than it really was.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1142,7 +1142,7 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It had two thin, rounded crests running side by side along the top of its head.",
+   "Clue text": "In that movie, it opens a frill around its neck and spits venom, but there is no sign the real animal could do either.",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
@@ -1150,23 +1150,23 @@
    "Creature": "Dilophosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "In the first Jurassic Park movie, it spits venom at a man trying to steal dinosaur embryos.",
-   "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Dilophosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"two-crested lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
    "Checked?": "No"
   },
   {
+   "Creature": "Dilophosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Dilopho\".",
+   "Source": "https://en.wikipedia.org/wiki/Dilophosaurus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "A young skeleton of it nicknamed Big Al had broken ribs, an infected toe and many other injuries.",
+   "Clue text": "It was a big meat-eating dinosaur that walked on two legs and lived long before Tyrannosaurus rex.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1174,7 +1174,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It had a short, horn-like ridge just in front of each eye.",
+   "Clue text": "It had three big clawed fingers on each hand, one more than T. rex.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1182,7 +1182,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "More than 40 of its skeletons have been dug from a single site in Utah, the Cleveland-Lloyd Dinosaur Quarry.",
+   "Clue text": "It had a short, horn-like bump in front of each eye.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1190,7 +1190,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It is the state fossil of Utah.",
+   "Clue text": "It was about 8.5 meters (28 feet) long, a bit shorter than a school bus.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1198,7 +1198,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Its bite was fairly weak, so it may have struck prey with its open jaws like a hatchet.",
+   "Clue text": "It lived in North America at the same time as Stegosaurus and long-necked dinosaurs like Diplodocus.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1206,7 +1206,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It had three large clawed fingers on each hand, one more than Tyrannosaurus.",
+   "Clue text": "One of its bones has a hole made by the spike of a Stegosaurus tail.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1214,7 +1214,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "A neck bone of it has a hole that matches the shape of a Stegosaurus tail spike.",
+   "Clue text": "It was the top hunter of its time in North America.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1222,7 +1222,7 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It was the top predator of North America in the Late Jurassic, about 8.5 meters (28 feet) long.",
+   "Clue text": "More than 40 of its skeletons have been found in one place in Utah, in the USA.",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
@@ -1230,23 +1230,23 @@
    "Creature": "Allosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the best-known big meat-eating dinosaur of the Jurassic period.",
-   "Source": "https://en.wikipedia.org/wiki/Allosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Allosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"different lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Allosaurus",
    "Checked?": "No"
   },
   {
+   "Creature": "Allosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Allo\".",
+   "Source": "https://en.wikipedia.org/wiki/Allosaurus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its pencil-like teeth grew only at the front of its mouth, and each was replaced about once a month.",
+   "Clue text": "It was a long-necked plant-eating dinosaur with peg-like teeth only at the very front of its mouth.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1254,7 +1254,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It is one of the most famous long-necked dinosaurs, long and slim with a whip-like tail.",
+   "Clue text": "It probably swallowed leaves whole, without chewing them.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1262,7 +1262,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "It was a plant-eater that probably swallowed leaves whole, without chewing them.",
+   "Clue text": "It was about 26 meters (85 feet) long, about as long as two school buses.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1270,7 +1270,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Its front legs were shorter than its back legs, so its back sloped down toward its shoulders.",
+   "Clue text": "It may have swept its long neck from side to side to eat low plants.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1278,7 +1278,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Underneath the middle of its tail were unusual double-beamed bones, which may have protected it when the tail touched the ground.",
+   "Clue text": "Its front legs were shorter than its back legs.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1286,7 +1286,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "A copy of its skeleton nicknamed Dippy stood in the main hall of London's Natural History Museum for over 100 years.",
+   "Clue text": "Its tail was very long and thin, like a whip.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1294,7 +1294,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "Its tail had about 80 bones and ended in a thin, whip-like tip.",
+   "Clue text": "It lived in North America at the same time as Stegosaurus and Allosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1302,7 +1302,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It was one of the longest dinosaurs known from a fairly complete skeleton, about 26 meters (85 feet) long.",
+   "Clue text": "A copy of its skeleton nicknamed Dippy greeted visitors at a big museum in London for over 100 years.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1310,7 +1310,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It lived in North America in the Late Jurassic, alongside Apatosaurus, Stegosaurus and Allosaurus.",
+   "Clue text": "Its name means \"double beam\", after special bones under its tail.",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1318,7 +1318,7 @@
    "Creature": "Diplodocus",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"double beam\".",
+   "Clue text": "Its name starts with \"Diplo\".",
    "Source": "https://en.wikipedia.org/wiki/Diplodocus",
    "Checked?": "No"
   },
@@ -1326,7 +1326,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "For decades, its skeletons in museums were shown with the wrong head, borrowed from another dinosaur.",
+   "Clue text": "It was a long-necked plant-eating dinosaur with an unusually thick, heavy neck.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1334,7 +1334,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Its neck was unusually thick and deep, and it may have used it for shoving contests with others of its kind.",
+   "Clue text": "It probably swallowed plants whole, without chewing them.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1342,7 +1342,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "It was more heavily built than its slimmer relative Diplodocus, weighing over 20 metric tons.",
+   "Clue text": "It was about 22 meters (72 feet) long, almost as long as two school buses.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1350,7 +1350,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It was named in 1877 during the Bone Wars, a fierce rivalry between two American fossil hunters.",
+   "Clue text": "It was as heavy as three or four elephants.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1358,7 +1358,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It lived in the Late Jurassic of western North America, alongside Allosaurus and Stegosaurus.",
+   "Clue text": "Its long, thin tail may have been able to swing fast enough to crack like a whip.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1366,7 +1366,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was a long-necked plant-eater about 21 to 23 meters (69 to 75 feet) long.",
+   "Clue text": "It lived in North America at the same time as Stegosaurus and Allosaurus.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1374,7 +1374,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "For about a century, scientists said one of its best-known names was invalid, because the same animal had been named twice.",
+   "Clue text": "Littlefoot, the young long-necked hero of The Land Before Time movies, is one of these.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1382,7 +1382,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It is the long-necked dinosaur famous for a naming mix-up involving the \"thunder lizard\".",
+   "Clue text": "For many years it was mixed up with another long-necked dinosaur called Brontosaurus, and many people still use that name for it.",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1398,7 +1398,7 @@
    "Creature": "Apatosaurus",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Many people know it by its old name, Brontosaurus.",
+   "Clue text": "Its name starts with \"Apato\".",
    "Source": "https://en.wikipedia.org/wiki/Apatosaurus",
    "Checked?": "No"
   },
@@ -1406,7 +1406,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "The first fossil linked to it was a single feather, found in 1861.",
+   "Clue text": "It was a feathered dinosaur about the size of a raven.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1414,7 +1414,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Only about a dozen skeletons of it are known, all from fine limestone near Solnhofen in Germany.",
+   "Clue text": "It had teeth in its jaws and a long, bony tail, unlike birds today.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1422,7 +1422,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its most famous and complete skeleton is kept in a museum in Berlin.",
+   "Clue text": "It had three clawed fingers on each wing.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1430,7 +1430,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It was found just two years after Charles Darwin published On the Origin of Species, and became famous evidence for evolution.",
+   "Clue text": "It probably ate small animals like insects and lizards.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1438,7 +1438,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It had teeth, clawed fingers and a long bony tail, unlike any bird alive today.",
+   "Clue text": "Its fossils come from Germany, and they are so detailed that you can see the shapes of its feathers.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1446,7 +1446,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was about the size of a raven.",
+   "Clue text": "It could probably fly a little, but not as well as birds today.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1454,7 +1454,7 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It had feathered wings and could probably fly or glide at least a short way.",
+   "Clue text": "It shows that birds came from dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1462,14 +1462,6 @@
    "Creature": "Archaeopteryx",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It lived about 150 million years ago on islands in a warm, shallow sea that covered part of Europe.",
-   "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Archaeopteryx",
-   "Level": "Novice",
-   "Clue number": 9,
    "Clue text": "It is often called the first bird.",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
@@ -1477,8 +1469,16 @@
   {
    "Creature": "Archaeopteryx",
    "Level": "Novice",
+   "Clue number": 9,
+   "Clue text": "Its name means \"old wing\".",
+   "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Archaeopteryx",
+   "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"ancient wing\".",
+   "Clue text": "Its name starts with \"Archaeo\".",
    "Source": "https://en.wikipedia.org/wiki/Archaeopteryx",
    "Checked?": "No"
   },
@@ -1486,7 +1486,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its cone-shaped thumb spike was first thought to be a horn on its nose.",
+   "Clue text": "It was a big plant-eating dinosaur that could walk on two legs or on all four.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1494,7 +1494,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "In 1878, coal miners in Bernissart, Belgium, found nearly 40 of its skeletons deep underground.",
+   "Clue text": "Its little finger could bend to grab food, like a thumb.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1502,7 +1502,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "In 1853, a dinner party was held inside a life-size model of it at the Crystal Palace in London.",
+   "Clue text": "It was about 10 meters (33 feet) long, almost as long as a school bus.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1510,7 +1510,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Its first teeth were found in England in the early 1820s, and were studied by the doctor Gideon Mantell.",
+   "Clue text": "It was one of the very first dinosaurs ever discovered, almost 200 years ago.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1518,7 +1518,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "In 1825 it became only the second dinosaur ever to be named.",
+   "Clue text": "Dozens of its skeletons were found together deep inside a coal mine in Belgium.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1526,7 +1526,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was a big plant-eater, about 10 meters (33 feet) long, that could walk on two legs or four.",
+   "Clue text": "It had a sharp, cone-shaped spike for a thumb on each hand.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1534,7 +1534,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "Its teeth looked like giant versions of a modern lizard's teeth.",
+   "Clue text": "At first, scientists put its thumb spike on its nose, like a rhinoceros horn, by mistake.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1542,7 +1542,7 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It had a large, sharp spike on each thumb.",
+   "Clue text": "Its teeth looked like an iguana's teeth, only much bigger.",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
@@ -1550,23 +1550,23 @@
    "Creature": "Iguanodon",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the most famous dinosaur with a spike on each thumb.",
-   "Source": "https://en.wikipedia.org/wiki/Iguanodon",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Iguanodon",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"iguana tooth\".",
    "Source": "https://en.wikipedia.org/wiki/Iguanodon",
    "Checked?": "No"
   },
   {
+   "Creature": "Iguanodon",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Iguano\".",
+   "Source": "https://en.wikipedia.org/wiki/Iguanodon",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Only a few partial skeletons of it have been found, so pictures of it are partly based on its relatives.",
+   "Clue text": "It was a plant-eating dinosaur that was low, wide and heavy, a bit like a tank.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1574,7 +1574,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Its first fossils were found in Montana in 1906 by Barnum Brown, who also found the first Tyrannosaurus.",
+   "Clue text": "It had small, leaf-shaped teeth for eating low plants.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1582,7 +1582,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "It had small, triangular horns pointing backward from the back corners of its head.",
+   "Clue text": "It lived at the same time as Tyrannosaurus rex.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1590,7 +1590,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It was the biggest armored dinosaur with a tail club, about 6 to 8 meters (20 to 26 feet) long.",
+   "Clue text": "It was about 8 meters (26 feet) long, as long as two cars.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1598,7 +1598,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It lived at the very end of the Cretaceous, alongside Tyrannosaurus and Triceratops.",
+   "Clue text": "Its back and head were covered in bony plates and spikes, like a suit of armor.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1606,7 +1606,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "Its back was covered in bony plates and knobs set into its skin.",
+   "Clue text": "It had a big, heavy club of bone at the end of its tail.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1614,7 +1614,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "Its tail ended in a heavy, bony club that it could swing at attackers.",
+   "Clue text": "It could swing its tail club hard enough to break an attacker's bones.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1622,7 +1622,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It was a low, wide plant-eater built like an armored tank.",
+   "Clue text": "It is the most famous of the armored dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1630,7 +1630,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "A whole family of club-tailed armored dinosaurs is named after it.",
+   "Clue text": "Its name means \"fused lizard\", because its armor plates were joined together.",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1638,7 +1638,7 @@
    "Creature": "Ankylosaurus",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"fused lizard\".",
+   "Clue text": "Its name starts with \"Ankylo\".",
    "Source": "https://en.wikipedia.org/wiki/Ankylosaurus",
    "Checked?": "No"
   },
@@ -1646,7 +1646,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Computer models of its head show it could make low, rumbling sounds, a bit like a trombone.",
+   "Clue text": "It was a plant-eating dinosaur with a wide, flat beak like a duck's bill.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1654,7 +1654,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Its crest was hollow, with air tubes looping up from its nostrils to the tip and back down.",
+   "Clue text": "It could walk on two legs or on all four.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1662,7 +1662,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its first skeleton was found in Alberta, Canada, and named in 1922.",
+   "Clue text": "It had hundreds of teeth packed in rows for grinding up plants.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1670,7 +1670,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "A baby skeleton nicknamed Joe, found in Utah by a high school student, showed that its crest began growing when it was very young.",
+   "Clue text": "It lived in North America at the same time as many other duck-billed dinosaurs.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1678,7 +1678,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Its crest could be about 1 meter (3 feet) long.",
+   "Clue text": "It had a long crest that curved back from the top of its head.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1686,7 +1686,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was a duck-billed plant-eater, about 9.5 meters (31 feet) long, from Late Cretaceous North America.",
+   "Clue text": "Its crest was hollow, with tubes inside connected to its nose.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1694,7 +1694,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It probably used its crest to call to others of its kind.",
+   "Clue text": "Air blowing through its crest may have let it make deep, booming calls like a trombone.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1702,7 +1702,7 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It had a long, curved, tube-like crest sweeping back from the top of its head.",
+   "Clue text": "It is the most famous duck-billed dinosaur, easy to spot by the long tube on its head.",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
@@ -1710,23 +1710,23 @@
    "Creature": "Parasaurolophus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the duck-billed dinosaur famous for its long, backward-pointing crest.",
-   "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Parasaurolophus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"near crested lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
    "Checked?": "No"
   },
   {
+   "Creature": "Parasaurolophus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Para\".",
+   "Source": "https://en.wikipedia.org/wiki/Parasaurolophus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "A 2009 study suggested that Stygimoloch and Dracorex may be young forms of it.",
+   "Clue text": "It was a plant-eating dinosaur that walked on two legs.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1734,7 +1734,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Most of its fossils are skulls; no complete skeleton has ever been found.",
+   "Clue text": "It lived at the same time as Tyrannosaurus rex and Triceratops.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1742,7 +1742,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its dome was ringed with bony knobs, with short spikes on its snout and the back of its head.",
+   "Clue text": "It was about 4.5 meters (15 feet) long, about as long as a car.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1750,7 +1750,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "The bone of its dome could be about 25 centimeters (10 inches) thick.",
+   "Clue text": "Its name has 18 letters, one of the longest of any well-known dinosaur.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1758,7 +1758,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It lived at the very end of the Cretaceous in North America, alongside Tyrannosaurus and Triceratops.",
+   "Clue text": "The top of its skull was a thick, rounded dome of bone.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1766,7 +1766,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It walked on two legs and was the biggest of the dome-headed dinosaurs, about 4.5 meters (15 feet) long.",
+   "Clue text": "Its dome was ringed with little bony knobs and short spikes.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1774,7 +1774,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "Scientists still debate whether it butted heads with others of its kind or shoved them with its sides.",
+   "Clue text": "It may have butted heads with rivals, like goats and rams do today.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1782,7 +1782,7 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It had a very thick, rounded dome of bone on top of its head.",
+   "Clue text": "It is the most famous \"bone-headed\" dinosaur.",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
@@ -1790,23 +1790,23 @@
    "Creature": "Pachycephalosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the most famous dome-headed, or \"bone-headed\", dinosaur.",
-   "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Pachycephalosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"thick-headed lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
    "Checked?": "No"
   },
   {
+   "Creature": "Pachycephalosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Pachy\".",
+   "Source": "https://en.wikipedia.org/wiki/Pachycephalosaurus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its first skeleton was destroyed in 1944, when the museum in Munich that held it was bombed during World War II.",
+   "Clue text": "It was a huge meat-eating dinosaur that ate lots of fish.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1814,7 +1814,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "That first skeleton was found in the desert of Egypt and named in 1915 by Ernst Stromer.",
+   "Clue text": "Its long, narrow snout was a lot like a crocodile's.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1822,7 +1822,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its nostrils were set far back on its long, narrow snout, and its teeth were cone-shaped, good for gripping slippery fish.",
+   "Clue text": "It probably spent lots of time in rivers, and its tail was shaped like a paddle for swimming.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1830,7 +1830,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Its bones were very dense, which may have helped it stay underwater, like a penguin or hippo.",
+   "Clue text": "Its fossils come from North Africa, in countries like Egypt and Morocco.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1838,7 +1838,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Its tail had tall spines and may have worked like a paddle for swimming.",
+   "Clue text": "It may have been even longer than Tyrannosaurus rex.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1846,7 +1846,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It may be the longest meat-eating dinosaur known, perhaps 14 meters (46 feet) long.",
+   "Clue text": "It had a huge sail on its back.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1854,7 +1854,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It lived in North Africa in the Cretaceous and probably ate a lot of fish.",
+   "Clue text": "The sail was held up by very long spines, some nearly as tall as a grown-up.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1862,7 +1862,7 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "In Jurassic Park III, it fights and kills a Tyrannosaurus.",
+   "Clue text": "In the movie Jurassic Park III, it fights a Tyrannosaurus rex.",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
@@ -1870,23 +1870,23 @@
    "Creature": "Spinosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It had a huge sail on its back, held up by very long spines.",
-   "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Spinosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"spine lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
    "Checked?": "No"
   },
   {
+   "Creature": "Spinosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Spino\".",
+   "Source": "https://en.wikipedia.org/wiki/Spinosaurus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its first skeleton was found in 1993 by an amateur fossil hunter, Rubén Carolini, in Patagonia, Argentina.",
+   "Clue text": "It was a huge meat-eating dinosaur from South America.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1894,7 +1894,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It was named in 1995, and for a few years it was the biggest meat-eating dinosaur known.",
+   "Clue text": "Its skull was about as long as a grown-up is tall.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1902,7 +1902,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its teeth were thin and blade-like, better for slicing flesh than crushing bone.",
+   "Clue text": "Its teeth were thin and blade-like, good for slicing meat rather than crushing bones.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1910,7 +1910,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It lived about 98 million years ago, around 30 million years before Tyrannosaurus.",
+   "Clue text": "It may have hunted giant long-necked dinosaurs, some of the biggest animals ever.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1918,7 +1918,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It may have hunted the giant long-necked dinosaurs of South America.",
+   "Clue text": "It lived millions of years before Tyrannosaurus rex, so the two never met.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1926,7 +1926,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was one of the biggest meat-eating dinosaurs, about 12 to 13 meters (40 to 43 feet) long, as big as Tyrannosaurus.",
+   "Clue text": "Its fossils were found in Argentina.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1934,7 +1934,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It is the main dinosaur villain in the 2022 movie Jurassic World Dominion.",
+   "Clue text": "It was one of the biggest meat-eating dinosaurs ever, about as big as T. rex.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1942,7 +1942,7 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It is the biggest meat-eating dinosaur known from South America.",
+   "Clue text": "In the movie Jurassic World Dominion, it is the biggest, scariest dinosaur.",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
@@ -1950,23 +1950,23 @@
    "Creature": "Giganotosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It was a giant two-legged meat-eater from Argentina that rivalled Tyrannosaurus in size.",
-   "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Giganotosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"giant southern lizard\".",
    "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
    "Checked?": "No"
   },
   {
+   "Creature": "Giganotosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Giga\", like the word \"giant\".",
+   "Source": "https://en.wikipedia.org/wiki/Giganotosaurus",
+   "Checked?": "No"
+  },
+  {
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its first fossils were found in the 1870s in Kansas by fossil hunters working for Othniel Charles Marsh.",
+   "Clue text": "It was a flying reptile, not a dinosaur, that lived over a shallow sea that once covered the middle of North America.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -1974,7 +1974,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "Many of its fossils come from chalk laid down under a shallow sea that once split North America in two.",
+   "Clue text": "Its wings were up to about 6 meters (20 feet) across, wider than a car is long.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -1982,7 +1982,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Unlike earlier flying reptiles, it had no teeth at all in its long, pointed beak.",
+   "Clue text": "It had no teeth at all.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -1990,7 +1990,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Males were much bigger than females and had much larger crests.",
+   "Clue text": "It probably caught fish by skimming or diving into the sea.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -1998,7 +1998,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "Fish bones and scales have been found in the stomach area of its fossils, so it probably fished at sea.",
+   "Clue text": "It had a long, pointed beak.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2006,7 +2006,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "Its wings were more than 6 meters (20 feet) across in big males.",
+   "Clue text": "It had a big crest pointing backward from the back of its head.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2014,7 +2014,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It had a long, pointed crest at the back of its head that stuck out behind it.",
+   "Clue text": "With its long beak in front and its crest behind, its head looked a bit like a pickaxe.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2022,7 +2022,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "It was not a dinosaur, but a flying reptile from the Late Cretaceous.",
+   "Clue text": "It is one of the most famous flying reptiles, often seen in movies and toys.",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2030,7 +2030,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the flying reptile most often shown in dinosaur movies and toys, and is often wrongly called a pterodactyl.",
+   "Clue text": "Its name means \"wing without teeth\".",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2038,7 +2038,7 @@
    "Creature": "Pteranodon",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"toothless wing\".",
+   "Clue text": "Its name starts with \"Ptera\" and ends with \"don\".",
    "Source": "https://en.wikipedia.org/wiki/Pteranodon",
    "Checked?": "No"
   },
@@ -2046,7 +2046,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 1,
-   "Clue text": "Its first complete skeleton was found by the fossil hunter Mary Anning at Lyme Regis, England, in 1823.",
+   "Clue text": "It was a reptile that swam in the sea at the same time as the dinosaurs, but it was not a dinosaur.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2054,7 +2054,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "The French scientist Georges Cuvier at first doubted its skeleton was real, because its neck had so many bones.",
+   "Clue text": "It breathed air, so it had to come up to the surface, like a whale.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2062,7 +2062,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its neck had about 40 bones, but its head was small.",
+   "Clue text": "It swam with four big flippers, a bit like a sea turtle.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2070,7 +2070,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "It used four large flippers to \"fly\" through the water, like a sea turtle.",
+   "Clue text": "It had a small head on a very long neck.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2078,7 +2078,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "It was about 3.5 meters (11 feet) long and probably ate fish and squid-like animals.",
+   "Clue text": "It ate fish and other small sea animals.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2086,7 +2086,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It lived in the seas around what is now England in the Early Jurassic.",
+   "Clue text": "It was about 3.5 meters (11 feet) long, about as long as a small car.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2094,7 +2094,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It was not a dinosaur, but a marine reptile with a long neck and a small head.",
+   "Clue text": "Its body was wide and flat, with a short tail.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2102,7 +2102,7 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "A whole group of long-necked, four-flippered marine reptiles is named after it.",
+   "Clue text": "Some people say the Loch Ness Monster of Scotland looks like one.",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2110,15 +2110,15 @@
    "Creature": "Plesiosaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "Some people have suggested the Loch Ness Monster is an animal like it.",
-   "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
-   "Checked?": "No"
-  },
-  {
-   "Creature": "Plesiosaurus",
-   "Level": "Novice",
-   "Clue number": 10,
    "Clue text": "Its name means \"near to lizard\".",
+   "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
+   "Checked?": "No"
+  },
+  {
+   "Creature": "Plesiosaurus",
+   "Level": "Novice",
+   "Clue number": 10,
+   "Clue text": "Its name starts with \"Plesio\".",
    "Source": "https://en.wikipedia.org/wiki/Plesiosaurus",
    "Checked?": "No"
   },
@@ -2134,7 +2134,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 2,
-   "Clue text": "It had an extra row of teeth on the roof of its mouth to help grip slippery prey.",
+   "Clue text": "Its jaws were full of big, cone-shaped teeth, and it even had extra teeth on the roof of its mouth.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2142,7 +2142,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 3,
-   "Clue text": "Its tail ended in a fin shaped a bit like a shark's tail, but upside down.",
+   "Clue text": "It breathed air, so it had to come up to the surface, like a whale.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2150,7 +2150,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 4,
-   "Clue text": "Its first skull was found in a chalk quarry near Maastricht, in the Netherlands, in the late 1700s.",
+   "Clue text": "It ate fish, turtles and even other sea reptiles.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2158,7 +2158,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 5,
-   "Clue text": "In 1795, French soldiers took that skull to Paris as a prize of war.",
+   "Clue text": "It swam with four flippers and a big tail fin.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2166,7 +2166,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 6,
-   "Clue text": "It was not a dinosaur. Its closest living relatives are probably monitor lizards and snakes.",
+   "Clue text": "It was longer than a school bus, up to about 17 meters (56 feet).",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2174,7 +2174,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 7,
-   "Clue text": "It was one of the biggest sea predators of the Late Cretaceous, up to about 17 meters (56 feet) long.",
+   "Clue text": "Its closest living relatives are probably lizards like the Komodo dragon, and snakes.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2182,7 +2182,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 8,
-   "Clue text": "In the movie Jurassic World, one leaps out of a lagoon to eat a great white shark.",
+   "Clue text": "In the movie Jurassic World, one leaps out of a giant pool to eat a shark.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2190,7 +2190,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 9,
-   "Clue text": "It is the most famous of the giant sea lizards from the age of dinosaurs.",
+   "Clue text": "Its name means \"Meuse lizard\", after a river in Europe.",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },
@@ -2198,7 +2198,7 @@
    "Creature": "Mosasaurus",
    "Level": "Novice",
    "Clue number": 10,
-   "Clue text": "Its name means \"Meuse lizard\", after the river near where it was found.",
+   "Clue text": "Its name starts with \"Mosa\".",
    "Source": "https://en.wikipedia.org/wiki/Mosasaurus",
    "Checked?": "No"
   },

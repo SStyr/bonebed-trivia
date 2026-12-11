@@ -1,0 +1,74 @@
+# Novice clues for the six sample creatures (kept first so the sheet's row order stays the same).
+# Same format and rules as novice.txt.
+
+## Tyrannosaurus
+It was a giant meat-eating dinosaur with teeth about as big as bananas.
+It had one of the strongest bites of any land animal ever, strong enough to crush bones.
+It was about as long as a school bus, around 12 meters (40 feet).
+It lived at the same time as Triceratops and probably hunted it.
+It walked on two huge back legs and had an enormous head.
+Its arms were tiny, with only two fingers on each hand.
+It is often called the king of the dinosaurs.
+Rex, the nervous green toy dinosaur in the Toy Story movies, is one of these.
+Its name means "tyrant lizard king".
+Most people call it by its short nickname, which starts with "T".
+
+## Triceratops
+It was a plant-eating dinosaur with a sharp beak like a parrot's and rows of grinding teeth in its cheeks.
+It walked on four sturdy legs and was heavier than an elephant.
+It lived at the same time as Tyrannosaurus rex, and some of its fossil bones have T. rex bite marks on them.
+It had a big, bony frill at the back of its head, like a shield over its neck.
+It had a short horn on its nose.
+It had two long horns above its eyes.
+It had three horns on its face altogether.
+It is one of the most famous dinosaurs, often shown facing T. rex with its horns down.
+Its name means "three-horned face".
+Its name starts with "Tri", which means three.
+
+## Stegosaurus
+It was a plant-eating dinosaur with a tiny head for its big body.
+Its back legs were much longer than its front legs, so its back made a high hump.
+It was about 9 meters (30 feet) long, as long as two cars parked end to end.
+It lived in North America at the same time as Allosaurus, which may have hunted it.
+It had a toothless beak at the front of its mouth and small teeth further back for chewing leaves.
+It had two rows of big, flat, pointed plates standing up along its back.
+It had four long, sharp spikes on the end of its tail to protect itself.
+It is famous for the plates on its back and the spikes on its tail.
+Its name means "roof lizard", because scientists first thought its plates lay flat like roof tiles.
+Its name starts with "Stego".
+
+## Velociraptor
+It was a meat-eating dinosaur about the size of a turkey.
+It was covered in feathers, but it could not fly.
+Its long, stiff tail helped it keep its balance while it ran.
+Its fossils come from the deserts of Mongolia, in Asia.
+A famous fossil shows one locked in a fight with a plant-eating dinosaur, both buried by sand.
+It had one big, curved claw on each foot, which it held up off the ground.
+In the Jurassic Park movies, it is shown much bigger than it really was, and without feathers.
+In the Jurassic World movies, a clever one named Blue is trained by Owen.
+Its name means "swift thief", and many people call it a "raptor" for short.
+Its name starts with "Veloci".
+
+## Brachiosaurus
+It was a huge plant-eating dinosaur whose front legs were longer than its back legs.
+It held its long neck high, so it could eat leaves from the tops of tall trees, like a giraffe.
+Its head could reach about 9 meters (30 feet) high, about three times as high as a basketball hoop.
+It was as heavy as several elephants put together.
+Its nose openings were in a big bump on top of its head.
+It lived in North America at the same time as Stegosaurus and Allosaurus.
+Because of its long front legs, its back sloped down from its shoulders to its tail.
+In the first Jurassic Park movie, it is the first dinosaur the visitors see, eating from a tall tree.
+Its name means "arm lizard", because of its long front legs.
+Its name starts with "Brachio".
+
+## Pterodactylus
+It was a flying reptile, not a dinosaur, with wings made of skin.
+Each of its wings was held out by one very long finger.
+It was small, with wings about as wide as a child's outstretched arms.
+It had a long, narrow beak with many small teeth for catching fish and other small animals.
+It lived in what is now Germany, near warm, shallow lagoons.
+It had a very short tail.
+It was the very first flying reptile ever given a scientific name.
+People often call all flying reptiles by a nickname that comes from its name.
+Its name means "wing finger".
+Its name starts with "Ptero", and the P is silent.

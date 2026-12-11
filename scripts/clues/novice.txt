@@ -1,172 +1,183 @@
-# Novice clues. Format: "## Creature" then exactly 10 clues, one per line,
-# from least familiar (clue 1) to best known (clue 10).
+# Novice clues. Format: "## Creature" then exactly 10 clues, one per line.
 # A clue may end with " @ Page_name" to use a different Wikipedia page as its source;
 # otherwise the source is the creature's own Wikipedia page.
+#
+# Novice is for players, including children, who know little about dinosaurs, so most
+# should get each creature within the first few clues. Every Novice set follows one ladder:
+#   1     What kind of animal it is (meat-eating or plant-eating dinosaur, flying reptile,
+#         sea reptile) plus a fact about it.
+#   2-4   Body, size (compared with things kids know, such as a school bus) and how it lived.
+#   5-7   Its best-known features, the ones its pictures and toys show.
+#   8     A famous fact, such as a well-known movie it appears in.
+#   9     What its name means.
+#   10    How its name starts (a near give-away).
+# No people's names, years, or scientific words, and no facts that only make sense if you
+# already know another fact.
 
 ## Dilophosaurus
-Its upper jaw had a sharp kink, or notch, just behind its front teeth.
-Its first skeletons were found in 1940 on Navajo Nation land in northern Arizona.
-It is the state dinosaur of Connecticut, where many three-toed footprints like its own are preserved in rock.
-Its crests were thin and delicate, so they were probably for show rather than fighting.
-It was one of the biggest meat-eaters of the Early Jurassic, about 7 meters (23 feet) long.
-In the movies it is shown much smaller than it really was, with a rattling frill around its neck.
-There is no evidence that it could spit venom, even though it does so in Jurassic Park.
-It had two thin, rounded crests running side by side along the top of its head.
-In the first Jurassic Park movie, it spits venom at a man trying to steal dinosaur embryos.
+It was a meat-eating dinosaur that lived long before Tyrannosaurus rex, early in the age of dinosaurs.
+It had a narrow snout with a notch in its upper jaw, just behind its front teeth.
+It was about 7 meters (23 feet) long, about as long as a minibus.
+Its fossils were found in the desert of Arizona, in the USA.
+It had two thin crests on top of its head, side by side.
+Its crests were thin and delicate, so they were probably for showing off, not fighting.
+In the first Jurassic Park movie, it is shown much smaller than it really was.
+In that movie, it opens a frill around its neck and spits venom, but there is no sign the real animal could do either.
 Its name means "two-crested lizard".
+Its name starts with "Dilopho".
 
 ## Allosaurus
-A young skeleton of it nicknamed Big Al had broken ribs, an infected toe and many other injuries.
-It had a short, horn-like ridge just in front of each eye.
-More than 40 of its skeletons have been dug from a single site in Utah, the Cleveland-Lloyd Dinosaur Quarry.
-It is the state fossil of Utah.
-Its bite was fairly weak, so it may have struck prey with its open jaws like a hatchet.
-It had three large clawed fingers on each hand, one more than Tyrannosaurus.
-A neck bone of it has a hole that matches the shape of a Stegosaurus tail spike.
-It was the top predator of North America in the Late Jurassic, about 8.5 meters (28 feet) long.
-It is the best-known big meat-eating dinosaur of the Jurassic period.
+It was a big meat-eating dinosaur that walked on two legs and lived long before Tyrannosaurus rex.
+It had three big clawed fingers on each hand, one more than T. rex.
+It had a short, horn-like bump in front of each eye.
+It was about 8.5 meters (28 feet) long, a bit shorter than a school bus.
+It lived in North America at the same time as Stegosaurus and long-necked dinosaurs like Diplodocus.
+One of its bones has a hole made by the spike of a Stegosaurus tail.
+It was the top hunter of its time in North America.
+More than 40 of its skeletons have been found in one place in Utah, in the USA.
 Its name means "different lizard".
+Its name starts with "Allo".
 
 ## Diplodocus
-Its pencil-like teeth grew only at the front of its mouth, and each was replaced about once a month.
-It is one of the most famous long-necked dinosaurs, long and slim with a whip-like tail.
-It was a plant-eater that probably swallowed leaves whole, without chewing them.
-Its front legs were shorter than its back legs, so its back sloped down toward its shoulders.
-Underneath the middle of its tail were unusual double-beamed bones, which may have protected it when the tail touched the ground.
-A copy of its skeleton nicknamed Dippy stood in the main hall of London's Natural History Museum for over 100 years.
-Its tail had about 80 bones and ended in a thin, whip-like tip.
-It was one of the longest dinosaurs known from a fairly complete skeleton, about 26 meters (85 feet) long.
-It lived in North America in the Late Jurassic, alongside Apatosaurus, Stegosaurus and Allosaurus.
-Its name means "double beam".
+It was a long-necked plant-eating dinosaur with peg-like teeth only at the very front of its mouth.
+It probably swallowed leaves whole, without chewing them.
+It was about 26 meters (85 feet) long, about as long as two school buses.
+It may have swept its long neck from side to side to eat low plants.
+Its front legs were shorter than its back legs.
+Its tail was very long and thin, like a whip.
+It lived in North America at the same time as Stegosaurus and Allosaurus.
+A copy of its skeleton nicknamed Dippy greeted visitors at a big museum in London for over 100 years.
+Its name means "double beam", after special bones under its tail.
+Its name starts with "Diplo".
 
 ## Apatosaurus
-For decades, its skeletons in museums were shown with the wrong head, borrowed from another dinosaur.
-Its neck was unusually thick and deep, and it may have used it for shoving contests with others of its kind.
-It was more heavily built than its slimmer relative Diplodocus, weighing over 20 metric tons.
-It was named in 1877 during the Bone Wars, a fierce rivalry between two American fossil hunters.
-It lived in the Late Jurassic of western North America, alongside Allosaurus and Stegosaurus.
-It was a long-necked plant-eater about 21 to 23 meters (69 to 75 feet) long.
-For about a century, scientists said one of its best-known names was invalid, because the same animal had been named twice.
-It is the long-necked dinosaur famous for a naming mix-up involving the "thunder lizard".
+It was a long-necked plant-eating dinosaur with an unusually thick, heavy neck.
+It probably swallowed plants whole, without chewing them.
+It was about 22 meters (72 feet) long, almost as long as two school buses.
+It was as heavy as three or four elephants.
+Its long, thin tail may have been able to swing fast enough to crack like a whip.
+It lived in North America at the same time as Stegosaurus and Allosaurus.
+Littlefoot, the young long-necked hero of The Land Before Time movies, is one of these.
+For many years it was mixed up with another long-necked dinosaur called Brontosaurus, and many people still use that name for it.
 Its name means "deceptive lizard".
-Many people know it by its old name, Brontosaurus.
+Its name starts with "Apato".
 
 ## Archaeopteryx
-The first fossil linked to it was a single feather, found in 1861.
-Only about a dozen skeletons of it are known, all from fine limestone near Solnhofen in Germany.
-Its most famous and complete skeleton is kept in a museum in Berlin.
-It was found just two years after Charles Darwin published On the Origin of Species, and became famous evidence for evolution.
-It had teeth, clawed fingers and a long bony tail, unlike any bird alive today.
-It was about the size of a raven.
-It had feathered wings and could probably fly or glide at least a short way.
-It lived about 150 million years ago on islands in a warm, shallow sea that covered part of Europe.
+It was a feathered dinosaur about the size of a raven.
+It had teeth in its jaws and a long, bony tail, unlike birds today.
+It had three clawed fingers on each wing.
+It probably ate small animals like insects and lizards.
+Its fossils come from Germany, and they are so detailed that you can see the shapes of its feathers.
+It could probably fly a little, but not as well as birds today.
+It shows that birds came from dinosaurs.
 It is often called the first bird.
-Its name means "ancient wing".
+Its name means "old wing".
+Its name starts with "Archaeo".
 
 ## Iguanodon
-Its cone-shaped thumb spike was first thought to be a horn on its nose.
-In 1878, coal miners in Bernissart, Belgium, found nearly 40 of its skeletons deep underground.
-In 1853, a dinner party was held inside a life-size model of it at the Crystal Palace in London.
-Its first teeth were found in England in the early 1820s, and were studied by the doctor Gideon Mantell.
-In 1825 it became only the second dinosaur ever to be named.
-It was a big plant-eater, about 10 meters (33 feet) long, that could walk on two legs or four.
-Its teeth looked like giant versions of a modern lizard's teeth.
-It had a large, sharp spike on each thumb.
-It is the most famous dinosaur with a spike on each thumb.
+It was a big plant-eating dinosaur that could walk on two legs or on all four.
+Its little finger could bend to grab food, like a thumb.
+It was about 10 meters (33 feet) long, almost as long as a school bus.
+It was one of the very first dinosaurs ever discovered, almost 200 years ago.
+Dozens of its skeletons were found together deep inside a coal mine in Belgium.
+It had a sharp, cone-shaped spike for a thumb on each hand.
+At first, scientists put its thumb spike on its nose, like a rhinoceros horn, by mistake.
+Its teeth looked like an iguana's teeth, only much bigger.
 Its name means "iguana tooth".
+Its name starts with "Iguano".
 
 ## Ankylosaurus
-Only a few partial skeletons of it have been found, so pictures of it are partly based on its relatives.
-Its first fossils were found in Montana in 1906 by Barnum Brown, who also found the first Tyrannosaurus.
-It had small, triangular horns pointing backward from the back corners of its head.
-It was the biggest armored dinosaur with a tail club, about 6 to 8 meters (20 to 26 feet) long.
-It lived at the very end of the Cretaceous, alongside Tyrannosaurus and Triceratops.
-Its back was covered in bony plates and knobs set into its skin.
-Its tail ended in a heavy, bony club that it could swing at attackers.
-It was a low, wide plant-eater built like an armored tank.
-A whole family of club-tailed armored dinosaurs is named after it.
-Its name means "fused lizard".
+It was a plant-eating dinosaur that was low, wide and heavy, a bit like a tank.
+It had small, leaf-shaped teeth for eating low plants.
+It lived at the same time as Tyrannosaurus rex.
+It was about 8 meters (26 feet) long, as long as two cars.
+Its back and head were covered in bony plates and spikes, like a suit of armor.
+It had a big, heavy club of bone at the end of its tail.
+It could swing its tail club hard enough to break an attacker's bones.
+It is the most famous of the armored dinosaurs.
+Its name means "fused lizard", because its armor plates were joined together.
+Its name starts with "Ankylo".
 
 ## Parasaurolophus
-Computer models of its head show it could make low, rumbling sounds, a bit like a trombone.
-Its crest was hollow, with air tubes looping up from its nostrils to the tip and back down.
-Its first skeleton was found in Alberta, Canada, and named in 1922.
-A baby skeleton nicknamed Joe, found in Utah by a high school student, showed that its crest began growing when it was very young.
-Its crest could be about 1 meter (3 feet) long.
-It was a duck-billed plant-eater, about 9.5 meters (31 feet) long, from Late Cretaceous North America.
-It probably used its crest to call to others of its kind.
-It had a long, curved, tube-like crest sweeping back from the top of its head.
-It is the duck-billed dinosaur famous for its long, backward-pointing crest.
+It was a plant-eating dinosaur with a wide, flat beak like a duck's bill.
+It could walk on two legs or on all four.
+It had hundreds of teeth packed in rows for grinding up plants.
+It lived in North America at the same time as many other duck-billed dinosaurs.
+It had a long crest that curved back from the top of its head.
+Its crest was hollow, with tubes inside connected to its nose.
+Air blowing through its crest may have let it make deep, booming calls like a trombone.
+It is the most famous duck-billed dinosaur, easy to spot by the long tube on its head.
 Its name means "near crested lizard".
+Its name starts with "Para".
 
 ## Pachycephalosaurus
-A 2009 study suggested that Stygimoloch and Dracorex may be young forms of it.
-Most of its fossils are skulls; no complete skeleton has ever been found.
-Its dome was ringed with bony knobs, with short spikes on its snout and the back of its head.
-The bone of its dome could be about 25 centimeters (10 inches) thick.
-It lived at the very end of the Cretaceous in North America, alongside Tyrannosaurus and Triceratops.
-It walked on two legs and was the biggest of the dome-headed dinosaurs, about 4.5 meters (15 feet) long.
-Scientists still debate whether it butted heads with others of its kind or shoved them with its sides.
-It had a very thick, rounded dome of bone on top of its head.
-It is the most famous dome-headed, or "bone-headed", dinosaur.
+It was a plant-eating dinosaur that walked on two legs.
+It lived at the same time as Tyrannosaurus rex and Triceratops.
+It was about 4.5 meters (15 feet) long, about as long as a car.
+Its name has 18 letters, one of the longest of any well-known dinosaur.
+The top of its skull was a thick, rounded dome of bone.
+Its dome was ringed with little bony knobs and short spikes.
+It may have butted heads with rivals, like goats and rams do today.
+It is the most famous "bone-headed" dinosaur.
 Its name means "thick-headed lizard".
+Its name starts with "Pachy".
 
 ## Spinosaurus
-Its first skeleton was destroyed in 1944, when the museum in Munich that held it was bombed during World War II.
-That first skeleton was found in the desert of Egypt and named in 1915 by Ernst Stromer.
-Its nostrils were set far back on its long, narrow snout, and its teeth were cone-shaped, good for gripping slippery fish.
-Its bones were very dense, which may have helped it stay underwater, like a penguin or hippo.
-Its tail had tall spines and may have worked like a paddle for swimming.
-It may be the longest meat-eating dinosaur known, perhaps 14 meters (46 feet) long.
-It lived in North Africa in the Cretaceous and probably ate a lot of fish.
-In Jurassic Park III, it fights and kills a Tyrannosaurus.
-It had a huge sail on its back, held up by very long spines.
+It was a huge meat-eating dinosaur that ate lots of fish.
+Its long, narrow snout was a lot like a crocodile's.
+It probably spent lots of time in rivers, and its tail was shaped like a paddle for swimming.
+Its fossils come from North Africa, in countries like Egypt and Morocco.
+It may have been even longer than Tyrannosaurus rex.
+It had a huge sail on its back.
+The sail was held up by very long spines, some nearly as tall as a grown-up.
+In the movie Jurassic Park III, it fights a Tyrannosaurus rex.
 Its name means "spine lizard".
+Its name starts with "Spino".
 
 ## Giganotosaurus
-Its first skeleton was found in 1993 by an amateur fossil hunter, Rubén Carolini, in Patagonia, Argentina.
-It was named in 1995, and for a few years it was the biggest meat-eating dinosaur known.
-Its teeth were thin and blade-like, better for slicing flesh than crushing bone.
-It lived about 98 million years ago, around 30 million years before Tyrannosaurus.
-It may have hunted the giant long-necked dinosaurs of South America.
-It was one of the biggest meat-eating dinosaurs, about 12 to 13 meters (40 to 43 feet) long, as big as Tyrannosaurus.
-It is the main dinosaur villain in the 2022 movie Jurassic World Dominion.
-It is the biggest meat-eating dinosaur known from South America.
-It was a giant two-legged meat-eater from Argentina that rivalled Tyrannosaurus in size.
+It was a huge meat-eating dinosaur from South America.
+Its skull was about as long as a grown-up is tall.
+Its teeth were thin and blade-like, good for slicing meat rather than crushing bones.
+It may have hunted giant long-necked dinosaurs, some of the biggest animals ever.
+It lived millions of years before Tyrannosaurus rex, so the two never met.
+Its fossils were found in Argentina.
+It was one of the biggest meat-eating dinosaurs ever, about as big as T. rex.
+In the movie Jurassic World Dominion, it is the biggest, scariest dinosaur.
 Its name means "giant southern lizard".
+Its name starts with "Giga", like the word "giant".
 
 ## Pteranodon
-Its first fossils were found in the 1870s in Kansas by fossil hunters working for Othniel Charles Marsh.
-Many of its fossils come from chalk laid down under a shallow sea that once split North America in two.
-Unlike earlier flying reptiles, it had no teeth at all in its long, pointed beak.
-Males were much bigger than females and had much larger crests.
-Fish bones and scales have been found in the stomach area of its fossils, so it probably fished at sea.
-Its wings were more than 6 meters (20 feet) across in big males.
-It had a long, pointed crest at the back of its head that stuck out behind it.
-It was not a dinosaur, but a flying reptile from the Late Cretaceous.
-It is the flying reptile most often shown in dinosaur movies and toys, and is often wrongly called a pterodactyl.
-Its name means "toothless wing".
+It was a flying reptile, not a dinosaur, that lived over a shallow sea that once covered the middle of North America.
+Its wings were up to about 6 meters (20 feet) across, wider than a car is long.
+It had no teeth at all.
+It probably caught fish by skimming or diving into the sea.
+It had a long, pointed beak.
+It had a big crest pointing backward from the back of its head.
+With its long beak in front and its crest behind, its head looked a bit like a pickaxe.
+It is one of the most famous flying reptiles, often seen in movies and toys.
+Its name means "wing without teeth".
+Its name starts with "Ptera" and ends with "don".
 
 ## Plesiosaurus
-Its first complete skeleton was found by the fossil hunter Mary Anning at Lyme Regis, England, in 1823.
-The French scientist Georges Cuvier at first doubted its skeleton was real, because its neck had so many bones.
-Its neck had about 40 bones, but its head was small.
-It used four large flippers to "fly" through the water, like a sea turtle.
-It was about 3.5 meters (11 feet) long and probably ate fish and squid-like animals.
-It lived in the seas around what is now England in the Early Jurassic.
-It was not a dinosaur, but a marine reptile with a long neck and a small head.
-A whole group of long-necked, four-flippered marine reptiles is named after it.
-Some people have suggested the Loch Ness Monster is an animal like it.
+It was a reptile that swam in the sea at the same time as the dinosaurs, but it was not a dinosaur.
+It breathed air, so it had to come up to the surface, like a whale.
+It swam with four big flippers, a bit like a sea turtle.
+It had a small head on a very long neck.
+It ate fish and other small sea animals.
+It was about 3.5 meters (11 feet) long, about as long as a small car.
+Its body was wide and flat, with a short tail.
+Some people say the Loch Ness Monster of Scotland looks like one.
 Its name means "near to lizard".
+Its name starts with "Plesio".
 
 ## Mosasaurus
 It was a giant reptile that lived in the ocean at the same time as the dinosaurs.
-It had an extra row of teeth on the roof of its mouth to help grip slippery prey.
-Its tail ended in a fin shaped a bit like a shark's tail, but upside down.
-Its first skull was found in a chalk quarry near Maastricht, in the Netherlands, in the late 1700s.
-In 1795, French soldiers took that skull to Paris as a prize of war.
-It was not a dinosaur. Its closest living relatives are probably monitor lizards and snakes.
-It was one of the biggest sea predators of the Late Cretaceous, up to about 17 meters (56 feet) long.
-In the movie Jurassic World, one leaps out of a lagoon to eat a great white shark.
-It is the most famous of the giant sea lizards from the age of dinosaurs.
-Its name means "Meuse lizard", after the river near where it was found.
+Its jaws were full of big, cone-shaped teeth, and it even had extra teeth on the roof of its mouth.
+It breathed air, so it had to come up to the surface, like a whale.
+It ate fish, turtles and even other sea reptiles.
+It swam with four flippers and a big tail fin.
+It was longer than a school bus, up to about 17 meters (56 feet).
+Its closest living relatives are probably lizards like the Komodo dragon, and snakes.
+In the movie Jurassic World, one leaps out of a giant pool to eat a shark.
+Its name means "Meuse lizard", after a river in Europe.
+Its name starts with "Mosa".

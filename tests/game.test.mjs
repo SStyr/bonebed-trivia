@@ -13,7 +13,8 @@ test("content: 50 creatures, sample clues in order", () => {
   assert.equal(creatures.length, 50);
   const t = get("Tyrannosaurus");
   assert.equal(t.clues.Novice.length, 10);
-  assert.match(t.clues.Novice[9], /tyrant lizard king/);
+  assert.match(t.clues.Novice[8], /tyrant lizard king/);
+  assert.match(t.clues.Novice[9], /nickname/);
 });
 
 test("scoring: clue number, or 11 when missed", () => {
